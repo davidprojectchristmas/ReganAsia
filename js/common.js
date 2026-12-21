@@ -25,12 +25,6 @@ function textOrList(value) {
   return "<p>" + txt(value) + "</p>";
 }
 
-// Fills in the footer, using the general words file.
-function fillFooter() {
-  var el = document.getElementById("footer-text");
-  if (el && REGAN_DATA.general) el.innerHTML = txt(REGAN_DATA.general.footer);
-}
-
 /* ---------- Offline support ------------------------------------------
    Registers the service worker (sw.js), which saves every file on the
    phone so the app works with no internet. When you publish a new version,

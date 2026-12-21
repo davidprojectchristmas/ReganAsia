@@ -6,7 +6,7 @@
    That's how Regan's phone knows there's something new to download.
    ===================================================================== */
 
-var VERSION = "regan-asia-v5";
+var VERSION = "regan-asia-v6";
 
 // Every file the app needs. If you add a new file (not a picture in a data
 // file, those are found automatically), add its name to this list.
@@ -24,6 +24,13 @@ var CORE_FILES = [
   "fonts/fraunces.woff2",
   "fonts/caveat.woff2",
   "images/placeholder.svg",
+  "images/flags/thailand.svg",
+  "images/flags/laos.svg",
+  "images/flags/cambodia.svg",
+  "images/flags/vietnam.svg",
+  "images/flags/china.svg",
+  "images/flags/south-korea.svg",
+  "images/flags/japan.svg",
   "images/icons/apple-touch-icon.png",
   "images/icons/icon-192.png",
   "images/icons/icon-512.png"

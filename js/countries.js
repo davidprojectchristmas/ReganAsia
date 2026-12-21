@@ -5,8 +5,9 @@
      and the colour theme in css/style.css (".theme-thailand").
    - "lang" tells the phone which language the local text is in, so it
      picks the right font (this matters for Chinese vs Japanese).
-   - "tagline" is the little line shown on the home screen button.
+   - "tagline" is the handwritten line at the top of the country's page.
      Change it to anything you like.
+   - The flag on each home page button is images/flags/<id>.svg.
    ===================================================================== */
 
 // A shared box that every data file puts its content into.

@@ -8,8 +8,9 @@ Once it's added to the iPhone Home Screen, it works with no internet.
 | Folder / file | What it is | Do you edit it? |
 |---|---|---|
 | `data/thailand.js` … `data/japan.js` | **All the words for each country** (one file per country) | ✅ Yes, this is where the content goes |
-| `data/general.js` | Home page title, your handwritten note, the fake phrase warning, footer | ✅ Yes |
+| `data/general.js` | Home page title, your handwritten note, the fake phrase warning | ✅ Yes |
 | `js/countries.js` | The list of countries in travel order, with local names and taglines | Only to change taglines |
+| `images/essentials/` | Put the opening picture and currency picture for each country here | ✅ Add photos |
 | `images/wildlife/` | Put animal photos here (about 600px wide, `.jpg` or `.webp`) | ✅ Add photos |
 | `sw.js` | Makes it work offline. **Bump the version every time you change anything.** | Only the version line |
 | `index.html` | Home page | No |
