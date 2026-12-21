@@ -10,7 +10,8 @@ function txt(value) {
     .replace(/&/g, "&amp;")
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;");
+    .replace(/"/g, "&quot;")
+    .replace(/\n/g, "<br>");          // "\n" inside your text starts a new line
   if (/^\s*TODO/.test(s)) return '<span class="todo">' + s + "</span>";
   return s;
 }
