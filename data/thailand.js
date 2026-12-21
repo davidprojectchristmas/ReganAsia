@@ -113,7 +113,7 @@ REGAN_DATA["thailand"] = {
 
   // Extra notes, shown in a "Good to know" box under the phrases.
   // Add as many as you like: [ "First note", "Second note" ]
-  // Leave it as [] and the box is hidden.
+  // To hide the box, delete all the notes so only [] is left.
   phraseNotes: [
     "Women say “kha” at the end of sentences to be polite."
   ],
