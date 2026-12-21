@@ -113,8 +113,11 @@ REGAN_DATA["vietnam"] = {
 
   // Extra notes, shown in a "Good to know" box under the phrases.
   // Add as many as you like: [ "First note", "Second note" ]
-  // Leave it as [] and the box is hidden.
-  phraseNotes: [],
+  // To hide the box, delete all the notes so only [] is left.
+  phraseNotes: [
+    "TODO: A handy language note",
+    "TODO: Another one"
+  ],
 
   /* 6. I LOVE RAIN (weather) ---------------------------------------- */
   weather: {
