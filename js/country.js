@@ -125,6 +125,11 @@
               '</button>' +
             '</div>';
         }
+        // Extra notes: only shown if the data file has some
+        var notes = data.phraseNotes;
+        if (notes && notes.length) {
+          html += '<div class="phrase-notes"><h4>📝 Good to know</h4>' + textOrList(notes) + '</div>';
+        }
         return html;
       }
     },

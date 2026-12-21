@@ -557,6 +557,15 @@ a { color: inherit; }
 .bonus .phrase { width: 100%; align-items: center; text-align: center; background: transparent; }
 .bonus .local { font-size: 26px; }
 
+/* Extra language notes at the bottom of the phrases */
+.phrase-notes {
+  margin-top: 18px;
+  padding: 14px 16px 10px;
+  border-radius: 14px;
+  background: #dcefe3;
+}
+.phrase-notes h4 { margin-top: 0; }
+
 /* Weather: one row per month */
 .months { margin-top: 10px; }
 .month {
