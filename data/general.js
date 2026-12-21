@@ -22,7 +22,7 @@ REGAN_DATA.general = {
 
   // A little personal note shown on the home page (handwritten style).
   // \n starts a new line here too.
-  note: "Happy Christmas Regan\nStay safe in Asia and watch out for landmines.",
+  note: "Happy Christmas Regan\n\nStay safe in Asia and watch out for landmines.",
 
   // How the note is signed off.
   // To start a new line, type \n inside the quote marks, e.g. "Line one\nLine two"
