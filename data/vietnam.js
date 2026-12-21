@@ -111,6 +111,11 @@ REGAN_DATA["vietnam"] = {
   // Note it here so you remember which one you picked: TODO
   bonusPhrase: { local: "TODO", sound: "TODO" },
 
+  // Extra notes, shown in a "Good to know" box under the phrases.
+  // Add as many as you like: [ "First note", "Second note" ]
+  // Leave it as [] and the box is hidden.
+  phraseNotes: [],
+
   /* 6. I LOVE RAIN (weather) ---------------------------------------- */
   weather: {
     summary: "TODO: What the weather is like from February to June, in a sentence or two",
