@@ -21,10 +21,10 @@ REGAN_DATA.general = {
   subtitle: "7 countries, 4 months, 1 pocket guide",
 
   // A little personal note shown on the home page (handwritten style).
-  note: "TODO: Write a little note to Regan here. It will look handwritten.",
+  note: "Happy Christmas. Stay safe in Asia and watch out for landmines.",
 
   // How the note is signed off
-  signOff: "TODO: love, (your name) x",
+  signOff: "I love you so much" \ "David",
 
   // The (fake!) warning shown at the top of every "Befriending the Locals"
   // section. All the phrases are actually correct.
