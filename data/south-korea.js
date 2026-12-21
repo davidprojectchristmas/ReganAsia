@@ -16,11 +16,15 @@
 REGAN_DATA["south-korea"] = {
 
   /* 1. THE ESSENTIALS ------------------------------------------------- */
+  // Pictures: put them in the images/essentials folder and write the path
+  // here, e.g. "images/essentials/south-korea-money.jpg". Use "" for no picture.
   essentials: {
+    image: "images/placeholder.svg",          // picture at the very top
     capital: "TODO: Capital city",
     languages: "TODO: Main language(s)",
     timeZone: "TODO: e.g. 7 hours ahead of Ireland (6 hours after the clocks go forward in late March)",
     currency: "TODO: Currency name, symbol, and roughly what €1 gets you",
+    currencyImage: "images/placeholder.svg",  // picture under the currency sentence
     holidays: [
       "TODO: Festival or holiday during February to June, with the date and a one-line description",
       "TODO: Another one"

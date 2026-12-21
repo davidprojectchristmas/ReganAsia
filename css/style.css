@@ -257,7 +257,7 @@ a { color: inherit; }
 .stop-body {
   position: relative;
   flex: 1;
-  padding: 14px 44px 14px 16px;
+  padding: 14px 104px 14px 16px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -283,18 +283,22 @@ a { color: inherit; }
   color: var(--accent);
   font-weight: 600;
 }
-.stop-tag {
-  font-size: 14px;
-  color: var(--green-300);
-  margin-top: 2px;
-}
-.stop-arrow {
+.stop-body > .stop-flag {   /* the flag, like a sticker on a suitcase */
   position: absolute;
-  right: 14px;
+  right: 18px;
   top: 50%;
-  transform: translateY(-50%);
-  font-size: 22px;
-  color: var(--accent);
+  width: 72px;
+  height: 54px;
+  border: 3px solid var(--cream);
+  background: var(--cream);
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,.45);
+  transform: translateY(-50%) rotate(-5deg);
+}
+@media (max-width: 359px) {  /* very narrow phones: slightly smaller name and flag */
+  .stop-name { font-size: 22px; }
+  .stop-body { padding-right: 82px; }
+  .stop-body > .stop-flag { width: 56px; height: 42px; right: 14px; }
 }
 
 .footer {
@@ -304,7 +308,6 @@ a { color: inherit; }
   padding: 30px 0 calc(env(safe-area-inset-bottom) + 24px);
   opacity: .8;
 }
-.footer .hand { font-family: var(--hand); font-size: 22px; color: var(--accent); display: block; }
 
 
 /* ---------- 5. COUNTRY PAGE ------------------------------------------- */
@@ -473,6 +476,13 @@ a { color: inherit; }
   color: var(--green-500);
 }
 .fact dd { margin: 2px 0 0; }
+.ess-img {                   /* shows the whole picture, never cropped */
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  margin: 10px 0 4px;
+}
 .fact.big dd { font-size: 20px; font-weight: 700; color: #b3261e; }
 
 /* Stay Out of Jail: three coloured lists */

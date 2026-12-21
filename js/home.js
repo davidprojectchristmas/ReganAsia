@@ -11,7 +11,6 @@
   document.getElementById("subtitle").innerHTML = txt(g.subtitle);
   document.getElementById("note").innerHTML = txt(g.note);
   document.getElementById("sign-off").innerHTML = txt(g.signOff);
-  fillFooter();
 
   // One button per country, in travel order
   var html = COUNTRIES.map(function (c, i) {
@@ -22,8 +21,7 @@
           '<span class="stop-body">' +
             '<span class="stop-name">' + txt(c.name) + '</span>' +
             '<span class="stop-local" lang="' + c.lang + '">' + txt(c.localName) + '</span>' +
-            '<span class="stop-tag">' + txt(c.tagline) + '</span>' +
-            '<span class="stop-arrow" aria-hidden="true">→</span>' +
+            '<img class="stop-flag" src="images/flags/' + c.id + '.svg" alt="">' +
           '</span>' +
         '</a>' +
       '</li>'

@@ -30,8 +30,5 @@ REGAN_DATA.general = {
 
   // The (fake!) warning shown at the top of every "Befriending the Locals"
   // section. All the phrases are actually correct.
-  phraseWarning: "Heads up: one of these phrases is wrong, and it actually means something very, very offensive. Good luck!",
-
-  // Shown in the footer of every page
-  footer: "Made with love, Christmas 2026"
+  phraseWarning: "Heads up: one of these phrases is wrong, and it actually means something very, very offensive. Good luck!"
 };

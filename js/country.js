@@ -23,7 +23,6 @@
 
   document.body.classList.add("theme-" + country.id);
   document.title = country.name + " · Regan’s Asia";
-  fillFooter();
 
   // Load this country's data file, then draw the page
   var script = document.createElement("script");
@@ -53,16 +52,16 @@
           ["Capital", d.capital],
           ["Languages", d.languages],
           ["Time from Ireland", d.timeZone],
-          ["Currency", d.currency],
+          ["Currency", d.currency, "", d.currencyImage],
           ["Holidays & festivals", d.holidays],
           ["Side of the road", d.roadSide],
           ["Political situation", d.politics],
           ["Emergency number", d.emergency, "big"],
           ["Main religions", d.religions]
         ];
-        return '<dl class="facts">' + rows.map(function (r) {
+        return picture(d.image) + '<dl class="facts">' + rows.map(function (r) {
           var value = Array.isArray(r[1]) ? textOrList(r[1]) : txt(r[1]);
-          return '<div class="fact ' + (r[2] || "") + '"><dt>' + r[0] + '</dt><dd>' + value + '</dd></div>';
+          return '<div class="fact ' + (r[2] || "") + '"><dt>' + r[0] + '</dt><dd>' + value + picture(r[3]) + '</dd></div>';
         }).join("") + '</dl>';
       }
     },
@@ -304,6 +303,11 @@
   }
 
   /* ---------- Little helpers ----------------------------------------- */
+  // A picture from the data file. Leave its path as "" to show no picture.
+  function picture(path) {
+    return path ? '<img class="ess-img" src="' + attr(path) + '" alt="">' : '';
+  }
+
   function attr(value) {
     return String(value).replace(/"/g, "&quot;").replace(/</g, "&lt;");
   }
