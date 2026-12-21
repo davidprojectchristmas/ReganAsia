@@ -787,6 +787,71 @@ a { color: inherit; }
 .big-phrase .sound { font-size: 22px; font-style: italic; color: var(--ink-soft); margin-top: 16px; }
 .big-phrase .close-hint { position: absolute; bottom: calc(env(safe-area-inset-bottom) + 24px); font-size: 15px; color: var(--ink-soft); }
 
+/* Travel animation between pages (timing is in js/travel.js) */
+.travel {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  overflow: hidden;
+  background: var(--green-950);
+  color: var(--cream);
+  box-shadow: 0 0 0 6px var(--accent);     /* coloured edge that leads the way */
+  will-change: transform;
+}
+.travel::before {           /* the country's pattern */
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: var(--pattern);
+  opacity: .3;
+}
+.travel-sky {               /* the dotted flight path */
+  position: relative;
+  width: 100%;
+  height: 56px;
+  background: radial-gradient(circle, var(--cream) 2px, transparent 2.6px) center / 16px 16px repeat-x;
+}
+.travel-plane {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 56px;
+  height: 56px;
+  margin-left: -28px;
+}
+.travel-plane svg { display: block; width: 100%; height: 100%; fill: var(--accent); stroke: var(--green-950); stroke-width: 1.6; paint-order: stroke; }
+.travel-prev .travel-plane svg { transform: scaleX(-1); }   /* flying back */
+.travel-name {
+  position: relative;
+  padding: 0 20px;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: clamp(38px, 11vw, 54px);
+  line-height: 1.05;
+  text-align: center;
+}
+
+/* Which side the panel comes from (--from) and leaves to (--to),
+   and the same for the plane */
+.travel-next { --from: translateX(100%);  --to: translateX(-100%); --fly-from: -38vw; --fly-to: 38vw; }
+.travel-prev { --from: translateX(-100%); --to: translateX(100%);  --fly-from: 38vw;  --fly-to: -38vw; }
+.travel-up   { --from: translateY(100%);  --to: translateY(-100%); --fly-from: -38vw; --fly-to: 38vw; }
+.travel-down { --from: translateY(-100%); --to: translateY(100%);  --fly-from: -38vw; --fly-to: 38vw; }
+
+.travel-in  { animation: travel-in var(--slide-in) cubic-bezier(.3, 0, .2, 1) both; }
+.travel-out { animation: travel-out var(--slide-out) cubic-bezier(.6, 0, .7, 1) both; }
+.travel-in  .travel-plane { animation: plane-in var(--slide-in) ease-out both; }
+.travel-out .travel-plane { animation: plane-out var(--slide-out) ease-in both; }
+@keyframes travel-in  { from { transform: var(--from); } to { transform: none; } }
+@keyframes travel-out { from { transform: none; } to { transform: var(--to); } }
+@keyframes plane-in   { from { transform: translateX(var(--fly-from)); } to { transform: none; } }
+@keyframes plane-out  { from { transform: none; } to { transform: translateX(var(--fly-to)); } }
+
 /* "New version" message */
 .update-toast {
   position: fixed;
