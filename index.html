@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Regan’s Asia</title>
+  <meta name="description" content="Regan’s pocket guide to East and Southeast Asia">
+
+  <!-- Makes it behave like a real app when added to the iPhone Home Screen -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0b2a1f">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Regan’s Asia">
+  <link rel="apple-touch-icon" href="images/icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="images/icons/icon-192.png">
+
+  <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-home">
+
+  <header class="home-header wrap">
+    <p class="kicker" id="kicker"></p>
+    <h1 class="home-title" id="title"></h1>
+    <p class="home-sub" id="subtitle"></p>
+  </header>
+
+  <main class="wrap">
+    <!-- The handwritten note (words come from data/general.js) -->
+    <div class="note">
+      <p id="note"></p>
+      <p class="sign" id="sign-off"></p>
+    </div>
+
+    <h2 class="route-title">The route</h2>
+    <!-- The 7 country buttons are added here by js/home.js -->
+    <ol class="route" id="route"></ol>
+  </main>
+
+  <footer class="footer wrap">
+    <span class="hand" id="footer-text"></span>
+    <span id="version"></span>
+  </footer>
+
+  <script src="js/countries.js"></script>
+  <script src="data/general.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

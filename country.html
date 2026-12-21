@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Regan’s Asia</title>
+
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0b2a1f">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Regan’s Asia">
+  <link rel="apple-touch-icon" href="images/icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="images/icons/icon-192.png">
+
+  <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<!--
+  This ONE page is used for all 7 countries.
+  "country.html?c=japan" shows Japan, "country.html?c=laos" shows Laos, etc.
+  The words come from data/<country>.js and the layout from js/country.js.
+-->
+<body class="page-country">
+
+  <header class="hero">
+    <div class="wrap" id="hero"></div>
+  </header>
+
+  <main class="wrap">
+    <div class="toolbar">
+      <button class="btn-ghost" id="toggle-all" type="button">Open all</button>
+    </div>
+    <div id="sections"></div>
+  </main>
+
+  <footer class="footer wrap">
+    <span class="hand" id="footer-text"></span>
+  </footer>
+
+  <nav class="bottom-bar" id="bottom-bar"></nav>
+
+  <!-- Full-screen phrase (shown when a phrase is tapped) -->
+  <div class="big-phrase" id="big-phrase" hidden>
+    <div class="local" id="big-local"></div>
+    <div class="sound" id="big-sound"></div>
+    <div class="close-hint">Tap anywhere to close</div>
+  </div>
+
+  <script src="js/countries.js"></script>
+  <script src="data/general.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/country.js"></script>
+</body>
+</html>

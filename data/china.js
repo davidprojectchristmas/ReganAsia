@@ -1,0 +1,189 @@
+/* =====================================================================
+   CHINA: all the words for the CHINA page.
+
+   HOW TO EDIT
+   - Only change the text between the "quote marks".
+   - Keep the quote marks, the commas and the brackets exactly as they are.
+   - A list looks like [ "first", "second", "third" ]. To add a line,
+     add a comma and another "quoted line". To remove one, delete it
+     (and its comma).
+   - Need a quote mark inside your text? Use a curly one (’ or ”).
+   - Anything still starting with "TODO" shows up with a dashed outline in
+     the app, so you can see at a glance what still needs filling in.
+   - After saving, bump the version in sw.js (see the README).
+   ===================================================================== */
+
+REGAN_DATA["china"] = {
+
+  /* 1. THE ESSENTIALS ------------------------------------------------- */
+  essentials: {
+    capital: "TODO: Capital city",
+    languages: "TODO: Main language(s)",
+    timeZone: "TODO: e.g. 7 hours ahead of Ireland (6 hours after the clocks go forward in late March)",
+    currency: "TODO: Currency name, symbol, and roughly what €1 gets you",
+    holidays: [
+      "TODO: Festival or holiday during February to June, with the date and a one-line description",
+      "TODO: Another one"
+    ],
+    roadSide: "TODO: They drive on the left / right",
+    politics: "TODO: Current political situation in a sentence or two",
+    emergency: "TODO: Emergency number(s): police, ambulance, tourist police",
+    religions: "TODO: Main religions"
+  },
+
+  /* 2. STAY OUT OF JAIL ---------------------------------------------- */
+  jail: {
+    bannedItems: [
+      "TODO: Something you can’t bring in or carry",
+      "TODO: Another banned item"
+    ],
+    doNot: [
+      "TODO: A rule an Irish person might not know",
+      "TODO: Another thing not to do"
+    ],
+    pleaseDo: [
+      "TODO: Something you must do (e.g. carry your passport)",
+      "TODO: Another thing to do"
+    ]
+  },
+
+  /* 3. WOW. (culture and etiquette) ---------------------------------- */
+  wow: {
+    dress: [
+      "TODO: What to wear (temples, cities, beaches)"
+    ],
+    greetings: [
+      "TODO: How people greet each other"
+    ],
+    dining: [
+      "TODO: Table manners and eating customs"
+    ],
+    social: [
+      "TODO: Social norms worth knowing"
+    ]
+  },
+
+  /* 4. GETTING AROUND ------------------------------------------------ */
+  gettingAround: {
+    transport: [
+      "TODO: Main ways to get around (trains, buses, boats, tuk-tuks...)"
+    ],
+    taxiApps: [
+      "TODO: Which taxi apps to download"
+    ],
+    payment: [
+      "TODO: How to pay for public transport (cash, card, travel card)"
+    ],
+    // Only needed for China. Leave as "" for other countries and it will be hidden.
+    mapsNote: "TODO: Google Maps (and all Google apps) are blocked in China. Explain what to use instead, e.g. Apple Maps, Amap (Gaode) or Baidu Maps, and remember a VPN."
+  },
+
+  /* 5. BEFRIENDING THE LOCALS (phrases) ------------------------------ */
+  // english = what it means, local = in the local script, sound = how to say it
+  phrases: [
+    { english: "Hi", local: "TODO", sound: "TODO" },
+    { english: "Bye", local: "TODO", sound: "TODO" },
+    { english: "Thank you", local: "TODO", sound: "TODO" },
+    { english: "Please", local: "TODO", sound: "TODO" },
+    { english: "One", local: "TODO", sound: "TODO" },
+    { english: "Two", local: "TODO", sound: "TODO" },
+    { english: "Three", local: "TODO", sound: "TODO" },
+    { english: "No", local: "TODO", sound: "TODO" },
+    { english: "Yes", local: "TODO", sound: "TODO" },
+    { english: "Help!", local: "TODO", sound: "TODO" },
+    { english: "I am Irish", local: "TODO", sound: "TODO" },
+    { english: "My name is Regan", local: "TODO", sound: "TODO" },
+    { english: "Water", local: "TODO", sound: "TODO" },
+    { english: "Sorry", local: "TODO", sound: "TODO" },
+    { english: "How much?", local: "TODO", sound: "TODO" },
+    { english: "Where is the toilet?", local: "TODO", sound: "TODO" }
+  ],
+
+  // The bonus phrase: NO English is shown in the app, only these two lines.
+  // Pick ONE of these for this country (whichever is easiest to translate):
+  //   "My hair is black", "Where can I buy a banana", "I love Liverpool",
+  //   "I promise I am not racist", "It’s my birthday today",
+  //   "Is that your real name?", "I’m confused"
+  // Note it here so you remember which one you picked: TODO
+  bonusPhrase: { local: "TODO", sound: "TODO" },
+
+  /* 6. I LOVE RAIN (weather) ---------------------------------------- */
+  weather: {
+    summary: "TODO: What the weather is like from February to June, in a sentence or two",
+    months: [
+      { month: "February", temp: "TODO: e.g. 22–32°C", note: "TODO: e.g. Dry and sunny" },
+      { month: "March",    temp: "TODO", note: "TODO" },
+      { month: "April",    temp: "TODO", note: "TODO" },
+      { month: "May",      temp: "TODO", note: "TODO" },
+      { month: "June",     temp: "TODO", note: "TODO" }
+    ],
+    disasters: [
+      "TODO: Natural disaster to watch out for (and when)"
+    ]
+  },
+
+  /* 7. LOOKS LIKE FRIEND, MIGHT NOT BE (wildlife) -------------------- */
+  // For each picture: put a photo (about 600px wide, .jpg or .webp) in the
+  // images/wildlife folder and write its path here,
+  // e.g. "images/wildlife/china-cobra.jpg". It is saved for offline use
+  // automatically.
+  wildlife: [
+    {
+      name: "TODO: Animal 1",
+      image: "images/placeholder.svg",
+      whatToDo: "TODO: What to do if you meet it",
+      weakness: "TODO: Its weakness / how to escape"
+    },
+    {
+      name: "TODO: Animal 2",
+      image: "images/placeholder.svg",
+      whatToDo: "TODO: What to do if you meet it",
+      weakness: "TODO: Its weakness / how to escape"
+    },
+    {
+      name: "TODO: Animal 3",
+      image: "images/placeholder.svg",
+      whatToDo: "TODO: What to do if you meet it",
+      weakness: "TODO: Its weakness / how to escape"
+    },
+    {
+      name: "TODO: Animal 4",
+      image: "images/placeholder.svg",
+      whatToDo: "TODO: What to do if you meet it",
+      weakness: "TODO: Its weakness / how to escape"
+    },
+    {
+      name: "TODO: Animal 5",
+      image: "images/placeholder.svg",
+      whatToDo: "TODO: What to do if you meet it",
+      weakness: "TODO: Its weakness / how to escape"
+    }
+  ],
+
+  /* 8. BEING A WOMAN ------------------------------------------------- */
+  woman: {
+    views: [
+      "TODO: How women are generally seen and treated"
+    ],
+    expectations: [
+      "TODO: Clothing or things women are expected to do"
+    ],
+    // Women, Peace and Security (WPS) Index. Use numbers without quotes,
+    // e.g.  rank: 52,  score: 0.712
+    wps: {
+      rank: "TODO",
+      score: "TODO",
+      outOf: 177,
+      edition: "TODO: e.g. 2023/24"
+    }
+  },
+
+  /* 9. PUT THAT ON A TSHIRT (hidden gem) ----------------------------- */
+  tshirt: {
+    name: "TODO: Name of the hidden spot",
+    where: "TODO: Where it is / how to get there",
+    why: "TODO: Why it’s so cool",
+    tip: "TODO: A little insider tip",
+    image: "images/placeholder.svg"
+  }
+};
