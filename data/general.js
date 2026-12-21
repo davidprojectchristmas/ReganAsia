@@ -12,7 +12,7 @@
 REGAN_DATA.general = {
 
   // Big title at the top of the home page
-  title: "Regan’s Asia",
+  title: "Asia",
 
   // Small handwritten line above the title
   kicker: "for Regan",
