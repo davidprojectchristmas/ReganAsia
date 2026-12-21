@@ -176,6 +176,49 @@ a { color: inherit; }
   font-size: 16px;
 }
 
+/* The map of the trip */
+.map {
+  max-width: 560px;
+  margin: 6px auto 0;
+}
+.map svg {                  /* fades out at the edges, so it melts into the green */
+  display: block;
+  width: 100%;
+  height: auto;
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 7%, #000 84%, transparent);
+          mask-image: linear-gradient(to bottom, transparent, #000 7%, #000 84%, transparent);
+}
+.map-others {
+  fill: var(--green-700);
+  stroke: var(--green-500);
+  stroke-width: .7;
+  stroke-linejoin: round;
+}
+.map-trip {                 /* the 7 countries, each in its own colour */
+  fill: color-mix(in srgb, var(--accent) 93%, var(--green-900));
+  stroke: var(--green-900);
+  stroke-width: .8;
+  stroke-linejoin: round;
+}
+.map-route {                /* the dotted line */
+  fill: none;
+  stroke: var(--cream);
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-dasharray: 0.1 5.4;
+}
+.map-stop circle { fill: var(--cream); stroke: var(--green-950); stroke-width: 1.2; }
+.map-num, .map-name { font-family: var(--display); font-weight: 800; }
+.map-num { font-size: 11px; fill: var(--green-900); text-anchor: middle; }
+.map-name {
+  font-size: 15px;
+  fill: var(--cream);
+  stroke: var(--green-950);  /* dark edge so names are readable over anything */
+  stroke-width: 3.5;
+  stroke-linejoin: round;
+  paint-order: stroke;
+}
+
 /* The handwritten note: looks like a little paper card, taped on */
 .note {
   position: relative;
