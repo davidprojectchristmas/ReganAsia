@@ -14,6 +14,7 @@ Once it's added to the iPhone Home Screen, it works with no internet.
 | `images/wildlife/` | Put animal photos here (about 600px wide, `.jpg` or `.webp`) | ✅ Add photos |
 | `sw.js` | Makes it work offline. **Bump the version every time you change anything.** | Only the version line |
 | `index.html` | Home page | No |
+| `js/map.js` + `js/map-shapes.js` | The map on the home page | No |
 | `country.html` + `js/country.js` | The one shared template for all 7 country pages | Only to change the design |
 | `css/style.css` | All the colours and styling, including each country's theme | Only to change the design |
 | `fonts/`, `images/icons/` | Fonts and the app icon | No |
