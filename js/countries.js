@@ -15,11 +15,11 @@
 self.REGAN_DATA = self.REGAN_DATA || {};
 
 self.COUNTRIES = [
-  { id: "thailand",    name: "Thailand",    localName: "ประเทศไทย", lang: "th",    tagline: "Temples, tuk-tuks & mango sticky rice" },
-  { id: "laos",        name: "Laos",        localName: "ລາວ",        lang: "lo",    tagline: "Slow boats down the Mekong" },
-  { id: "cambodia",    name: "Cambodia",    localName: "កម្ពុជា",     lang: "km",    tagline: "Sunrise over ancient stone" },
-  { id: "vietnam",     name: "Vietnam",     localName: "Việt Nam",   lang: "vi",    tagline: "Lanterns, motorbikes & phở" },
-  { id: "china",       name: "China",       localName: "中国",        lang: "zh-CN", tagline: "Mountains, dumplings & dragons" },
-  { id: "south-korea", name: "South Korea", localName: "대한민국",     lang: "ko",    tagline: "Palaces, BBQ & neon nights" },
-  { id: "japan",       name: "Japan",       localName: "日本",        lang: "ja",    tagline: "Cherry blossoms & bullet trains" }
+  { id: "thailand",    name: "Thailand",    localName: "ประเทศไทย", lang: "th",    tagline: "The origin of the Kin Khao restaurant" },
+  { id: "laos",        name: "Laos",        localName: "ລາວ",        lang: "lo",    tagline: "Sounds like singular of lice" },
+  { id: "cambodia",    name: "Cambodia",    localName: "កម្ពុជា",     lang: "km",    tagline: "Absolutely love throwing 'h' into words" },
+  { id: "vietnam",     name: "Vietnam",     localName: "Việt Nam",   lang: "vi",    tagline: "Decent country overall" },
+  { id: "china",       name: "China",       localName: "中国",        lang: "zh-CN", tagline: "I'd lose the American slang here" },
+  { id: "south-korea", name: "South Korea", localName: "대한민국",     lang: "ko",    tagline: "Don't mention their angry Northern neighbours" },
+  { id: "japan",       name: "Japan",       localName: "日本",        lang: "ja",    tagline: "Tell them I went to New York with their KPMG staff" }
 ];
