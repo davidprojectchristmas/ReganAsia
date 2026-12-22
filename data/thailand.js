@@ -184,7 +184,7 @@ REGAN_DATA["thailand"] = {
         ["Some lines only accept debit cards from Thai banks"]
       ],
       "BTS Skytrain",
-      ["Contactless"],
+      ["Not contactless - buy a Rabbit card or single ticket"],
       "Airport Rail Link",
       ["Contactless"],
       "Buses/boats/tuk-tuks/songthaews",

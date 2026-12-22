@@ -151,7 +151,7 @@ REGAN_DATA["south-korea"] = {
           "Pretty much a Korean version of the Leap Card",
           "Can buy in shops"
         ],
-        "Can only top up T-Money card through cash"
+        "Top up T-Money card with cash, or by card at many Seoul subway stations"
       ],
       "Climate card (Seoul only)",
       "⚠️ Remember to tap off buses"

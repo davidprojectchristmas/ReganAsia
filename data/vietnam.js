@@ -132,7 +132,7 @@ REGAN_DATA["vietnam"] = {
       "🚌 Sleeper buses",
       [
         "Cheap but far less safe than sleeper trains",
-        ["200 died in crashes over 3 months last year"]
+        ["241 died in sleeper bus accidents from 2019 to 2025"]
       ],
       "✈️ Flights",
       "🚕 Taxis",
