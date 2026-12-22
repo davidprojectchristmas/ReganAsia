@@ -11,16 +11,20 @@ function txt(value) {
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;")
-    .replace(/\n/g, "<br>");          // "\n" inside your text starts a new line
+    .replace(/\n/g, "<br>")           // "\n" inside your text starts a new line
+    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");   // **two stars** make bold
   if (/^\s*TODO/.test(s)) return '<span class="todo">' + s + "</span>";
   return s;
 }
 
 // Shows either a single sentence or a bullet list, depending on what is
-// in the data file ("text" or [ "a", "list" ]).
+// in the data file ("text" or [ "a", "list" ]). A list inside a list is
+// indented under the line before it: [ "Fruit", [ "Apples", "Pears" ] ]
 function textOrList(value) {
   if (Array.isArray(value)) {
-    return "<ul>" + value.map(function (item) { return "<li>" + txt(item) + "</li>"; }).join("") + "</ul>";
+    return "<ul>" + value.map(function (item) { 
+      return Array.isArray(item) ? '<li class="indent">' + textOrList(item) + "</li>" : "<li>" + txt(item) + "</li>";
+    }).join("") + "</ul>";
   }
   return "<p>" + txt(value) + "</p>";
 }

@@ -526,7 +526,16 @@ a { color: inherit; }
   border-radius: 14px;
   margin: 10px 0 4px;
 }
-.fact.big dd { font-size: 20px; font-weight: 700; color: #b3261e; }
+.img-title {
+  font-family: var(--display);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--green-700);
+}
+.sec-body li.indent { list-style: none; }
+.sec-body li.indent > ul { padding-left: 14px; }
+.fact.phone a { color: inherit; text-underline-offset: 3px; }
+.fact.big a { font-size: 26px; font-weight: 700; color: #b3261e; }
 
 /* Stay Out of Jail: three coloured lists */
 .rule-list {

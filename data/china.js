@@ -7,6 +7,9 @@
    - A list looks like [ "first", "second", "third" ]. To add a line,
      add a comma and another "quoted line". To remove one, delete it
      (and its comma).
+   - For **bold** words, put two stars on each side.
+   - To indent lines under another one, put a list inside the list:
+     [ "Fruit", [ "Apples", "Pears" ] ]
    - Need a quote mark inside your text? Use a curly one (’ or ”).
    - Anything still starting with "TODO" shows up with a dashed outline in
      the app, so you can see at a glance what still needs filling in.
@@ -20,8 +23,10 @@ REGAN_DATA["china"] = {
   // here, e.g. "images/essentials/china-money.jpg". Use "" for no picture.
   essentials: {
     image: "images/placeholder.svg",          // picture at the very top
+    imageTitle: "",                           // small title above it ("" for none)
     capital: "TODO: Capital city",
     languages: "TODO: Main language(s)",
+    englishSpeakers: "TODO: e.g. 27% of people",
     timeZone: "TODO: e.g. 7 hours ahead of Ireland (6 hours after the clocks go forward in late March)",
     currency: "TODO: Currency name, symbol, and roughly what €1 gets you",
     currencyImage: "images/placeholder.svg",  // picture under the currency sentence
@@ -32,6 +37,7 @@ REGAN_DATA["china"] = {
     roadSide: "TODO: They drive on the left / right",
     politics: "TODO: Current political situation in a sentence or two",
     emergency: "TODO: Emergency number(s): police, ambulance, tourist police",
+    embassy: "TODO: Irish embassy phone number, with the country code",
     religions: "TODO: Main religions"
   },
 
