@@ -133,17 +133,32 @@ REGAN_DATA["china"] = {
 
   /* 4. GETTING AROUND ------------------------------------------------ */
   gettingAround: {
+    keyIssue: [
+      "Google Maps, Google Search and most Google services blocked in China since 2014",
+      [
+        "Use Apple Maps instead",
+        "Back up is AMap Global"
+      ]
+    ],
     transport: [
-      "TODO: Main ways to get around (trains, buses, boats, tuk-tuks...)"
+      "🚄 High speed trains",
+      [
+        "Best for travelling between cities",
+        "Book with 12306 (Chinese official app) or Trip.com (easier for visitors)"
+      ],
+      "🚇 City metros",
+      "✈️ Flights",
+      "🚕 Taxis"
     ],
     taxiApps: [
-      "TODO: Which taxi apps to download"
+      "DiDi",
+      ["Main app - works fully in English"]
     ],
     payment: [
-      "TODO: How to pay for public transport (cash, card, travel card)"
-    ],
-    // Only needed for China. Leave as "" for other countries and it will be hidden.
-    mapsNote: "TODO: Google Maps (and all Google apps) are blocked in China. Explain what to use instead, e.g. Apple Maps, Amap (Gaode) or Baidu Maps, and remember a VPN."
+      "Alipay or WeChat Pay",
+      ["Uses a QR code to pay when you link your card to your account"],
+      "Many city metros take contactless"
+    ]
   },
 
   /* 5. BEFRIENDING THE LOCALS (phrases) ------------------------------ */

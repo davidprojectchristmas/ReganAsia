@@ -122,16 +122,44 @@ REGAN_DATA["vietnam"] = {
   /* 4. GETTING AROUND ------------------------------------------------ */
   gettingAround: {
     transport: [
-      "TODO: Main ways to get around (trains, buses, boats, tuk-tuks...)"
+      "🛏️ Sleeper trains",
+      "🚆 Trains",
+      [
+        "Use official site (dsvn.vn) as scam sites exist at higher prices",
+        "Booking early can be good idea"
+      ],
+      "🚇 City metro",
+      "🚌 Sleeper buses",
+      [
+        "Cheap but far less safe than sleeper trains",
+        ["200 died in crashes over 3 months last year"]
+      ],
+      "✈️ Flights",
+      "🚕 Taxis",
+      [
+        "Vinasun (white cars) and Mai Linh (green cars) are the trusted companies",
+        "Other firms can copy their colours so check logos and exact spellings"
+      ],
+      "🛵 Scooters",
+      [
+        "Need licence but rentals will still rent anyway",
+        ["So can get arrested if caught driving"]
+      ]
     ],
     taxiApps: [
-      "TODO: Which taxi apps to download"
+      "Grab",
+      ["Most popular for tourists"],
+      "Green SM",
+      ["Xanh SM when in Vietnam"],
+      "GrabBike",
+      ["For motorbike taxi to get through traffic"]
     ],
     payment: [
-      "TODO: How to pay for public transport (cash, card, travel card)"
-    ],
-    // Only needed for China. Leave as "" for other countries and it will be hidden.
-    mapsNote: ""
+      "Apps are fine unless your bank blocks the foreign payment",
+      "Cash needed for street taxis, buses and motorbike taxis",
+      "City buses and metro take contactless",
+      "Trains need to be booked online with card"
+    ]
   },
 
   /* 5. BEFRIENDING THE LOCALS (phrases) ------------------------------ */

@@ -131,16 +131,37 @@ REGAN_DATA["japan"] = {
   /* 4. GETTING AROUND ------------------------------------------------ */
   gettingAround: {
     transport: [
-      "TODO: Main ways to get around (trains, buses, boats, tuk-tuks...)"
+      "🚄 Bullet trains (Shinkansen)",
+      [
+        "Best for travel between cities",
+        "Must pay for oversized bag seat if bag is bigger than 160cm total (L+W+H)"
+      ],
+      "🚇 Trains, subways, buses",
+      ["Many and all with English signs"],
+      "🚕 Taxis",
+      [
+        "Meter used",
+        "Late night fares are ~20% higher"
+      ]
     ],
     taxiApps: [
-      "TODO: Which taxi apps to download"
+      "GO",
+      [
+        "Best",
+        "Accepts foreign numbers and cards"
+      ],
+      "Uber and DiDi (Chinese app)",
+      ["Can work in some places"]
     ],
     payment: [
-      "TODO: How to pay for public transport (cash, card, travel card)"
-    ],
-    // Only needed for China. Leave as "" for other countries and it will be hidden.
-    mapsNote: ""
+      "Japan Rail Pass",
+      ["Not worth it unless several trips in short time"],
+      "Suica card on your iPhone",
+      ["Welcome Suica Mobile app made for tourists"],
+      "Only some trains take contactless",
+      ["So Suica is best"],
+      "Cash may be needed for some taxis"
+    ]
   },
 
   /* 5. BEFRIENDING THE LOCALS (phrases) ------------------------------ */

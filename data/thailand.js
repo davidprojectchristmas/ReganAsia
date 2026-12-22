@@ -142,16 +142,54 @@ REGAN_DATA["thailand"] = {
   /* 4. GETTING AROUND ------------------------------------------------ */
   gettingAround: {
     transport: [
-      "TODO: Main ways to get around (trains, buses, boats, tuk-tuks...)"
+      "🛏️ Sleeper trains",
+      "🚌 Buses",
+      [
+        "Cheapest option",
+        "Thieves go for bags under buses and trains",
+        "Use official government buses, not tourist buses"
+      ],
+      "✈️ Flights",
+      [
+        "Relatively cheap",
+        "2 airports in Bangkok",
+        [
+          "Cheaper flights use Don Mueang (DMK)",
+          "Premium flights use Suvarnabhumi (BKK)"
+        ]
+      ],
+      "⛴️ Ferries",
+      "🛺 Taxis, tuk-tuks, songthaews",
+      [
+        "For taxis, ask for meter",
+        "Agree price for tuk-tuks and songthaews beforehand"
+      ],
+      "🛵 Scooters",
+      [
+        "Advisable not to use",
+        "Never give passport as deposit"
+      ]
     ],
     taxiApps: [
-      "TODO: Which taxi apps to download"
+      "Grab",
+      ["Most reliable"],
+      "Bolt",
+      ["Cheaper"],
+      "⚠️ Make sure driver details match before getting in"
     ],
     payment: [
-      "TODO: How to pay for public transport (cash, card, travel card)"
-    ],
-    // Only needed for China. Leave as "" for other countries and it will be hidden.
-    mapsNote: ""
+      "Bangkok Metro",
+      [
+        "Tap a physical credit card",
+        ["Some lines only accept debit cards from Thai banks"]
+      ],
+      "BTS Skytrain",
+      ["Contactless"],
+      "Airport Rail Link",
+      ["Contactless"],
+      "Buses/boats/tuk-tuks/songthaews",
+      ["Only accept cash"]
+    ]
   },
 
   /* 5. BEFRIENDING THE LOCALS (phrases) ------------------------------ */

@@ -956,6 +956,129 @@ a { color: inherit; }
 #wow .sec-body .wow-poster h4 { color: inherit; font-size: 44px; font-weight: 800; line-height: 1; text-transform: uppercase; }
 #wow .sec-body .wow-poster p { margin: 14px auto 0; max-width: 260px; font-size: 19px; font-weight: 600; line-height: 1.35; }
 
+/* Getting Around (drawn by js/getting-around.js) */
+#gettingAround .sec-body h4 { font-size: 22px; line-height: 1.2; }
+#gettingAround .sec-body ul { padding-left: 20px; }
+#gettingAround .sec-body li { margin: 6px 0 0; line-height: 1.4; }
+#gettingAround .sec-body li li li { font-size: 16px; color: var(--ink-soft); }
+
+.go-issue {                  /* a yellow road sign */
+  margin: 4px 0 26px;
+  padding: 16px 18px 18px;
+  border: 4px solid #1c2421;
+  border-radius: 16px;
+  outline: 6px solid #ffd23f;
+  background: #ffd23f;
+  color: #1c2421;
+}
+#gettingAround .sec-body .go-issue h4 { margin: 0 0 6px; font-size: 27px; color: inherit; }
+#gettingAround .sec-body .go-issue p { margin: 10px 0 0; font-weight: 700; line-height: 1.4; }
+#gettingAround .sec-body .go-issue li::marker { color: inherit; }
+
+.go-alert {                  /* any line that starts with a warning sign */
+  padding: 11px 14px;
+  border-radius: 10px;
+  background: #ffe9a8;
+  color: #3a2a00;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+#gettingAround .sec-body .go-line { list-style: none; margin: 14px 0 30px; padding: 0; }
+#gettingAround .sec-body .go-line > li:not(.go-alert) {
+  position: relative;
+  display: grid;
+  grid-template-columns: 54px 1fr;
+  gap: 14px;
+  margin: 0;
+  padding-bottom: 24px;
+}
+.go-line > li:not(.go-alert)::before {       /* the coloured line between stops */
+  content: "";
+  position: absolute;
+  left: 22px; top: 27px; bottom: -27px;
+  width: 10px;
+  background: var(--accent);
+}
+.go-line > li:last-child::before { display: none; }
+.go-line > li:has(+ .go-alert)::before { display: none; }
+.go-stop {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  border: 5px solid var(--green-800);
+  border-radius: 50%;
+  background: #fff;
+  font-size: 25px;
+  line-height: 1;
+}
+.go-line strong { display: block; padding-top: 14px; font-size: 19px; line-height: 1.35; }
+
+.go-phone {                  /* a phone lying at the bottom of the screen */
+  width: min(300px, 100%);
+  margin: 14px auto 0;
+  padding: 50px 14px 26px;
+  border: 7px solid #1c2421;
+  border-bottom: 0;
+  border-radius: 42px 42px 0 0;
+  position: relative;
+  background: linear-gradient(rgba(16,56,42,.62), rgba(16,56,42,.62)), var(--pattern), var(--green-800);
+}
+.go-phone::before {
+  content: "";
+  position: absolute;
+  left: 50%; top: 12px;
+  width: 84px; height: 22px;
+  margin-left: -42px;
+  border-radius: 11px;
+  background: #1c2421;
+}
+#gettingAround .sec-body .go-phone ul { list-style: none; padding: 0; }
+#gettingAround .sec-body .go-phone li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 10px 0 0;
+  padding: 11px 12px;
+  border-radius: 18px;
+  background: var(--paper);
+}
+.go-app {
+  flex: 0 0 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-family: var(--display);
+  font-size: 24px;
+  font-weight: 800;
+}
+.go-phone li:nth-child(even) .go-app { background: var(--green-700); color: #fff; }
+.go-phone strong, .go-phone li div span { display: block; }
+.go-phone li div span { font-size: 16px; line-height: 1.35; color: var(--ink-soft); }
+.go-phone + .go-alert { border-radius: 0 0 10px 10px; }
+
+.go-ticket {                 /* a ticket with a tear-off end */
+  margin: 34px 0 26px;
+  padding: 18px 18px 22px;
+  color: var(--on-accent);
+  background: var(--accent);
+  -webkit-mask: radial-gradient(circle 11px at 0 64px, transparent 98%, #000) left / 51% 100% no-repeat, radial-gradient(circle 11px at 100% 64px, transparent 98%, #000) right / 51% 100% no-repeat;
+  mask: radial-gradient(circle 11px at 0 64px, transparent 98%, #000) left / 51% 100% no-repeat, radial-gradient(circle 11px at 100% 64px, transparent 98%, #000) right / 51% 100% no-repeat;
+}
+.theme-vietnam .go-ticket { background: #c22f2f; }   /* darker, so the pale text is easy to read */
+#gettingAround .sec-body .go-ticket h4 { margin: 0 0 18px; font-size: clamp(18px, 5.6vw, 22px); line-height: 26px; white-space: nowrap; padding-bottom: 19px; border-bottom: 3px dashed; color: inherit; }
+#gettingAround .sec-body .go-ticket li, #gettingAround .sec-body .go-ticket li::marker { color: inherit; }
+#gettingAround .sec-body .go-ticket > ul > li { margin-top: 10px; font-weight: 700; }
+#gettingAround .sec-body .go-ticket li li { font-weight: 500; }
+#gettingAround .sec-body .go-ticket .go-alert { list-style: none; margin: 16px 0 0 -20px; color: #3a2a00; }
+
 /* Phrases */
 .warning {
   margin: 8px 0 16px;

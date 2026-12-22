@@ -66,14 +66,8 @@
     {
       key: "gettingAround",
       intro: "You could just walk with your massive chunky backpack, but here's some alternatives.",
-      draw: function (d) {
-        var html =
-          '<h4>🚆 Main ways to travel</h4>' + textOrList(d.transport) +
-          '<h4>🚕 Taxi apps</h4>' + textOrList(d.taxiApps) +
-          '<h4>🎟️ Paying for public transport</h4>' + textOrList(d.payment);
-        if (d.mapsNote) html += '<h4>🗺️ Maps</h4>' + textOrList(d.mapsNote);
-        return html;
-      }
+      // This one has its own file: js/getting-around.js
+      draw: function (d) { return drawGettingAround(d); }
     },
     {
       key: "phrases",
