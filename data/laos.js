@@ -79,7 +79,21 @@ REGAN_DATA["laos"] = {
     pleaseDo: [
       "Complete Lao Digital Immigration Form before arrival",
       "Carry your documents with you"
-    ]
+    ],
+    // The official document at the bottom of the section (Irish passport)
+    entry: {
+      stamp: "Visa needed",
+      stay: "Up to 30 days",
+      cost: "About US$35 to US$50, bring cash if paying at the border",
+      toDo: [
+        "Get an e-visa before you go, or a visa on arrival",
+        ["laoevisa.gov.la", "Not every crossing takes both, so check yours first"],
+        "Fill in the Lao Digital Immigration Form in the 3 days before you arrive",
+        ["immigration.gov.la"]
+      ],
+      passport: "At least 6 months left on it and 2 blank pages",
+      checked: "December 2026"
+    }
   },
 
   /* 3. WOW. (culture and etiquette) ---------------------------------- */

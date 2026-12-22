@@ -72,7 +72,19 @@ REGAN_DATA["thailand"] = {
       "Fill in TDAC and have a screenshot of your confirmation code",
       "Check if any basic medication needs a permit",
       "Carry your documents with you"
-    ]
+    ],
+    // The official document at the bottom of the section (Irish passport)
+    entry: {
+      stamp: "No visa needed",
+      stay: "Up to 30 days",
+      cost: "Free",
+      toDo: [
+        "Fill in the TDAC (arrival card) in the 3 days before you arrive",
+        ["tdac.immigration.go.th"]
+      ],
+      passport: "At least 6 months left on it",
+      checked: "December 2026"
+    }
   },
 
   /* 3. WOW. (culture and etiquette) ---------------------------------- */

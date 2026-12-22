@@ -55,7 +55,7 @@
       key: "jail",
       intro: "Regan please genuinely do not get imprisoned.",
       // This one has its own file: js/jail.js
-      draw: function (d) { return drawJail(d); }
+      draw: function (d) { return drawJail(d, country); }
     },
     {
       key: "wow",

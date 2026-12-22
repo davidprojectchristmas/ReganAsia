@@ -64,7 +64,19 @@ REGAN_DATA["japan"] = {
     pleaseDo: [
       "Carry your passport and documents at all times",
       "Fill in ‘Visit Japan Web’ before arrival (optional)"
-    ]
+    ],
+    // The official document at the bottom of the section (Irish passport)
+    entry: {
+      stamp: "No visa needed",
+      stay: "Up to 90 days",
+      cost: "Free",
+      toDo: [
+        "Nothing to apply for",
+        ["Visit Japan Web is optional, but makes the airport quicker"]
+      ],
+      passport: "Valid for your whole stay",
+      checked: "December 2026"
+    }
   },
 
   /* 3. WOW. (culture and etiquette) ---------------------------------- */

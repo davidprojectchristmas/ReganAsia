@@ -66,7 +66,21 @@ REGAN_DATA["vietnam"] = {
       ["That covers the crossings/airports you will use"],
       "Give your passport for check-in at hotels",
       ["To register with police"]
-    ]
+    ],
+    // The official document at the bottom of the section (Irish passport)
+    entry: {
+      stamp: "Visa needed",
+      stay: "Up to 90 days",
+      cost: "US$25 for one entry, US$50 for multiple entries",
+      toDo: [
+        "Get an e-visa before you go",
+        ["evisa.gov.vn", "You can only use the entry and exit points you pick on the form"],
+        "If flying in, fill in the pre-arrival form in the 3 days before (free)",
+        ["prearrival.immigration.gov.vn", "Possibly optional, but worth doing"]
+      ],
+      passport: "At least 6 months left on it and 2 blank pages",
+      checked: "December 2026"
+    }
   },
 
   /* 3. WOW. (culture and etiquette) ---------------------------------- */

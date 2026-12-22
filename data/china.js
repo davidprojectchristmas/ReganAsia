@@ -76,7 +76,19 @@ REGAN_DATA["china"] = {
       "Carry your documents with you",
       "Register accommodation online with police within 24 hours",
       ["If hotel, hotel will do it for you"]
-    ]
+    ],
+    // The official document at the bottom of the section (Irish passport)
+    entry: {
+      stamp: "No visa needed",
+      stay: "Up to 30 days",
+      cost: "Free",
+      toDo: [
+        "Fill in the online arrival card before you arrive",
+        ["s.nia.gov.cn/ArrivalCardFillingPC"]
+      ],
+      passport: "At least 6 months left on it after you leave China",
+      checked: "December 2026"
+    }
   },
 
   /* 3. WOW. (culture and etiquette) ---------------------------------- */

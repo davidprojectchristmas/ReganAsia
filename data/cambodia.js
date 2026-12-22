@@ -74,7 +74,21 @@ REGAN_DATA["cambodia"] = {
     pleaseDo: [
       "Complete Cambodian e-Arrival card before arrival",
       "Bring US dollars for visa and border fees"
-    ]
+    ],
+    // The official document at the bottom of the section (Irish passport)
+    entry: {
+      stamp: "Visa needed",
+      stay: "Up to 30 days",
+      cost: "About US$30, bring cash if paying on arrival",
+      toDo: [
+        "Get an e-visa before you go, or a visa on arrival",
+        ["evisa.gov.kh"],
+        "Fill in the e-Arrival card in the 7 days before you arrive (free)",
+        ["arrival.gov.kh"]
+      ],
+      passport: "At least 6 months left on it and 1 blank page",
+      checked: "December 2026"
+    }
   },
 
   /* 3. WOW. (culture and etiquette) ---------------------------------- */

@@ -67,9 +67,23 @@ REGAN_DATA["south-korea"] = {
       "Ride e-scooter without licence"
     ],
     pleaseDo: [
-      "Apply for K-ETA online before arrival",
+      "Fill in e-Arrival card online before arrival",
       "Carry your documents with you"
-    ]
+    ],
+    // The official document at the bottom of the section (Irish passport)
+    entry: {
+      stamp: "No visa needed",
+      stay: "Up to 90 days",
+      cost: "Free",
+      toDo: [
+        "Fill in the e-Arrival card in the 3 days before you arrive",
+        ["e-arrivalcard.go.kr"],
+        "No K-ETA needed",
+        ["Irish passports are exempt until 31st December 2027"]
+      ],
+      passport: "Valid for your whole stay",
+      checked: "December 2026"
+    }
   },
 
   /* 3. WOW. (culture and etiquette) ---------------------------------- */
