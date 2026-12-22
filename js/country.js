@@ -5,8 +5,9 @@
    The words themselves live in data/<country>.js.
 
    The 9 sections are listed in SECTIONS below, in the order they appear.
-   Each has a title, an icon, a little handwritten intro line, and a
-   "draw" function that turns the data into what you see on screen.
+   Each has a little handwritten intro line, and a "draw" function that
+   turns the data into what you see on screen. Their names and icons are
+   in js/sections.js.
    ===================================================================== */
 
 (function () {
@@ -45,13 +46,13 @@
   /* ---------- The 9 sections (same order for every country) ---------- */
   var SECTIONS = [
     {
-      key: "essentials", icon: "🧭", title: "The Essentials",
+      key: "essentials",
       intro: "This is very simplified so check the other sections for specifics and details.",
       // This one has its own file: js/essentials.js
       draw: function (d) { return drawEssentials(d, country); }
     },
     {
-      key: "jail", icon: "🚔", title: "Stay Out of Jail",
+      key: "jail",
       intro: "Regan please genuinely do not get imprisoned.",
       draw: function (d) {
         return (
@@ -62,7 +63,7 @@
       }
     },
     {
-      key: "wow", icon: "🙇", title: "Wow.",
+      key: "wow",
       intro: "Respect their culture - even the monk stuff.",
       draw: function (d) {
         return (
@@ -74,7 +75,7 @@
       }
     },
     {
-      key: "gettingAround", icon: "🛺", title: "Getting Around",
+      key: "gettingAround",
       intro: "You could just walk with your massive chunky backpack, but here's some alternatives.",
       draw: function (d) {
         var html =
@@ -86,7 +87,7 @@
       }
     },
     {
-      key: "phrases", icon: "💬", title: "Befriending the Locals",
+      key: "phrases",
       intro: "I wanted to include voice recordings of me saying these but time limited me.",
       draw: function (d, data) {
         var g = REGAN_DATA.general || {};
@@ -119,7 +120,7 @@
       }
     },
     {
-      key: "weather", icon: "🌧️", title: "I Love Rain",
+      key: "weather",
       intro: "Weather from February to June.",
       draw: function (d) {
         var months = (d.months || []).map(function (m) {
@@ -139,7 +140,7 @@
       }
     },
     {
-      key: "wildlife", icon: "🐍", title: "Looks Like Friend, Might Not Be",
+      key: "wildlife",
       intro: "These are no bueno.",
       draw: function (list) {
         return (list || []).map(function (a, i) {
@@ -159,7 +160,7 @@
       }
     },
     {
-      key: "woman", icon: "👩", title: "Being a Woman",
+      key: "woman",
       intro: "I think the title says it all really. I want to clearly state that these are not my beliefs and I do not control the rules and norms of these Asian countries. It's just better to be prepared than not to be.",
       draw: function (d) {
         var w = d.wps || {};
@@ -183,7 +184,7 @@
       }
     },
     {
-      key: "tshirt", icon: "👕", title: "Put That on a Tshirt",
+      key: "tshirt",
       intro: "You can go here or not. I thought it sounded cool. Do your own research though just in case.",
       draw: function (d) {
         return (
@@ -212,6 +213,7 @@
 
     // The 9 fold-out sections
     document.getElementById("sections").innerHTML = SECTIONS.map(function (s, i) {
+      var name = SECTION_NAMES[s.key];
       var part = data[s.key] || {};
       var body;
       try {
@@ -222,20 +224,21 @@
       return (
         '<details class="section" id="' + s.key + '">' +
           '<summary>' +
-            '<span class="sec-icon" aria-hidden="true">' + s.icon + '</span>' +
+            '<span class="sec-icon" aria-hidden="true">' + name.icon + '</span>' +
             '<span class="sec-text">' +
               '<span class="sec-num">' + (i + 1) + ' of ' + SECTIONS.length + '</span>' +
-              '<span class="sec-title">' + s.title + '</span>' +
+              '<span class="sec-title">' + name.title + '</span>' +
             '</span>' +
             '<span class="sec-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>' +
           '</summary>' +
           '<div class="sec-body">' +
             '<p class="sec-intro">' + s.intro + '</p>' +
             body +
+            '<a class="ask-link" href="request.html?c=' + country.id + '&s=' + s.key + '">Something wrong or missing here?</a>' +
           '</div>' +
         '</details>'
       );
-    }).join("");
+    }).join("") + requestCard(country.id);
 
     setUpBottomBar();
     setUpOpenAll();

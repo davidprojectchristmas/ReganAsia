@@ -29,6 +29,16 @@ function textOrList(value) {
   return "<p>" + txt(value) + "</p>";
 }
 
+// The button that opens the request form (home page and country pages).
+// Its title is in data/general.js.
+function requestCard(countryId) {
+  return '<a class="request-card" href="request.html' + (countryId ? "?c=" + countryId : "") + '">' +
+    '<span class="request-bell" aria-hidden="true">🛎️</span>' +
+    '<span><span class="request-title">' + txt((REGAN_DATA.general || {}).requestTitle) + '</span>' +
+    '<span class="request-sub">Ask for something to be added, changed or fixed</span></span>' +
+  '</a>';
+}
+
 /* ---------- Offline support ------------------------------------------
    Registers the service worker (sw.js), which saves every file on the
    phone so the app works with no internet. When you publish a new version,

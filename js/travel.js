@@ -9,7 +9,7 @@
                   which then slides away.
 
    Next country slides left, previous country slides right, opening a
-   country from the home page slides up, and going home slides down.
+   country or the request form slides up, and going back home slides down.
 
    To change the speed, edit the three times below (1000 = one second).
    If "Reduce Motion" is turned on in the phone's settings, it is skipped.
@@ -51,11 +51,13 @@
   // Works out where a link goes. Gives back nothing for any other link.
   function tripFor(href) {
     if (href === "index.html") return { way: "down", id: "", name: "Home" };
+    if (/^request\.html/.test(href || "")) return { way: "up", id: "", name: (REGAN_DATA.general || {}).requestTitle || "Request form" };
     var match = /^country\.html\?c=(.+)$/.exec(href || "");
     if (!match) return null;
     var place = function (id) { return COUNTRIES.findIndex(function (c) { return c.id === id; }); };
     var to = place(match[1]);
     if (to < 0) return null;
+    if (/request\.html$/.test(location.pathname)) return { way: "down", id: match[1], name: COUNTRIES[to].name };
     var from = place(new URLSearchParams(location.search).get("c"));
     return {
       way: from < 0 ? "up" : (to > from ? "next" : "prev"),
