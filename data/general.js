@@ -29,7 +29,7 @@ REGAN_DATA.general = {
   signOff: "I love you so much\nDavid",
 
   // The name of the request form. Change it here and it changes everywhere.
-  requestTitle: "Give David more work",
+  requestTitle: "Give David some work",
 
   // The (fake!) warning shown at the top of every "Befriending the Locals"
   // section. All the phrases are actually correct.
