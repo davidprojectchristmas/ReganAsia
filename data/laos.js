@@ -59,7 +59,8 @@ REGAN_DATA["laos"] = {
     bannedItems: [
       "Vapes",
       "Narcotics",
-      "RELIGIOUS LEAFLETS AND PAMPHLETS"
+      // !!! at the start makes a banned item enormous
+      "!!!RELIGIOUS LEAFLETS AND PAMPHLETS"
     ],
     doNot: [
       "Order anything prefaced by “happy” on a menu (e.g. happy pizza)",
