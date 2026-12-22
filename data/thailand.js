@@ -46,7 +46,7 @@ REGAN_DATA["thailand"] = {
       "Semi-authoritarian",
       "Has a King"
     ],
-    emergency: "1155\n(guaranteed English-speaking operators)",
+    emergency: "1155\n(guaranteed English-speaking operators)\n1669\n(ambulance)",
     embassy: "+66 2 016 1360",
     religions: "Buddhism"
   },
