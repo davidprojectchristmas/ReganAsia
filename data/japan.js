@@ -80,20 +80,53 @@ REGAN_DATA["japan"] = {
   },
 
   /* 3. WOW. (culture and etiquette) ---------------------------------- */
-  wow: {
-    dress: [
-      "TODO: What to wear (temples, cities, beaches)"
+  wow: [
+    "👗 Dress neatly and show little skin",
+    "👟 Most buildings with floor seating require shoes off",
+    [
+      "Look for a shoe rack or line of shoes to check",
+      "Must take off slippers on the straw mats",
+      ["Walk in socks or barefoot"],
+      "Many toilets have toilet slippers",
+      ["Remember to change back when you finish"]
     ],
-    greetings: [
-      "TODO: How people greet each other"
+    "🙇 Bow when greeting, thanking or apologising",
+    ["For visitors, a nod can be fine"],
+    "🤲 Give and receive things with both hands",
+    "Temple etiquette",
+    [
+      "Bow once when walking through a torii",
+      ["Torii = big gate at a shrine"],
+      "Walk on the sides of paths",
+      ["The middle is for the gods"],
+      "Rinse hands and mouth before praying",
+      "Throwing a coin in the offering box is customary",
+      ["5 yen is considered lucky"],
+      "Extinguish lighted incense by waving your hand",
+      ["Do not blow it out"]
     ],
-    dining: [
-      "TODO: Table manners and eating customs"
+    "♨️ Tattoos are banned at Onsen",
+    ["Onsen = hot springs bathing"],
+    "Dining",
+    [
+      "Say “itadakimasu” before eating and “gochisousama” after",
+      "Do not pass food from your chopsticks to someone else",
+      [
+        "This is the custom after a cremation",
+        "Put the food on their plate"
+      ],
+      "Do not spear food with chopsticks or tap them off the bowl",
+      "Slurping noodles and broth is normal",
+      "Lifting the rice bowl to your mouth is normal",
+      "Never leave chopsticks straight up in a rice bowl",
+      "Do not tip - they may chase you to return it",
+      "Pay with the little tray by the till",
+      ["Many smaller places only accept cash"]
     ],
-    social: [
-      "TODO: Social norms worth knowing"
-    ]
-  },
+    "🍙 Do not eat while walking",
+    "🗑️ Public bins are rare",
+    "🤧 Do not blow your nose in public"
+  ],
 
   /* 4. GETTING AROUND ------------------------------------------------ */
   gettingAround: {

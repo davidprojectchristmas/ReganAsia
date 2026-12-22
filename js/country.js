@@ -60,14 +60,8 @@
     {
       key: "wow",
       intro: "Respect their culture - even the monk stuff.",
-      draw: function (d) {
-        return (
-          '<h4>👗 What to wear</h4>' + textOrList(d.dress) +
-          '<h4>👋 Saying hello</h4>' + textOrList(d.greetings) +
-          '<h4>🥢 At the table</h4>' + textOrList(d.dining) +
-          '<h4>🤝 Social norms</h4>' + textOrList(d.social)
-        );
-      }
+      // This one has its own file: js/wow.js
+      draw: function (d) { return drawWow(d, country); }
     },
     {
       key: "gettingAround",

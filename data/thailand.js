@@ -88,20 +88,56 @@ REGAN_DATA["thailand"] = {
   },
 
   /* 3. WOW. (culture and etiquette) ---------------------------------- */
-  wow: {
-    dress: [
-      "TODO: What to wear (temples, cities, beaches)"
+  wow: [
+    "🤫 If everyone stands and is quiet, copy them",
+    [
+      "In respect of the nation and the Royal Family",
+      [
+        "Happens at 8:00am and 6:00pm in urban areas when national anthem plays",
+        "Also happens before films in cinemas"
+      ]
     ],
-    greetings: [
-      "TODO: How people greet each other"
+    "🙏 Return a wai if greeted with one",
+    [
+      "Wai = palms together, small bow",
+      [
+        "Do not need to start a wai, just return it",
+        "Not for staff or children - smile is enough",
+        "Only shake hands if offered first"
+      ]
     ],
-    dining: [
-      "TODO: Table manners and eating customs"
+    "✋ Don’t touch people’s heads",
+    "🦶 Don’t point your feet at people or Buddha images",
+    "Temple etiquette",
+    [
+      "Sit with feet tucked behind you",
+      "Ensure knees and shoulders are covered",
+      "Take shoes off before entry",
+      ["Also applies to homes"]
     ],
-    social: [
-      "TODO: Social norms worth knowing"
-    ]
-  },
+    "Monks",
+    [
+      "Do not touch a monk or his robes",
+      "To give a monk something, put it on the ground or pass it through another man",
+      "Let monks pass on footpaths",
+      "Don’t sit next to them on public transport",
+      "Sit lower than monks and Buddha statues when possible"
+    ],
+    "Dining",
+    [
+      "Spoon right hand, fork left hand",
+      [
+        "Fork pushes food onto spoon only",
+        ["Don’t put fork in your mouth"]
+      ],
+      "Chopsticks for noodles only",
+      "Dishes are shared often",
+      ["Use serving spoon, not own spoon"],
+      "Sticky rice eaten by hand",
+      ["Roll into a ball and scoop food"]
+    ],
+    "Keep calm - raising your voice would “lose face”"
+  ],
 
   /* 4. GETTING AROUND ------------------------------------------------ */
   gettingAround: {

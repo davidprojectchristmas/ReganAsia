@@ -92,20 +92,54 @@ REGAN_DATA["cambodia"] = {
   },
 
   /* 3. WOW. (culture and etiquette) ---------------------------------- */
-  wow: {
-    dress: [
-      "TODO: What to wear (temples, cities, beaches)"
+  wow: [
+    "In Angkor Wat (world’s largest religious monument)",
+    ["Ensure knees and shoulders covered"],
+    "🙏 Greet with the sampeah",
+    [
+      "Sampeah = palms together, small bow",
+      [
+        "Higher hands and lower bow, more respect",
+        "Raise hands to face height for monks"
+      ],
+      "Always return the sampeah"
     ],
-    greetings: [
-      "TODO: How people greet each other"
+    "🚻 Men and women do not touch while greeting",
+    "👒 Take any hat off when speaking to elders/monks",
+    "✋ Don’t touch people’s heads",
+    "Monks",
+    [
+      "Do not touch a monk or his robes",
+      "To give a monk something, put it on the ground or pass it through another man",
+      "Let monks pass on footpaths",
+      "Don’t sit next to them on public transport",
+      "Sit lower than monks and Buddha statues when possible"
     ],
-    dining: [
-      "TODO: Table manners and eating customs"
+    "🪑 Don’t put your feet up on tables",
+    "🦶 Don’t point your feet at people or Buddha images",
+    "🦵 Don’t stretch your legs out in front of other people when sitting",
+    "🍬 Do not give sweets or money to children",
+    ["Includes buying things from child sellers"],
+    "Dining",
+    [
+      "Spoon right hand, fork left hand",
+      [
+        "Fork pushes food onto spoon only",
+        ["Don’t put fork in your mouth"]
+      ],
+      "Chopsticks for noodles only",
+      "Dishes are shared often",
+      ["Use serving spoon, not own spoon"],
+      "Sticky rice eaten by hand",
+      [
+        "Roll into a ball and scoop food",
+        "Put lid back on rice basket when finished"
+      ],
+      "Wait until elders have started eating before eating",
+      "Leave a small bit of food on your plate to show there wasn’t too little"
     ],
-    social: [
-      "TODO: Social norms worth knowing"
-    ]
-  },
+    "Keep calm - raising your voice would “lose face”"
+  ],
 
   /* 4. GETTING AROUND ------------------------------------------------ */
   gettingAround: {

@@ -92,20 +92,44 @@ REGAN_DATA["china"] = {
   },
 
   /* 3. WOW. (culture and etiquette) ---------------------------------- */
-  wow: {
-    dress: [
-      "TODO: What to wear (temples, cities, beaches)"
+  wow: [
+    "Temple etiquette",
+    [
+      "Ensure shoulders and knees are covered",
+      "Step over the raised threshold at the bottom of doorways",
+      ["They house protective spirits"],
+      "Walk clockwise and don’t point"
     ],
-    greetings: [
-      "TODO: How people greet each other"
+    "👟 May need to take off shoes if you see a shoe rack",
+    "🤝 Greet with nod or gentle handshake",
+    ["Reserved greetings are normal, not rude"],
+    "🤲 Give and receive everything with both hands",
+    "📇 If given a business card, look at it briefly and do not put it in your back pocket",
+    "😊 Politely brush off compliments",
+    "🕰️ Never give a clock as a gift",
+    ["It is close to the Chinese phrase for seeing someone to their death"],
+    "💀 Avoid the number four - don’t do things in fours",
+    ["Sounds like death"],
+    "🎁 Don’t use white and black wrapping, or white flowers",
+    [
+      "These colours are for funerals",
+      "Instead use red",
+      ["Considered lucky"]
     ],
-    dining: [
-      "TODO: Table manners and eating customs"
-    ],
-    social: [
-      "TODO: Social norms worth knowing"
+    "Dining",
+    [
+      "Wait until elders have started eating before eating",
+      "Never leave chopsticks straight up in a rice bowl",
+      "Don’t tap your bowl with the chopsticks",
+      "Don’t point or wave your chopsticks",
+      "Don’t flip a whole fish over to reach the other side",
+      ["Bad luck"],
+      "Leave a little food on your plate if you are full",
+      ["A clean plate shows you want more"],
+      "Don’t refuse tea if offered",
+      ["Tap table with 2 fingers to thank them"]
     ]
-  },
+  ],
 
   /* 4. GETTING AROUND ------------------------------------------------ */
   gettingAround: {

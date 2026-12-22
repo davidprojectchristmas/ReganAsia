@@ -84,20 +84,42 @@ REGAN_DATA["vietnam"] = {
   },
 
   /* 3. WOW. (culture and etiquette) ---------------------------------- */
-  wow: {
-    dress: [
-      "TODO: What to wear (temples, cities, beaches)"
+  wow: [
+    "🧣 Cover shoulders and thighs in pagodas and temples",
+    "👟 Take off shoes and hat before entering home or temple",
+    "👋 Greet with “Xin chào” (sin-chow) and a smile",
+    [
+      "Handshakes are the norm, unless between genders; then use traditional greeting",
+      "Traditional greeting involves palms together, slight bow",
+      "Greet the oldest person first"
     ],
-    greetings: [
-      "TODO: How people greet each other"
+    "🧓 Stand when elders enter a room",
+    "🤲 Give and take items with right hand or both",
+    ["Never use just your left hand"],
+    "✋ Don’t touch people’s heads or strangers",
+    "🪑 Don’t put your feet up on tables",
+    "👉 Don’t point at someone with just one finger",
+    [
+      "It is how the Vietnamese call someone an animal",
+      "Use your whole hand, palm up"
     ],
-    dining: [
-      "TODO: Table manners and eating customs"
+    "👋 To call someone over, wave with fingers down - not up",
+    "🦶 Don’t point your feet at people or Buddha images",
+    "Dining",
+    [
+      "Wait until elders have started eating before eating",
+      "Never leave chopsticks straight up in a rice bowl",
+      "Don’t tap your bowl with the chopsticks",
+      ["It calls hungry spirits"],
+      "Don’t point or wave your chopsticks",
+      "Lifting a rice bowl to your mouth is normal",
+      "Accept food your host places in your bowl",
+      ["It is a sign of warmth"],
+      "Don’t refuse tea if offered"
     ],
-    social: [
-      "TODO: Social norms worth knowing"
-    ]
-  },
+    "Keep calm - raising your voice would “lose face”",
+    "💸 If haggling, haggle cheerfully"
+  ],
 
   /* 4. GETTING AROUND ------------------------------------------------ */
   gettingAround: {

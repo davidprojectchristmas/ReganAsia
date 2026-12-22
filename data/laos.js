@@ -98,20 +98,58 @@ REGAN_DATA["laos"] = {
   },
 
   /* 3. WOW. (culture and etiquette) ---------------------------------- */
-  wow: {
-    dress: [
-      "TODO: What to wear (temples, cities, beaches)"
+  wow: [
+    "🧣 Stay covered from shoulder to shin",
+    "Temple etiquette",
+    [
+      "Ensure knees and shoulders are covered",
+      "Bring a wrap",
+      "May need to wear Lao skirt if shorts/skirt not long enough",
+      "Take shoes off before entry",
+      ["Also applies to homes"],
+      "Walk around clockwise",
+      "Do not cross between a praying person and their Buddha",
+      "Do not eat and drink",
+      "Do not pose with Buddha statues"
     ],
-    greetings: [
-      "TODO: How people greet each other"
+    "🙏 Greet people with “Sabaidee” and a nop",
+    [
+      "Nop = palms together at chest level, small bow",
+      ["Nop is only for equals and those senior to you"]
     ],
-    dining: [
-      "TODO: Table manners and eating customs"
+    "🤲 Give and receive things with your right hand",
+    ["For extra politeness, support right elbow with left hand"],
+    "✋ Don’t touch people’s heads",
+    "🚷 Don’t step over someone sitting down or food",
+    "🪑 Don’t put your feet up on tables",
+    "🦶 Don’t point your feet at people or Buddha images",
+    "Monks",
+    [
+      "Do not touch a monk or his robes",
+      "To give a monk something, put it on the ground or pass it through another man",
+      "Let monks pass on footpaths",
+      "Don’t sit next to them on public transport",
+      "Sit lower than monks and Buddha statues when possible"
     ],
-    social: [
-      "TODO: Social norms worth knowing"
-    ]
-  },
+    "Dining",
+    [
+      "Spoon right hand, fork left hand",
+      [
+        "Fork pushes food onto spoon only",
+        ["Don’t put fork in your mouth"]
+      ],
+      "Chopsticks for noodles only",
+      "Dishes are shared often",
+      ["Use serving spoon, not own spoon"],
+      "Sticky rice eaten by hand",
+      [
+        "Roll into a ball and scoop food",
+        "Put lid back on rice basket when finished"
+      ],
+      "Wait until elders have started eating before eating"
+    ],
+    "Keep calm - raising your voice would “lose face”"
+  ],
 
   /* 4. GETTING AROUND ------------------------------------------------ */
   gettingAround: {

@@ -85,20 +85,37 @@ REGAN_DATA["south-korea"] = {
   },
 
   /* 3. WOW. (culture and etiquette) ---------------------------------- */
-  wow: {
-    dress: [
-      "TODO: What to wear (temples, cities, beaches)"
+  wow: [
+    "👟 Most buildings with floor seating require shoes off",
+    ["Look for a shoe rack to check"],
+    "🙇 Bow when greeting, thanking or apologising",
+    "🤲 Give or receive things with both hands",
+    "🎂 Asking someone their age is considered a polite way to get to know them",
+    "🤰 Do not sit on pink public transport seats",
+    ["Reserved for pregnant women"],
+    "🚇 Seats at each end of a carriage are for the elderly and disabled",
+    "🖍️ Never write a living person’s name in red ink",
+    [
+      "Seen as wishing them dead",
+      "Use black or blue ink"
     ],
-    greetings: [
-      "TODO: How people greet each other"
+    "💀 Four is an unlucky number - may be replaced with the letter F",
+    "Dining",
+    [
+      "Wait until elders have started eating before eating",
+      "Eat rice and soup with a spoon, side dishes with chopsticks",
+      ["Never eat both together"],
+      "Do not lift the rice bowl to your mouth",
+      "Never leave chopsticks straight up in a rice bowl",
+      "Do not blow your nose at the table",
+      "Do not tip - a polite thank you is better"
     ],
-    dining: [
-      "TODO: Table manners and eating customs"
-    ],
-    social: [
-      "TODO: Social norms worth knowing"
-    ]
-  },
+    "🧓 Respect your elders",
+    ["Let them sit, eat and leave first"],
+    "🗑️ Public rubbish bins are rare",
+    "🤐 Do not compare Japanese things to Korean things",
+    ["The history between the countries is a sore subject"]
+  ],
 
   /* 4. GETTING AROUND ------------------------------------------------ */
   gettingAround: {
