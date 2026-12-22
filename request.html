@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Regan’s Asia</title>
+
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0b2a1f">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Regan’s Asia">
+  <link rel="apple-touch-icon" href="images/icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="images/icons/icon-192.png">
+
+  <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/travel.js"></script>  <!-- up here so the travel animation is ready before the page shows -->
+</head>
+<!--
+  THE REQUEST FORM. Regan's answers become a text message, which she sends
+  with the iPhone's own share menu. Nothing is sent by the website itself.
+
+  - The form's name is in data/general.js.
+  - The questions are below. The answers to choose from are in js/request.js.
+-->
+<body class="page-request">
+
+  <header class="form-header wrap">
+    <span class="form-bell" aria-hidden="true">🛎️</span>
+    <h1 class="form-title" id="form-title"></h1>
+  </header>
+
+  <main class="wrap">
+
+    <!-- Shown if she opens the form somewhere new while an old request is still in it -->
+    <div class="old-request" id="old-request" hidden>
+      <p id="old-request-text"></p>
+      <button class="btn-plain" id="start-new" type="button"></button>
+    </div>
+
+    <form class="form" id="form" autocomplete="off" novalidate>
+
+      <fieldset>
+        <legend>What do you want?</legend>
+        <div class="choices" id="type-choices"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Where are you on about?</legend>
+        <div class="choices two-across" id="country-choices"></div>
+        <div class="extra" id="new-country-box" hidden>
+          <label for="new-country">Which new country?</label>
+          <input type="text" id="new-country" autocapitalize="words" enterkeyhint="done">
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Which section?</legend>
+        <p class="hint">Pick as many as you like.</p>
+        <div class="choices" id="section-choices"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Tell me everything</legend>
+        <label for="request-text">The request</label>
+        <textarea id="request-text" rows="6" aria-required="true" aria-describedby="request-error"
+                  placeholder="What should it say, or what do you want to know?"></textarea>
+        <p class="form-error" id="request-error" role="alert"></p>
+        <label for="link">A link or place name <span class="optional">(optional)</span></label>
+        <input type="text" id="link" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done"
+               aria-describedby="link-hint">
+        <p class="hint" id="link-hint">Helps me find the exact hostel, temple or café.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>How badly do you need it?</legend>
+        <div class="choices" id="needed-choices"></div>
+        <div class="extra" id="date-box" hidden>
+          <label for="date">When do you get there? <span class="optional">(optional)</span></label>
+          <input type="date" id="date">
+        </div>
+      </fieldset>
+
+      <div class="form-end">
+        <button class="btn-send" id="send" type="button">Send</button>
+        <p class="form-status" id="status" role="status"></p>
+
+        <!-- Only shown if the share menu isn't available -->
+        <div class="copy-box" id="copy-box" hidden>
+          <label for="message">The share menu didn’t open. Copy this and paste it into a message to me:</label>
+          <textarea id="message" rows="9" readonly></textarea>
+          <button class="btn-plain" id="copy" type="button">Copy message</button>
+        </div>
+
+        <p class="hint">No signal? Fill it in now and press Send when you’re back online. Your answers are saved.</p>
+        <p class="hint">Got photos? Send them in the same chat afterwards.</p>
+        <button class="btn-plain" id="clear" type="button">Clear form</button>
+      </div>
+    </form>
+  </main>
+
+  <nav class="bottom-bar" id="bottom-bar"></nav>
+
+  <script src="js/countries.js"></script>
+  <script src="data/general.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/sections.js"></script>
+  <script src="js/request.js"></script>
+</body>
+</html>

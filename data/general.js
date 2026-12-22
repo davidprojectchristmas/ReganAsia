@@ -28,6 +28,9 @@ REGAN_DATA.general = {
   // To start a new line, type \n inside the quote marks, e.g. "Line one\nLine two"
   signOff: "I love you so much\nDavid",
 
+  // The name of the request form. Change it here and it changes everywhere.
+  requestTitle: "Speak to the Manager",
+
   // The (fake!) warning shown at the top of every "Befriending the Locals"
   // section. All the phrases are actually correct.
   phraseWarning: "One of these phrases does not mean what it says it means. Instead it is something extremely offensive in this nation's culture. This part would be too helpful otherwise."

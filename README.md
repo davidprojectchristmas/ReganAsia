@@ -8,7 +8,7 @@ Once it's added to the iPhone Home Screen, it works with no internet.
 | Folder / file | What it is | Do you edit it? |
 |---|---|---|
 | `data/thailand.js` … `data/japan.js` | **All the words for each country** (one file per country) | ✅ Yes, this is where the content goes |
-| `data/general.js` | Home page title, your handwritten note, the fake phrase warning | ✅ Yes |
+| `data/general.js` | Home page title, your handwritten note, the fake phrase warning, the name of the request form | ✅ Yes |
 | `js/countries.js` | The list of countries in travel order, with local names and taglines | Only to change taglines |
 | `images/essentials/` | Put the opening picture and currency picture for each country here | ✅ Add photos |
 | `images/wildlife/` | Put animal photos here (about 600px wide, `.jpg` or `.webp`) | ✅ Add photos |
@@ -18,6 +18,8 @@ Once it's added to the iPhone Home Screen, it works with no internet.
 | `js/travel.js` | The plane animation between pages | Only to change its speed |
 | `country.html` + `js/country.js` | The one shared template for all 7 country pages | Only to change the design |
 | `js/essentials.js` | Draws The Essentials as a scrapbook | Only to change the design |
+| `js/sections.js` | The names and icons of the 9 sections | Only to rename a section |
+| `request.html` + `js/request.js` | The request form Regan uses to ask for changes | Only to change its questions |
 | `css/style.css` | All the colours and styling, including each country's theme | Only to change the design |
 | `fonts/`, `images/icons/` | Fonts and the app icon | No |
 

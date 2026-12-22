@@ -28,6 +28,7 @@
     );
   }).join("");
   document.getElementById("route").innerHTML = html;
+  document.getElementById("request").innerHTML = requestCard();
 
   // Show which version of the guide is saved on the phone (handy for checking updates)
   if (window.caches) {
