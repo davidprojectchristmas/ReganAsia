@@ -23,7 +23,6 @@ REGAN_DATA["japan"] = {
   // here, e.g. "images/essentials/japan-money.jpg". Use "" for no picture.
   essentials: {
     image: "images/essentials/japan-person.webp",   // picture at the very top
-    imageTitle: "Person",   // small title above it ("" for none)
     capital: "Tokyo",
     languages: "**Japanese**",
     englishSpeakers: "10%",
@@ -31,8 +30,8 @@ REGAN_DATA["japan"] = {
     currency: "Japanese yen",
     currencyImage: "images/essentials/japan-money.webp",  // picture under the currency
     holidays: [
-      "**15th-16th May** - Kanda Matsuri festival",
-      "**21st-23rd May** - Sanja Matsuri festival"
+      "**15th-16th May** - Kanda Matsuri festival (not confirmed: could be a week earlier, around 8th-9th May)",
+      "**14th-16th May** - Sanja Matsuri festival (very likely, but check the Asakusa Shrine website first)"
     ],
     roadSide: "Left (Irish)",
     politics: [

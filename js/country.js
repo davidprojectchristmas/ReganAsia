@@ -61,8 +61,7 @@
           ["Irish embassy number", d.embassy, "phone"],
           ["Main religions", d.religions]
         ];
-        var top = d.imageTitle ? '<p class="img-title">' + txt(d.imageTitle) + '</p>' : '';
-        return top + picture(d.image) + '<dl class="facts">' + rows.map(function (r) {
+        return picture(d.image) + '<dl class="facts">' + rows.map(function (r) {
           var value = Array.isArray(r[1]) ? textOrList(r[1]) : txt(r[1]);
           if (/phone/.test(r[2])) value = callable(value);
           return '<div class="fact ' + (r[2] || "") + '"><dt>' + r[0] + '</dt><dd>' + value + picture(r[3]) + '</dd></div>';

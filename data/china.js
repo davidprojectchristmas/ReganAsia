@@ -23,7 +23,6 @@ REGAN_DATA["china"] = {
   // here, e.g. "images/essentials/china-money.jpg". Use "" for no picture.
   essentials: {
     image: "images/essentials/china-person.webp",   // picture at the very top
-    imageTitle: "Person",   // small title above it ("" for none)
     capital: "Beijing",
     languages: "Official = **Mandarin**",
     englishSpeakers: "1%",
@@ -34,7 +33,7 @@ REGAN_DATA["china"] = {
     ],
     currencyImage: "images/essentials/china-money.webp",  // picture under the currency
     holidays: [
-      "**Mid April** - Water-Splashing Festival",
+      "**Mid April** - Water-Splashing Festival (exact dates not confirmed: most likely 13th-15th April)",
       "**1st-5th May** - Labour Day “Golden Week”",
       ["Extremely busy for tourism"]
     ],

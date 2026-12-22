@@ -23,7 +23,6 @@ REGAN_DATA["laos"] = {
   // here, e.g. "images/essentials/laos-money.jpg". Use "" for no picture.
   essentials: {
     image: "images/essentials/laos-person.webp",   // picture at the very top
-    imageTitle: "Person",   // small title above it ("" for none)
     capital: "Vientiane",
     languages: [
       "Official = **Lao**",
@@ -38,7 +37,7 @@ REGAN_DATA["laos"] = {
     currencyImage: "images/essentials/laos-money.webp",  // picture under the currency
     holidays: [
       "**8th March** - International Women’s Day",
-      "**14th-16th April** - Pi Mai (Lao New Year)",
+      "**14th-16th April** - Pi Mai, Lao New Year (might start a day earlier, on the 13th)",
       ["Largest festival of the year", "Involves large water fight"]
     ],
     roadSide: "Right (not Irish)",
@@ -47,7 +46,7 @@ REGAN_DATA["laos"] = {
       "One party, no opposition",
       "Censorship, surveillance, no protests"
     ],
-    emergency: "1192\n(tourist number)",
+    emergency: "1192 - Tourist number\n1195 - Ambulance\n1191 - Police",
     embassy: "No Irish embassy in Laos. Must contact Vietnam embassy:\n+84 24 3974 3291",
     religions: [
       "Buddhism",

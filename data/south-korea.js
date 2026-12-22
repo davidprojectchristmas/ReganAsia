@@ -23,7 +23,6 @@ REGAN_DATA["south-korea"] = {
   // here, e.g. "images/essentials/south-korea-money.jpg". Use "" for no picture.
   essentials: {
     image: "images/essentials/south-korea-person.webp",   // picture at the very top
-    imageTitle: "Person",   // small title above it ("" for none)
     capital: "Seoul",
     languages: "Official = **Korean**",
     englishSpeakers: "25%",
@@ -33,7 +32,7 @@ REGAN_DATA["south-korea"] = {
     holidays: [
       "**1st May** - Labour Day",
       "**5th May** - Children’s Day",
-      "**8th May** - Lotus Lantern Festival",
+      "**8th May** - Lotus Lantern Festival (not confirmed: best guess from other years, which put it on the weekend before Buddha’s Birthday)",
       "**13th May** - Buddha’s Birthday"
     ],
     roadSide: "Right (not Irish)",

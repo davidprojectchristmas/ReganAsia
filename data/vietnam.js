@@ -23,7 +23,6 @@ REGAN_DATA["vietnam"] = {
   // here, e.g. "images/essentials/vietnam-money.jpg". Use "" for no picture.
   essentials: {
     image: "images/essentials/vietnam-person.webp",   // picture at the very top
-    imageTitle: "Person",   // small title above it ("" for none)
     capital: "Hanoi",
     languages: "Official = **Vietnamese**",
     englishSpeakers: "10%",

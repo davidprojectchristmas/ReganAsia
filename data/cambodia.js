@@ -23,7 +23,6 @@ REGAN_DATA["cambodia"] = {
   // here, e.g. "images/essentials/cambodia-money.jpg". Use "" for no picture.
   essentials: {
     image: "images/essentials/cambodia-person.webp",   // picture at the very top
-    imageTitle: "Person",   // small title above it ("" for none)
     capital: "Phnom Penh",
     languages: "Official = **Khmer**",
     englishSpeakers: "22%",
@@ -35,7 +34,7 @@ REGAN_DATA["cambodia"] = {
     currencyImage: "images/essentials/cambodia-money.webp",  // picture under the currency
     holidays: [
       "**8th March** - International Women’s Day",
-      "**14th-16th April** - Choul Chnam Thmey (Khmer New Year)",
+      "**14th-16th April** - Choul Chnam Thmey, Khmer New Year (expected dates: could still shift slightly)",
       ["Largest festival of the year", "Involves large water fight"],
       "**1st May** - Labour Day"
     ],
