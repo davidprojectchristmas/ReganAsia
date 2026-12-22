@@ -21,9 +21,8 @@ function drawWow(list, country) {
   var tiles = [];
 
   groups(list).forEach(function (g) {
-    // Split "🦶 Don't point..." into the emoji and the words
-    var match = g.text.match(/^([^\p{L}\p{N}\s“‘"']+)\s+([^]+)$/u);
-    var rule = { icon: match ? match[1] : "", text: match ? match[2] : g.text, notes: g.notes };
+    var parts = splitEmoji(g.text);
+    var rule = { icon: parts.icon, text: parts.text, notes: g.notes };
     var special =
       /^(temple etiquette|in angkor)/i.test(rule.text) ? temple :
       /^monks/i.test(rule.text) ? monks :
@@ -47,17 +46,17 @@ function drawWow(list, country) {
   }
 
   function plain(r) {
-    return '<div class="wow-rule">' + icon(r) + '<div><h4>' + txt(r.text) + '</h4>' + notes(r.notes) + '</div></div>';
+    return '<div class="wow-rule">' + icon(r) + '<div><h4>' + txt(r.text) + '</h4>' + notesList(r.notes) + '</div></div>';
   }
 
   function temple(r) {
     var type = { cambodia: "angkor", china: "pagoda", japan: "torii" }[country.id] || "gable";
     return '<div class="wow-temple ' + type + '">' + TEMPLES[type] +
-      '<div class="wow-inside"><h4>' + txt(r.text) + '</h4>' + notes(r.notes) + '</div></div>';
+      '<div class="wow-inside"><h4>' + txt(r.text) + '</h4>' + notesList(r.notes) + '</div></div>';
   }
 
   function monks(r) {
-    return '<div class="wow-monks">' + MONK + '<h4>' + txt(r.text) + '</h4>' + notes(r.notes) + '</div>';
+    return '<div class="wow-monks">' + MONK + '<h4>' + txt(r.text) + '</h4>' + notesList(r.notes) + '</div>';
   }
 
   // The cutlery depends on what the notes talk about
@@ -73,25 +72,17 @@ function drawWow(list, country) {
         '<circle cx="180" cy="85" r="69" fill="none" stroke="var(--accent)" stroke-width="4"/>' +
         '<circle cx="180" cy="85" r="50" fill="none" stroke="#dcd5c2" stroke-width="1.5"/>' + cutlery +
       '</svg><h4>' + txt(r.text) + '</h4></div>' +
-      '<div class="wow-menu">' + notes(r.notes) + '</div></div>';
+      '<div class="wow-menu">' + notesList(r.notes) + '</div></div>';
   }
 
   function poster(r) {
     var parts = r.text.split(/\s+[-–]\s+/);
     return '<div class="wow-poster"><h4>' + txt(parts[0]) + '</h4>' +
-      (parts[1] ? '<p>' + txt(parts.slice(1).join(" - ")) + '</p>' : '') + notes(r.notes) + '</div>';
+      (parts[1] ? '<p>' + txt(parts.slice(1).join(" - ")) + '</p>' : '') + notesList(r.notes) + '</div>';
   }
 
   function icon(r) {
     return '<span class="wow-icon" aria-hidden="true">' + (r.icon || "📌") + '</span>';
-  }
-
-  // Notes can have their own notes, as deep as you like
-  function notes(items) {
-    if (!items.length) return "";
-    return '<ul>' + groups(items).map(function (g) {
-      return '<li>' + txt(g.text) + notes(g.notes) + '</li>';
-    }).join("") + '</ul>';
   }
 }
 

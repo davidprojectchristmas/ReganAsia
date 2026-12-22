@@ -119,17 +119,43 @@ REGAN_DATA["south-korea"] = {
 
   /* 4. GETTING AROUND ------------------------------------------------ */
   gettingAround: {
+    keyIssue: [
+      "Google Maps only partly works for public transport",
+      ["No walking or driving directions"],
+      "Naver Map is the local alternative"
+    ],
     transport: [
-      "TODO: Main ways to get around (trains, buses, boats, tuk-tuks...)"
+      "🚄 High speed train - KTX",
+      ["Can book online at letskorail.com"],
+      "🚇 Subways and buses",
+      "✈️ Flights",
+      "⛴️ Ferries",
+      "🚕 Taxis"
     ],
     taxiApps: [
-      "TODO: Which taxi apps to download"
+      "K.Ride",
+      ["Specific tourist taxi app"],
+      "Uber",
+      ["Also works in Korea"]
     ],
     payment: [
-      "TODO: How to pay for public transport (cash, card, travel card)"
-    ],
-    // Only needed for China. Leave as "" for other countries and it will be hidden.
-    mapsNote: ""
+      "Korail pass",
+      [
+        "Unlimited train pass only available for foreign tourists",
+        "Only useful for long multi-leg train journeys"
+      ],
+      "Can’t tap contactless on transport gates",
+      [
+        "Instead get T-Money card",
+        [
+          "Pretty much a Korean version of the Leap Card",
+          "Can buy in shops"
+        ],
+        "Top up T-Money card with cash, or by card at many Seoul subway stations"
+      ],
+      "Climate card (Seoul only)",
+      "⚠️ Remember to tap off buses"
+    ]
   },
 
   /* 5. BEFRIENDING THE LOCALS (phrases) ------------------------------ */

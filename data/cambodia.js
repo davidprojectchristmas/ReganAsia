@@ -144,16 +144,36 @@ REGAN_DATA["cambodia"] = {
   /* 4. GETTING AROUND ------------------------------------------------ */
   gettingAround: {
     transport: [
-      "TODO: Main ways to get around (trains, buses, boats, tuk-tuks...)"
+      "🚌 Buses",
+      [
+        "Giant Ibis and Mekong Express are safe premium companies",
+        ["Because they keep 2 drivers on overnight trips"],
+        "Other buses are far less safe"
+      ],
+      "✈️ Flights",
+      [
+        "2 flights per day between Phnom Penh and Siem Reap",
+        ["(centre SE and centre NW)"],
+        "Airports are out of town"
+      ],
+      "🛺 Tuk-tuks (also called remorks from the French ‘remorque’ which = trailer)",
+      [
+        "Main form of transport used around towns",
+        "Agree price before getting in"
+      ],
+      "🛵 Scooters",
+      ["Need licence to legally ride alone"],
+      "⚠️ Watch out for bag snatchers on motorbikes and landmines"
     ],
     taxiApps: [
-      "TODO: Which taxi apps to download"
+      "Grab",
+      "⚠️ Use licensed taxis or a hotel pick-up from airports"
     ],
     payment: [
-      "TODO: How to pay for public transport (cash, card, travel card)"
-    ],
-    // Only needed for China. Leave as "" for other countries and it will be hidden.
-    mapsNote: ""
+      "Many prices are in dollars and change given in riel",
+      "Tuk-tuks mainly take cash",
+      "Bakong Tourists app is the national bank’s app for visitors - link a card"
+    ]
   },
 
   /* 5. BEFRIENDING THE LOCALS (phrases) ------------------------------ */

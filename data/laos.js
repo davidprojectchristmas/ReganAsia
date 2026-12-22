@@ -154,16 +154,38 @@ REGAN_DATA["laos"] = {
   /* 4. GETTING AROUND ------------------------------------------------ */
   gettingAround: {
     transport: [
-      "TODO: Main ways to get around (trains, buses, boats, tuk-tuks...)"
+      "🚆 Train",
+      [
+        "Links to Chinese border",
+        "Don’t buy on the day of travel as often sell out",
+        "Can buy at ticket offices in town if actual station is far away"
+      ],
+      "🚌 Buses and minivans",
+      [
+        "Can drive dangerously",
+        "Go places trains don’t"
+      ],
+      "✈️ Flights",
+      ["Several domestic airports"],
+      "🛶 Slow boat",
+      ["2 days down the Mekong river"],
+      "🛟 Tubing",
+      [
+        "Involves going down river on inflatable",
+        "Several deaths each year"
+      ],
+      "🛺 Tuk-tuks",
+      "🛵 Scooters",
+      ["Never give passport as deposit"]
     ],
     taxiApps: [
-      "TODO: Which taxi apps to download"
+      "LOCA",
+      ["The main app used"]
     ],
     payment: [
-      "TODO: How to pay for public transport (cash, card, travel card)"
-    ],
-    // Only needed for China. Leave as "" for other countries and it will be hidden.
-    mapsNote: ""
+      "Most tuk-tuks and local buses only accept cash",
+      "For train ticket, if LCR app doesn’t let you sign up, some websites like 12Go or Baolau take Irish cards"
+    ]
   },
 
   /* 5. BEFRIENDING THE LOCALS (phrases) ------------------------------ */

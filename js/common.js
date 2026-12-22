@@ -40,6 +40,22 @@ function groups(value) {
   return list;
 }
 
+// Splits "🦶 Don't point..." into the emoji and the words
+function splitEmoji(text) {
+  var match = text.match(/^([^\p{L}\p{N}\s“‘"'(]+)\s+([^]+)$/u);
+  return { icon: match ? match[1] : "", text: match ? match[2] : text };
+}
+
+// A bullet list where notes can have their own notes, as deep as you like.
+// A line starting with ⚠️ stands out as a warning.
+function notesList(items) {
+  if (!items || !items.length) return "";
+  return "<ul>" + groups(items).map(function (g) {
+    var warning = g.text.indexOf("⚠️") === 0;
+    return (warning ? '<li class="go-alert">' : "<li>") + txt(g.text) + notesList(g.notes) + "</li>";
+  }).join("") + "</ul>";
+}
+
 // The button that opens the request form (home page and country pages).
 // Its title is in data/general.js.
 function requestCard(countryId) {
