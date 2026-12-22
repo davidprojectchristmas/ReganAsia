@@ -29,6 +29,17 @@ function textOrList(value) {
   return "<p>" + txt(value) + "</p>";
 }
 
+// Pairs each line with the indented lines underneath it:
+// [ "Fruit", [ "Apples" ] ]  becomes  { text: "Fruit", notes: ["Apples"] }
+function groups(value) {
+  var list = [];
+  [].concat(value).forEach(function (item) {
+    if (Array.isArray(item) && list.length) list[list.length - 1].notes = item;
+    else list.push({ text: item === undefined ? "TODO" : String(item), notes: [] });
+  });
+  return list;
+}
+
 // The button that opens the request form (home page and country pages).
 // Its title is in data/general.js.
 function requestCard(countryId) {

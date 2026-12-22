@@ -57,16 +57,28 @@ REGAN_DATA["laos"] = {
   /* 2. STAY OUT OF JAIL ---------------------------------------------- */
   jail: {
     bannedItems: [
-      "TODO: Something you can’t bring in or carry",
-      "TODO: Another banned item"
+      "Vapes",
+      "Narcotics",
+      "RELIGIOUS LEAFLETS AND PAMPHLETS"
     ],
     doNot: [
-      "TODO: A rule an Irish person might not know",
-      "TODO: Another thing not to do"
+      "Order anything prefaced by “happy” on a menu (e.g. happy pizza)",
+      ["Euphemism for illegal drugs"],
+      "Stay overnight in a local home without village chief approval",
+      "Criticise the government or Communism",
+      "Join protests",
+      "Gamble",
+      "Photograph military or police buildings",
+      "Leave your passport as a deposit for anything",
+      "Overstay your 30 day visa",
+      "Try to bring Lao kip into or out of the country",
+      "Enter the Golden Triangle or Boten Special Economic Zones",
+      "Stray from marked paths",
+      ["Unexploded landmines"]
     ],
     pleaseDo: [
-      "TODO: Something you must do (e.g. carry your passport)",
-      "TODO: Another thing to do"
+      "Complete Lao Digital Immigration Form before arrival",
+      "Carry your documents with you"
     ]
   },
 

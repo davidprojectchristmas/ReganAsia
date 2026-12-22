@@ -49,16 +49,21 @@ REGAN_DATA["japan"] = {
   /* 2. STAY OUT OF JAIL ---------------------------------------------- */
   jail: {
     bannedItems: [
-      "TODO: Something you can’t bring in or carry",
-      "TODO: Another banned item"
+      "Narcotics",
+      "Some cold medicines",
+      "Painkillers with codeine",
+      "Pocket knives"
     ],
     doNot: [
-      "TODO: A rule an Irish person might not know",
-      "TODO: Another thing not to do"
+      "Use phone/umbrella/earphones while cycling",
+      "Cycle drunk",
+      "Photograph/enter private alleys in Kyoto",
+      "Photograph geisha/maiko without permission",
+      "Overstay your 90 days"
     ],
     pleaseDo: [
-      "TODO: Something you must do (e.g. carry your passport)",
-      "TODO: Another thing to do"
+      "Carry your passport and documents at all times",
+      "Fill in ‘Visit Japan Web’ before arrival (optional)"
     ]
   },
 

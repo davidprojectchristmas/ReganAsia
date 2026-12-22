@@ -59,16 +59,23 @@ REGAN_DATA["china"] = {
   /* 2. STAY OUT OF JAIL ---------------------------------------------- */
   jail: {
     bannedItems: [
-      "TODO: Something you can’t bring in or carry",
-      "TODO: Another banned item"
+      "Narcotics",
+      "Painkillers with codeine",
+      "Some cold medicines",
+      "Maps/books with Taiwan as a separate country"
     ],
     doNot: [
-      "TODO: A rule an Irish person might not know",
-      "TODO: Another thing not to do"
+      "Criticise government or Communism",
+      "Photograph military sites, police or airports",
+      ["Includes while on plane"],
+      "Overstay 30 day visa-free limit",
+      "Use a VPN"
     ],
     pleaseDo: [
-      "TODO: Something you must do (e.g. carry your passport)",
-      "TODO: Another thing to do"
+      "Fill in online Arrival Card before arrival",
+      "Carry your documents with you",
+      "Register accommodation online with police within 24 hours",
+      ["If hotel, hotel will do it for you"]
     ]
   },
 

@@ -53,16 +53,27 @@ REGAN_DATA["cambodia"] = {
   /* 2. STAY OUT OF JAIL ---------------------------------------------- */
   jail: {
     bannedItems: [
-      "TODO: Something you can’t bring in or carry",
-      "TODO: Another banned item"
+      "Vapes",
+      "Narcotics"
     ],
     doNot: [
-      "TODO: A rule an Irish person might not know",
-      "TODO: Another thing not to do"
+      "Go close to Thai border",
+      ["Tension between militaries"],
+      "Insult their monarchy",
+      "Criticise the government",
+      "Buy Buddha statues as souvenirs",
+      ["Need export permit"],
+      "Join strangers’ card games (scam)",
+      "Join protests",
+      "Leave your passport as a deposit for anything",
+      "Overstay your 30 day visa",
+      "Try to bring Cambodian riel into or out of the country",
+      "Stray from marked paths",
+      ["Unexploded landmines"]
     ],
     pleaseDo: [
-      "TODO: Something you must do (e.g. carry your passport)",
-      "TODO: Another thing to do"
+      "Complete Cambodian e-Arrival card before arrival",
+      "Bring US dollars for visa and border fees"
     ]
   },
 
