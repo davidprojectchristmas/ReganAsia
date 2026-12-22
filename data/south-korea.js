@@ -104,7 +104,7 @@ REGAN_DATA["south-korea"] = {
     [
       "Wait until elders have started eating before eating",
       "Eat rice and soup with a spoon, side dishes with chopsticks",
-      ["Never eat both together"],
+      ["Don’t use both at the same time"],
       "Do not lift the rice bowl to your mouth",
       "Never leave chopsticks straight up in a rice bowl",
       "Do not blow your nose at the table",

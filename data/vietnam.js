@@ -85,7 +85,7 @@ REGAN_DATA["vietnam"] = {
 
   /* 3. WOW. (culture and etiquette) ---------------------------------- */
   wow: [
-    "🧣 Cover shoulders and thighs in pagodas and temples",
+    "🧣 Cover shoulders and knees in pagodas and temples",
     "👟 Take off shoes and hat before entering home or temple",
     "👋 Greet with “Xin chào” (sin-chow) and a smile",
     [
@@ -100,10 +100,10 @@ REGAN_DATA["vietnam"] = {
     "🪑 Don’t put your feet up on tables",
     "👉 Don’t point at someone with just one finger",
     [
-      "It is how the Vietnamese call someone an animal",
       "Use your whole hand, palm up"
     ],
     "👋 To call someone over, wave with fingers down - not up",
+    ["Fingers up is how the Vietnamese call an animal"],
     "🦶 Don’t point your feet at people or Buddha images",
     "Dining",
     [

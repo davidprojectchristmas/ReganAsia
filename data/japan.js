@@ -105,7 +105,7 @@ REGAN_DATA["japan"] = {
       "Extinguish lighted incense by waving your hand",
       ["Do not blow it out"]
     ],
-    "♨️ Tattoos are banned at Onsen",
+    "♨️ Tattoos are banned at many Onsen",
     ["Onsen = hot springs bathing"],
     "Dining",
     [
