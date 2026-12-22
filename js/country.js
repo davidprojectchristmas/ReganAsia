@@ -46,13 +46,13 @@
   var SECTIONS = [
     {
       key: "essentials", icon: "🧭", title: "The Essentials",
-      intro: "The basics, before anything else.",
+      intro: "This is very simplified so check the other sections for specifics and details.",
       // This one has its own file: js/essentials.js
       draw: function (d) { return drawEssentials(d, country); }
     },
     {
       key: "jail", icon: "🚔", title: "Stay Out of Jail",
-      intro: "Rules that might surprise an Irish girl.",
+      intro: "Regan please genuinely do not get imprisoned.",
       draw: function (d) {
         return (
           '<div class="rule-list banned"><h4>🚫 Common Banned Items</h4>' + textOrList(d.bannedItems) + '</div>' +
@@ -63,7 +63,7 @@
     },
     {
       key: "wow", icon: "🙇", title: "Wow.",
-      intro: "Culture and etiquette, so you fit right in.",
+      intro: "Respect their culture - even the monk stuff.",
       draw: function (d) {
         return (
           '<h4>👗 What to wear</h4>' + textOrList(d.dress) +
@@ -75,7 +75,7 @@
     },
     {
       key: "gettingAround", icon: "🛺", title: "Getting Around",
-      intro: "How to get from A to B.",
+      intro: "You could just walk with your massive chunky backpack, but here's some alternatives.",
       draw: function (d) {
         var html =
           '<h4>🚆 Main ways to travel</h4>' + textOrList(d.transport) +
@@ -87,7 +87,7 @@
     },
     {
       key: "phrases", icon: "💬", title: "Befriending the Locals",
-      intro: "Tap any phrase to show it big on screen.",
+      intro: "I wanted to include voice recordings of me saying these but time limited me.",
       draw: function (d, data) {
         var g = REGAN_DATA.general || {};
         var html = '<div class="warning">⚠️ ' + txt(g.phraseWarning) + '</div><div class="phrases">';
@@ -140,7 +140,7 @@
     },
     {
       key: "wildlife", icon: "🐍", title: "Looks Like Friend, Might Not Be",
-      intro: "The top 5 creatures to keep an eye on.",
+      intro: "These are no bueno.",
       draw: function (list) {
         return (list || []).map(function (a, i) {
           return (
@@ -160,7 +160,7 @@
     },
     {
       key: "woman", icon: "👩", title: "Being a Woman",
-      intro: "What to expect, and how safe it is.",
+      intro: "I think the title says it all really. I want to clearly state that these are not my beliefs and I do not control the rules and norms of these Asian countries. It's just better to be prepared than not to be.",
       draw: function (d) {
         var w = d.wps || {};
         var hasRank = typeof w.rank === "number";
@@ -172,8 +172,7 @@
           ? '<div class="meter"><span style="width:' + Math.max(0, Math.min(1, w.score)) * 100 + '%"></span></div>'
           : '';
         return (
-          '<h4>💭 How women are seen</h4>' + textOrList(d.views) +
-          '<h4>👚 What’s expected</h4>' + textOrList(d.expectations) +
+          '<h4>👚 Additional challenges/benefits of being a woman here</h4>' + textOrList(d.expectations) +
           '<div class="wps">' +
             '<p class="wps-label">Women, Peace & Security Index ' + (w.edition && !/^TODO/.test(w.edition) ? txt(w.edition) : '') + '</p>' +
             '<div class="wps-rank">' + rank + '</div>' +
@@ -185,7 +184,7 @@
     },
     {
       key: "tshirt", icon: "👕", title: "Put That on a Tshirt",
-      intro: "One hidden gem that most tourists miss.",
+      intro: "You can go here or not. I thought it sounded cool. Do your own research though just in case.",
       draw: function (d) {
         return (
           '<div class="tshirt" aria-hidden="true">' +
