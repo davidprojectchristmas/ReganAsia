@@ -10,6 +10,9 @@
        "Monks"                                -> a monk
        "Dining"                               -> a laid table
        "Keep calm - ..."                      -> a poster
+   Every country keeps shared topics in the same order: clothes, greetings,
+   giving and receiving, shoes, elders, dining, temples, monks, heads and
+   feet, that country's own rules, unlucky four, bins, keep calm.
    The styling is in css/style.css.
    ===================================================================== */
 

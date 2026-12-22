@@ -100,18 +100,6 @@ REGAN_DATA["laos"] = {
   /* 3. WOW. (culture and etiquette) ---------------------------------- */
   wow: [
     "🧣 Stay covered from shoulder to shin",
-    "Temple etiquette",
-    [
-      "Ensure knees and shoulders are covered",
-      "Bring a wrap",
-      "May need to wear Lao skirt if shorts/skirt not long enough",
-      "Take shoes off before entry",
-      ["Also applies to homes"],
-      "Walk around clockwise",
-      "Do not cross between a praying person and their Buddha",
-      "Do not eat and drink",
-      "Do not pose with Buddha statues"
-    ],
     "🙏 Greet people with “Sabaidee” and a nop",
     [
       "Nop = palms together at chest level, small bow",
@@ -119,18 +107,6 @@ REGAN_DATA["laos"] = {
     ],
     "🤲 Give and receive things with your right hand",
     ["For extra politeness, support right elbow with left hand"],
-    "✋ Don’t touch people’s heads",
-    "🚷 Don’t step over someone sitting down or food",
-    "🪑 Don’t put your feet up on tables",
-    "🦶 Don’t point your feet at people or Buddha images",
-    "Monks",
-    [
-      "Do not touch a monk or his robes",
-      "To give a monk something, put it on the ground or pass it through another man",
-      "Let monks pass on footpaths",
-      "Don’t sit next to them on public transport",
-      "Sit lower than monks and Buddha statues when possible"
-    ],
     "Dining",
     [
       "Spoon right hand, fork left hand",
@@ -148,6 +124,30 @@ REGAN_DATA["laos"] = {
       ],
       "Wait until elders have started eating before eating"
     ],
+    "Temple etiquette",
+    [
+      "Ensure knees and shoulders are covered",
+      "Bring a wrap",
+      "May need to wear Lao skirt if shorts/skirt not long enough",
+      "Take shoes off before entry",
+      ["Also applies to homes"],
+      "Walk around clockwise",
+      "Do not cross between a praying person and their Buddha",
+      "Do not eat and drink",
+      "Do not pose with Buddha statues"
+    ],
+    "Monks",
+    [
+      "Do not touch a monk or his robes",
+      "To give a monk something, put it on the ground or pass it through another man",
+      "Let monks pass on footpaths",
+      "Don’t sit next to them on public transport",
+      "Sit lower than monks and Buddha statues when possible"
+    ],
+    "✋ Don’t touch people’s heads",
+    "🚷 Don’t step over someone sitting down or food",
+    "🪑 Don’t put your feet up on tables",
+    "🦶 Don’t point your feet at people or Buddha images",
     "Keep calm - raising your voice would “lose face”"
   ],
 

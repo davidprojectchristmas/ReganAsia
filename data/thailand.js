@@ -89,14 +89,6 @@ REGAN_DATA["thailand"] = {
 
   /* 3. WOW. (culture and etiquette) ---------------------------------- */
   wow: [
-    "🤫 If everyone stands and is quiet, copy them",
-    [
-      "In respect of the nation and the Royal Family",
-      [
-        "Happens at 8:00am and 6:00pm in urban areas when national anthem plays",
-        "Also happens before films in cinemas"
-      ]
-    ],
     "🙏 Return a wai if greeted with one",
     [
       "Wai = palms together, small bow",
@@ -106,8 +98,19 @@ REGAN_DATA["thailand"] = {
         "Only shake hands if offered first"
       ]
     ],
-    "✋ Don’t touch people’s heads",
-    "🦶 Don’t point your feet at people or Buddha images",
+    "Dining",
+    [
+      "Spoon right hand, fork left hand",
+      [
+        "Fork pushes food onto spoon only",
+        ["Don’t put fork in your mouth"]
+      ],
+      "Chopsticks for noodles only",
+      "Dishes are shared often",
+      ["Use serving spoon, not own spoon"],
+      "Sticky rice eaten by hand",
+      ["Roll into a ball and scoop food"]
+    ],
     "Temple etiquette",
     [
       "Sit with feet tucked behind you",
@@ -123,18 +126,15 @@ REGAN_DATA["thailand"] = {
       "Don’t sit next to them on public transport",
       "Sit lower than monks and Buddha statues when possible"
     ],
-    "Dining",
+    "✋ Don’t touch people’s heads",
+    "🦶 Don’t point your feet at people or Buddha images",
+    "🤫 If everyone stands and is quiet, copy them",
     [
-      "Spoon right hand, fork left hand",
+      "In respect of the nation and the Royal Family",
       [
-        "Fork pushes food onto spoon only",
-        ["Don’t put fork in your mouth"]
-      ],
-      "Chopsticks for noodles only",
-      "Dishes are shared often",
-      ["Use serving spoon, not own spoon"],
-      "Sticky rice eaten by hand",
-      ["Roll into a ball and scoop food"]
+        "Happens at 8:00am and 6:00pm in urban areas when national anthem plays",
+        "Also happens before films in cinemas"
+      ]
     ],
     "Keep calm - raising your voice would “lose face”"
   ],

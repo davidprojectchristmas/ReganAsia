@@ -86,20 +86,12 @@ REGAN_DATA["south-korea"] = {
 
   /* 3. WOW. (culture and etiquette) ---------------------------------- */
   wow: [
-    "👟 Most buildings with floor seating require shoes off",
-    ["Look for a shoe rack to check"],
     "🙇 Bow when greeting, thanking or apologising",
     "🤲 Give or receive things with both hands",
-    "🎂 Asking someone their age is considered a polite way to get to know them",
-    "🤰 Do not sit on pink public transport seats",
-    ["Reserved for pregnant women"],
-    "🚇 Seats at each end of a carriage are for the elderly and disabled",
-    "🖍️ Never write a living person’s name in red ink",
-    [
-      "Seen as wishing them dead",
-      "Use black or blue ink"
-    ],
-    "💀 Four is an unlucky number - may be replaced with the letter F",
+    "👟 Most buildings with floor seating require shoes off",
+    ["Look for a shoe rack to check"],
+    "🧓 Respect your elders",
+    ["Let them sit, eat and leave first"],
     "Dining",
     [
       "Wait until elders have started eating before eating",
@@ -110,11 +102,19 @@ REGAN_DATA["south-korea"] = {
       "Do not blow your nose at the table",
       "Do not tip - a polite thank you is better"
     ],
-    "🧓 Respect your elders",
-    ["Let them sit, eat and leave first"],
-    "🗑️ Public rubbish bins are rare",
+    "🎂 Asking someone their age is considered a polite way to get to know them",
+    "🤰 Do not sit on pink public transport seats",
+    ["Reserved for pregnant women"],
+    "🚇 Seats at each end of a carriage are for the elderly and disabled",
+    "🖍️ Never write a living person’s name in red ink",
+    [
+      "Seen as wishing them dead",
+      "Use black or blue ink"
+    ],
     "🤐 Do not compare Japanese things to Korean things",
-    ["The history between the countries is a sore subject"]
+    ["The history between the countries is a sore subject"],
+    "💀 Four is an unlucky number - may be replaced with the letter F",
+    "🗑️ Public rubbish bins are rare"
   ],
 
   /* 4. GETTING AROUND ------------------------------------------------ */

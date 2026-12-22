@@ -86,25 +86,16 @@ REGAN_DATA["vietnam"] = {
   /* 3. WOW. (culture and etiquette) ---------------------------------- */
   wow: [
     "🧣 Cover shoulders and knees in pagodas and temples",
-    "👟 Take off shoes and hat before entering home or temple",
     "👋 Greet with “Xin chào” (sin-chow) and a smile",
     [
       "Handshakes are the norm, unless between genders; then use traditional greeting",
       "Traditional greeting involves palms together, slight bow",
       "Greet the oldest person first"
     ],
-    "🧓 Stand when elders enter a room",
     "🤲 Give and take items with right hand or both",
     ["Never use just your left hand"],
-    "✋ Don’t touch people’s heads or strangers",
-    "🪑 Don’t put your feet up on tables",
-    "👉 Don’t point at someone with just one finger",
-    [
-      "Use your whole hand, palm up"
-    ],
-    "👋 To call someone over, wave with fingers down - not up",
-    ["Fingers up is how the Vietnamese call an animal"],
-    "🦶 Don’t point your feet at people or Buddha images",
+    "👟 Take off shoes and hat before entering home or temple",
+    "🧓 Stand when elders enter a room",
     "Dining",
     [
       "Wait until elders have started eating before eating",
@@ -117,8 +108,15 @@ REGAN_DATA["vietnam"] = {
       ["It is a sign of warmth"],
       "Don’t refuse tea if offered"
     ],
-    "Keep calm - raising your voice would “lose face”",
-    "💸 If haggling, haggle cheerfully"
+    "✋ Don’t touch people’s heads or strangers",
+    "🪑 Don’t put your feet up on tables",
+    "🦶 Don’t point your feet at people or Buddha images",
+    "👉 Don’t point at someone with just one finger",
+    ["Use your whole hand, palm up"],
+    "👋 To call someone over, wave with fingers down - not up",
+    ["Fingers up is how the Vietnamese call an animal"],
+    "💸 If haggling, haggle cheerfully",
+    "Keep calm - raising your voice would “lose face”"
   ],
 
   /* 4. GETTING AROUND ------------------------------------------------ */

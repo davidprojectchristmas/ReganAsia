@@ -82,6 +82,9 @@ REGAN_DATA["japan"] = {
   /* 3. WOW. (culture and etiquette) ---------------------------------- */
   wow: [
     "👗 Dress neatly and show little skin",
+    "🙇 Bow when greeting, thanking or apologising",
+    ["For visitors, a nod can be fine"],
+    "🤲 Give and receive things with both hands",
     "👟 Most buildings with floor seating require shoes off",
     [
       "Look for a shoe rack or line of shoes to check",
@@ -90,23 +93,6 @@ REGAN_DATA["japan"] = {
       "Many toilets have toilet slippers",
       ["Remember to change back when you finish"]
     ],
-    "🙇 Bow when greeting, thanking or apologising",
-    ["For visitors, a nod can be fine"],
-    "🤲 Give and receive things with both hands",
-    "Temple etiquette",
-    [
-      "Bow once when walking through a torii",
-      ["Torii = big gate at a shrine"],
-      "Walk on the sides of paths",
-      ["The middle is for the gods"],
-      "Rinse hands and mouth before praying",
-      "Throwing a coin in the offering box is customary",
-      ["5 yen is considered lucky"],
-      "Extinguish lighted incense by waving your hand",
-      ["Do not blow it out"]
-    ],
-    "♨️ Tattoos are banned at many Onsen",
-    ["Onsen = hot springs bathing"],
     "Dining",
     [
       "Say “itadakimasu” before eating and “gochisousama” after",
@@ -123,9 +109,23 @@ REGAN_DATA["japan"] = {
       "Pay with the little tray by the till",
       ["Many smaller places only accept cash"]
     ],
+    "Temple etiquette",
+    [
+      "Bow once when walking through a torii",
+      ["Torii = big gate at a shrine"],
+      "Walk on the sides of paths",
+      ["The middle is for the gods"],
+      "Rinse hands and mouth before praying",
+      "Throwing a coin in the offering box is customary",
+      ["5 yen is considered lucky"],
+      "Extinguish lighted incense by waving your hand",
+      ["Do not blow it out"]
+    ],
+    "♨️ Tattoos are banned at many Onsen",
+    ["Onsen = hot springs bathing"],
     "🍙 Do not eat while walking",
-    "🗑️ Public bins are rare",
-    "🤧 Do not blow your nose in public"
+    "🤧 Do not blow your nose in public",
+    "🗑️ Public bins are rare"
   ],
 
   /* 4. GETTING AROUND ------------------------------------------------ */

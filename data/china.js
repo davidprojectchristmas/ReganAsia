@@ -93,29 +93,11 @@ REGAN_DATA["china"] = {
 
   /* 3. WOW. (culture and etiquette) ---------------------------------- */
   wow: [
-    "Temple etiquette",
-    [
-      "Ensure shoulders and knees are covered",
-      "Step over the raised threshold at the bottom of doorways",
-      ["They house protective spirits"],
-      "Walk clockwise and don’t point"
-    ],
-    "👟 May need to take off shoes if you see a shoe rack",
     "🤝 Greet with nod or gentle handshake",
     ["Reserved greetings are normal, not rude"],
     "🤲 Give and receive everything with both hands",
     "📇 If given a business card, look at it briefly and do not put it in your back pocket",
-    "😊 Politely brush off compliments",
-    "🕰️ Never give a clock as a gift",
-    ["It is close to the Chinese phrase for seeing someone to their death"],
-    "💀 Avoid the number four - don’t do things in fours",
-    ["Sounds like death"],
-    "🎁 Don’t use white and black wrapping, or white flowers",
-    [
-      "These colours are for funerals",
-      "Instead use red",
-      ["Considered lucky"]
-    ],
+    "👟 May need to take off shoes if you see a shoe rack",
     "Dining",
     [
       "Wait until elders have started eating before eating",
@@ -128,7 +110,25 @@ REGAN_DATA["china"] = {
       ["A clean plate shows you want more"],
       "Don’t refuse tea if offered",
       ["Tap table with 2 fingers to thank them"]
-    ]
+    ],
+    "Temple etiquette",
+    [
+      "Ensure shoulders and knees are covered",
+      "Step over the raised threshold at the bottom of doorways",
+      ["They house protective spirits"],
+      "Walk clockwise and don’t point"
+    ],
+    "😊 Politely brush off compliments",
+    "🕰️ Never give a clock as a gift",
+    ["It is close to the Chinese phrase for seeing someone to their death"],
+    "🎁 Don’t use white and black wrapping, or white flowers",
+    [
+      "These colours are for funerals",
+      "Instead use red",
+      ["Considered lucky"]
+    ],
+    "💀 Avoid the number four - don’t do things in fours",
+    ["Sounds like death"]
   ],
 
   /* 4. GETTING AROUND ------------------------------------------------ */
