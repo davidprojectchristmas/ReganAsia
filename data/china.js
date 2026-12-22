@@ -7,6 +7,9 @@
    - A list looks like [ "first", "second", "third" ]. To add a line,
      add a comma and another "quoted line". To remove one, delete it
      (and its comma).
+   - For **bold** words, put two stars on each side.
+   - To indent lines under another one, put a list inside the list:
+     [ "Fruit", [ "Apples", "Pears" ] ]
    - Need a quote mark inside your text? Use a curly one (’ or ”).
    - Anything still starting with "TODO" shows up with a dashed outline in
      the app, so you can see at a glance what still needs filling in.
@@ -19,20 +22,38 @@ REGAN_DATA["china"] = {
   // Pictures: put them in the images/essentials folder and write the path
   // here, e.g. "images/essentials/china-money.jpg". Use "" for no picture.
   essentials: {
-    image: "images/placeholder.svg",          // picture at the very top
-    capital: "TODO: Capital city",
-    languages: "TODO: Main language(s)",
-    timeZone: "TODO: e.g. 7 hours ahead of Ireland (6 hours after the clocks go forward in late March)",
-    currency: "TODO: Currency name, symbol, and roughly what €1 gets you",
-    currencyImage: "images/placeholder.svg",  // picture under the currency sentence
-    holidays: [
-      "TODO: Festival or holiday during February to June, with the date and a one-line description",
-      "TODO: Another one"
+    image: "images/essentials/china-person.webp",   // picture at the very top
+    capital: "Beijing",
+    languages: "Official = **Mandarin**",
+    englishSpeakers: "1%",
+    timeZone: "Until March 28th: **8 hours ahead**\nAfter March 28th: **7 hours ahead**",
+    currency: [
+      "Renminbi (base unit is yuan)",
+      ["Like pound is base unit of sterling"]
     ],
-    roadSide: "TODO: They drive on the left / right",
-    politics: "TODO: Current political situation in a sentence or two",
-    emergency: "TODO: Emergency number(s): police, ambulance, tourist police",
-    religions: "TODO: Main religions"
+    currencyImage: "images/essentials/china-money.webp",  // picture under the currency
+    holidays: [
+      "**Mid April** - Water-Splashing Festival (exact dates not confirmed: most likely 13th-15th April)",
+      "**1st-5th May** - Labour Day “Golden Week”",
+      ["Extremely busy for tourism"]
+    ],
+    roadSide: [
+      "Right (not Irish)",
+      ["Left in Hong Kong and Macau"]
+    ],
+    politics: [
+      "Very authoritarian",
+      "Communist"
+    ],
+    emergency: "110 - Police\n120 - Ambulance\n119 - Fire and Rescue",
+    embassy: "Emergency assistance:\n+86 138 0105 6774\nGeneral queries (during office hours):\n+86 10 8531 6200",
+    religions: [
+      "Buddhism",
+      "Taoism",
+      "Islam",
+      "Catholicism",
+      "Protestantism"
+    ]
   },
 
   /* 2. STAY OUT OF JAIL ---------------------------------------------- */

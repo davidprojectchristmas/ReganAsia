@@ -7,6 +7,9 @@
    - A list looks like [ "first", "second", "third" ]. To add a line,
      add a comma and another "quoted line". To remove one, delete it
      (and its comma).
+   - For **bold** words, put two stars on each side.
+   - To indent lines under another one, put a list inside the list:
+     [ "Fruit", [ "Apples", "Pears" ] ]
    - Need a quote mark inside your text? Use a curly one (’ or ”).
    - Anything still starting with "TODO" shows up with a dashed outline in
      the app, so you can see at a glance what still needs filling in.
@@ -19,20 +22,30 @@ REGAN_DATA["vietnam"] = {
   // Pictures: put them in the images/essentials folder and write the path
   // here, e.g. "images/essentials/vietnam-money.jpg". Use "" for no picture.
   essentials: {
-    image: "images/placeholder.svg",          // picture at the very top
-    capital: "TODO: Capital city",
-    languages: "TODO: Main language(s)",
-    timeZone: "TODO: e.g. 7 hours ahead of Ireland (6 hours after the clocks go forward in late March)",
-    currency: "TODO: Currency name, symbol, and roughly what €1 gets you",
-    currencyImage: "images/placeholder.svg",  // picture under the currency sentence
+    image: "images/essentials/vietnam-person.webp",   // picture at the very top
+    capital: "Hanoi",
+    languages: "Official = **Vietnamese**",
+    englishSpeakers: "10%",
+    timeZone: "Until March 28th: **7 hours ahead**\nAfter March 28th: **6 hours ahead**",
+    currency: "Vietnamese dong",
+    currencyImage: "images/essentials/vietnam-money.webp",  // picture under the currency
     holidays: [
-      "TODO: Festival or holiday during February to June, with the date and a one-line description",
-      "TODO: Another one"
+      "**16th April** - Hung Kings Commemoration Day",
+      "**30th April** - Reunification Day",
+      "**1st May** - Labour Day"
     ],
-    roadSide: "TODO: They drive on the left / right",
-    politics: "TODO: Current political situation in a sentence or two",
-    emergency: "TODO: Emergency number(s): police, ambulance, tourist police",
-    religions: "TODO: Main religions"
+    roadSide: "Right (not Irish)",
+    politics: [
+      "Socialist republic",
+      "Some censorship"
+    ],
+    emergency: "113 - Police\n115 - Ambulance\n114 - Fire and Rescue",
+    embassy: "+84 24 3974 3291",
+    religions: [
+      "Folk religions",
+      "Buddhism",
+      "Catholicism"
+    ]
   },
 
   /* 2. STAY OUT OF JAIL ---------------------------------------------- */
