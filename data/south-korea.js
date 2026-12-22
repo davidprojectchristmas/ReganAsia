@@ -22,23 +22,32 @@ REGAN_DATA["south-korea"] = {
   // Pictures: put them in the images/essentials folder and write the path
   // here, e.g. "images/essentials/south-korea-money.jpg". Use "" for no picture.
   essentials: {
-    image: "images/placeholder.svg",          // picture at the very top
-    imageTitle: "",                           // small title above it ("" for none)
-    capital: "TODO: Capital city",
-    languages: "TODO: Main language(s)",
-    englishSpeakers: "TODO: e.g. 27% of people",
-    timeZone: "TODO: e.g. 7 hours ahead of Ireland (6 hours after the clocks go forward in late March)",
-    currency: "TODO: Currency name, symbol, and roughly what €1 gets you",
-    currencyImage: "images/placeholder.svg",  // picture under the currency sentence
+    image: "images/essentials/south-korea-person.webp",   // picture at the very top
+    imageTitle: "Person",   // small title above it ("" for none)
+    capital: "Seoul",
+    languages: "Official = **Korean**",
+    englishSpeakers: "25%",
+    timeZone: "Until March 28th: **9 hours ahead**\nAfter March 28th: **8 hours ahead**",
+    currency: "South Korean won",
+    currencyImage: "images/essentials/south-korea-money.webp",  // picture under the currency
     holidays: [
-      "TODO: Festival or holiday during February to June, with the date and a one-line description",
-      "TODO: Another one"
+      "**1st May** - Labour Day",
+      "**5th May** - Children’s Day",
+      "**8th May** - Lotus Lantern Festival",
+      "**13th May** - Buddha’s Birthday"
     ],
-    roadSide: "TODO: They drive on the left / right",
-    politics: "TODO: Current political situation in a sentence or two",
-    emergency: "TODO: Emergency number(s): police, ambulance, tourist police",
-    embassy: "TODO: Irish embassy phone number, with the country code",
-    religions: "TODO: Main religions"
+    roadSide: "Right (not Irish)",
+    politics: [
+      "Democratic republic",
+      "Centre-left government"
+    ],
+    emergency: "112 - Police\n119 - Ambulance/Fire Department\n+82 2 1330 - Tourist Helpline",
+    embassy: "+82 2 721 7200",
+    religions: [
+      "Christianity",
+      "Buddhism",
+      "“Confucianism”"
+    ]
   },
 
   /* 2. STAY OUT OF JAIL ---------------------------------------------- */

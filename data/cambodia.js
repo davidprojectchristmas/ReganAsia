@@ -22,23 +22,33 @@ REGAN_DATA["cambodia"] = {
   // Pictures: put them in the images/essentials folder and write the path
   // here, e.g. "images/essentials/cambodia-money.jpg". Use "" for no picture.
   essentials: {
-    image: "images/placeholder.svg",          // picture at the very top
-    imageTitle: "",                           // small title above it ("" for none)
-    capital: "TODO: Capital city",
-    languages: "TODO: Main language(s)",
-    englishSpeakers: "TODO: e.g. 27% of people",
-    timeZone: "TODO: e.g. 7 hours ahead of Ireland (6 hours after the clocks go forward in late March)",
-    currency: "TODO: Currency name, symbol, and roughly what €1 gets you",
-    currencyImage: "images/placeholder.svg",  // picture under the currency sentence
-    holidays: [
-      "TODO: Festival or holiday during February to June, with the date and a one-line description",
-      "TODO: Another one"
+    image: "images/essentials/cambodia-person.webp",   // picture at the very top
+    imageTitle: "Person",   // small title above it ("" for none)
+    capital: "Phnom Penh",
+    languages: "Official = **Khmer**",
+    englishSpeakers: "22%",
+    timeZone: "Until March 28th: **7 hours ahead**\nAfter March 28th: **6 hours ahead**",
+    currency: [
+      "Cambodian riel",
+      ["Also can use US dollars"]
     ],
-    roadSide: "TODO: They drive on the left / right",
-    politics: "TODO: Current political situation in a sentence or two",
-    emergency: "TODO: Emergency number(s): police, ambulance, tourist police",
-    embassy: "TODO: Irish embassy phone number, with the country code",
-    religions: "TODO: Main religions"
+    currencyImage: "images/essentials/cambodia-money.webp",  // picture under the currency
+    holidays: [
+      "**8th March** - International Women’s Day",
+      "**14th-16th April** - Choul Chnam Thmey (Khmer New Year)",
+      ["Largest festival of the year", "Involves large water fight"],
+      "**1st May** - Labour Day"
+    ],
+    roadSide: "Right (not Irish)",
+    politics: [
+      "Authoritarian",
+      "Centre-right controlled",
+      "Some censorship",
+      "Has a King"
+    ],
+    emergency: "117 - Police\n119 - Ambulance\n118 - Fire\n+855 31 201 2345 - 24/7 Foreigner Hotline\n+855 12 942 484 - Tourist Police in Phnom Penh",
+    embassy: "No Irish embassy in Cambodia. Must contact Vietnam embassy:\n+84 24 3974 3291",
+    religions: "Buddhism"
   },
 
   /* 2. STAY OUT OF JAIL ---------------------------------------------- */

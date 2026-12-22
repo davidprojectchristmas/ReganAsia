@@ -22,23 +22,31 @@ REGAN_DATA["vietnam"] = {
   // Pictures: put them in the images/essentials folder and write the path
   // here, e.g. "images/essentials/vietnam-money.jpg". Use "" for no picture.
   essentials: {
-    image: "images/placeholder.svg",          // picture at the very top
-    imageTitle: "",                           // small title above it ("" for none)
-    capital: "TODO: Capital city",
-    languages: "TODO: Main language(s)",
-    englishSpeakers: "TODO: e.g. 27% of people",
-    timeZone: "TODO: e.g. 7 hours ahead of Ireland (6 hours after the clocks go forward in late March)",
-    currency: "TODO: Currency name, symbol, and roughly what €1 gets you",
-    currencyImage: "images/placeholder.svg",  // picture under the currency sentence
+    image: "images/essentials/vietnam-person.webp",   // picture at the very top
+    imageTitle: "Person",   // small title above it ("" for none)
+    capital: "Hanoi",
+    languages: "Official = **Vietnamese**",
+    englishSpeakers: "10%",
+    timeZone: "Until March 28th: **7 hours ahead**\nAfter March 28th: **6 hours ahead**",
+    currency: "Vietnamese dong",
+    currencyImage: "images/essentials/vietnam-money.webp",  // picture under the currency
     holidays: [
-      "TODO: Festival or holiday during February to June, with the date and a one-line description",
-      "TODO: Another one"
+      "**16th April** - Hung Kings Commemoration Day",
+      "**30th April** - Reunification Day",
+      "**1st May** - Labour Day"
     ],
-    roadSide: "TODO: They drive on the left / right",
-    politics: "TODO: Current political situation in a sentence or two",
-    emergency: "TODO: Emergency number(s): police, ambulance, tourist police",
-    embassy: "TODO: Irish embassy phone number, with the country code",
-    religions: "TODO: Main religions"
+    roadSide: "Right (not Irish)",
+    politics: [
+      "Socialist republic",
+      "Some censorship"
+    ],
+    emergency: "113 - Police\n115 - Ambulance\n114 - Fire and Rescue",
+    embassy: "+84 24 3974 3291",
+    religions: [
+      "Folk religions",
+      "Buddhism",
+      "Catholicism"
+    ]
   },
 
   /* 2. STAY OUT OF JAIL ---------------------------------------------- */

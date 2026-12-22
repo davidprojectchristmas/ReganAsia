@@ -22,23 +22,39 @@ REGAN_DATA["china"] = {
   // Pictures: put them in the images/essentials folder and write the path
   // here, e.g. "images/essentials/china-money.jpg". Use "" for no picture.
   essentials: {
-    image: "images/placeholder.svg",          // picture at the very top
-    imageTitle: "",                           // small title above it ("" for none)
-    capital: "TODO: Capital city",
-    languages: "TODO: Main language(s)",
-    englishSpeakers: "TODO: e.g. 27% of people",
-    timeZone: "TODO: e.g. 7 hours ahead of Ireland (6 hours after the clocks go forward in late March)",
-    currency: "TODO: Currency name, symbol, and roughly what €1 gets you",
-    currencyImage: "images/placeholder.svg",  // picture under the currency sentence
-    holidays: [
-      "TODO: Festival or holiday during February to June, with the date and a one-line description",
-      "TODO: Another one"
+    image: "images/essentials/china-person.webp",   // picture at the very top
+    imageTitle: "Person",   // small title above it ("" for none)
+    capital: "Beijing",
+    languages: "Official = **Mandarin**",
+    englishSpeakers: "1%",
+    timeZone: "Until March 28th: **8 hours ahead**\nAfter March 28th: **7 hours ahead**",
+    currency: [
+      "Renminbi (base unit is yuan)",
+      ["Like pound is base unit of sterling"]
     ],
-    roadSide: "TODO: They drive on the left / right",
-    politics: "TODO: Current political situation in a sentence or two",
-    emergency: "TODO: Emergency number(s): police, ambulance, tourist police",
-    embassy: "TODO: Irish embassy phone number, with the country code",
-    religions: "TODO: Main religions"
+    currencyImage: "images/essentials/china-money.webp",  // picture under the currency
+    holidays: [
+      "**Mid April** - Water-Splashing Festival",
+      "**1st-5th May** - Labour Day “Golden Week”",
+      ["Extremely busy for tourism"]
+    ],
+    roadSide: [
+      "Right (not Irish)",
+      ["Left in Hong Kong and Macau"]
+    ],
+    politics: [
+      "Very authoritarian",
+      "Communist"
+    ],
+    emergency: "110 - Police\n120 - Ambulance\n119 - Fire and Rescue",
+    embassy: "Emergency assistance:\n+86 138 0105 6774\nGeneral queries (during office hours):\n+86 10 8531 6200",
+    religions: [
+      "Buddhism",
+      "Taoism",
+      "Islam",
+      "Catholicism",
+      "Protestantism"
+    ]
   },
 
   /* 2. STAY OUT OF JAIL ---------------------------------------------- */
