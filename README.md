@@ -17,6 +17,7 @@ Once it's added to the iPhone Home Screen, it works with no internet.
 | `js/map.js` + `js/map-shapes.js` | The map on the home page | No |
 | `js/travel.js` | The plane animation between pages | Only to change its speed |
 | `country.html` + `js/country.js` | The one shared template for all 7 country pages | Only to change the design |
+| `js/essentials.js` | Draws The Essentials as a scrapbook | Only to change the design |
 | `css/style.css` | All the colours and styling, including each country's theme | Only to change the design |
 | `fonts/`, `images/icons/` | Fonts and the app icon | No |
 

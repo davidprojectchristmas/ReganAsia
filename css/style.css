@@ -504,32 +504,247 @@ a { color: inherit; }
 .sec-body li::marker { color: var(--green-500); }
 .sec-body p { margin: 0 0 8px; }
 
-/* The Essentials: label + answer rows */
-.facts { margin: 4px 0 0; }
-.fact {
-  padding: 11px 0;
-  border-bottom: 1px dashed #d8d0b8;
+/* The Essentials: a scrapbook (drawn by js/essentials.js).
+   Every fact is an .ess-block. Some reach right to the card's edges. */
+.ess { margin: 0 -18px -22px; }
+.ess p { margin: 0; }
+.ess-block { padding: 22px 18px; }
+.sec-body .ess-label {
+  font-family: var(--hand);
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--green-700);
+  margin: 0 0 12px;
 }
-.fact:last-child { border-bottom: 0; }
-.fact dt {
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  color: var(--green-500);
+.ess-small { font-size: 16px; color: var(--ink-soft); margin-top: 4px; }
+.sec-body .ess-small ul { padding-left: 18px; }
+.sec-body .ess-small li { margin-bottom: 2px; }
+
+/* Postcard: opening picture on the country's own pattern */
+.postcard {
+  position: relative;
+  padding: 26px 22px 20px;
+  background: var(--green-900);
+  color: var(--cream);
+  overflow: hidden;
 }
-.fact dd { margin: 2px 0 0; }
+.postcard::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: var(--pattern);
+  opacity: .55;
+}
+.postcard > * { position: relative; }
+.postcard-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 8px solid #fff;
+  border-radius: var(--photo-corners, 4px);
+  transform: rotate(var(--tilt, -2deg));
+  box-shadow: 0 8px 20px rgba(0,0,0,.45);
+}
+.postcard-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin: 18px -22px -20px;
+  padding: 12px 22px 16px;
+  background: var(--green-900);
+}
+.postcard .ess-label { color: var(--green-300); margin: 0; }
+.capital {
+  font-family: var(--display);
+  font-size: clamp(34px, 11vw, 46px);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -.5px;
+}
+.stamp {                     /* the dots around the edge are the perforations */
+  flex: 0 0 82px;
+  padding: 9px;
+  transform: rotate(calc(var(--tilt, -2deg) * -3));
+  background:
+    radial-gradient(circle, transparent 2.6px, #fff 3px) -4px -4px / 8px 8px;
+}
+.stamp img {
+  display: block;
+  width: 100%;
+  height: 46px;
+  object-fit: cover;
+  box-shadow: 0 0 0 5px #fff;
+}
+
+/* A slightly different photo for each country */
+.theme-thailand    { --tilt: -2deg;   --photo-corners: 4px; }
+.theme-laos        { --tilt: 1.5deg;  --photo-corners: 60px 6px 60px 6px; }
+.theme-cambodia    { --tilt: -1deg;   --photo-corners: 90px 90px 4px 4px; }
+.theme-vietnam     { --tilt: 2.5deg;  --photo-corners: 4px; }
+.theme-china       { --tilt: 0deg;    --photo-corners: 2px; }
+.theme-south-korea { --tilt: -2.5deg; --photo-corners: 26px; }
+.theme-japan       { --tilt: 1.5deg;  --photo-corners: 6px 90px 6px 6px; }
+
+/* Languages: speech bubbles, taking turns left and right */
+.bubble {
+  position: relative;
+  width: fit-content;
+  max-width: 88%;
+  padding: 13px 18px;
+  border-radius: 20px 20px 20px 4px;
+  background: #dcefe3;
+}
+.bubble + .bubble { margin-top: 10px; }
+.bubble:nth-of-type(even) {
+  margin-left: auto;
+  border-radius: 20px 20px 4px 20px;
+  background: color-mix(in srgb, var(--accent) 24%, var(--paper));
+}
+.bubble-main { font-size: 20px; line-height: 1.3; }
+
+/* English speakers: 100 dots on the country's colour */
+.english {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: end;
+  gap: 2px 12px;
+  background: var(--accent);
+  color: var(--on-accent);
+}
+.english-number { font-family: var(--display); font-size: 62px; font-weight: 800; line-height: .95; }
+.english-text { font-size: 20px; font-weight: 700; padding-bottom: 5px; }
+.dots {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(20, 1fr);
+  gap: 5px;
+  margin-top: 14px;
+}
+.dots i { aspect-ratio: 1; border-radius: 50%; background: currentColor; opacity: .2; }
+.dots i.on { opacity: 1; }
+
+/* Time: two clocks */
+.clocks { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; text-align: center; }
+.clock-face { width: 104px; height: 104px; fill: none; stroke: var(--green-900); stroke-linecap: round; }
+.clock-face .rim { fill: #fff; stroke-width: 5; }
+.clock-face .ticks { stroke-width: 2.5; }
+.clock-face .minute { stroke-width: 4; }
+.clock-face .hour { stroke-width: 7; }
+.clock-face .pin { fill: var(--green-900); stroke: none; }
+.clock-hours { font-family: var(--display); font-size: 20px; font-weight: 700; }
+.clock-when { font-size: 16px; color: var(--ink-soft); }
+.clock-note { font-size: 15px; color: var(--ink-soft); text-align: center; text-wrap: balance; padding-top: 12px; }
+
+/* Currency: white, so it runs into the white of the money pictures */
+.money { background: #fff; padding-bottom: 14px; }
+.money-name { font-family: var(--display); font-size: 27px; font-weight: 700; line-height: 1.15; }
 .ess-img {                   /* shows the whole picture, never cropped */
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 14px;
-  margin: 10px 0 4px;
+  margin-top: 12px;
 }
+
+/* Holidays: a calendar page for each one */
+.holiday { display: grid; grid-template-columns: 82px 1fr; gap: 16px; align-items: center; }
+.holiday.plain { grid-template-columns: 1fr; }
+.holiday + .holiday { margin-top: 18px; }
+.page {
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  background: #fff;
+  border: 2px solid var(--green-900);
+  border-radius: 10px;
+  overflow: hidden;
+  transform: rotate(-2deg);
+}
+.holiday:nth-of-type(even) .page { transform: rotate(2deg); }
+.page.unsure { border-style: dashed; }
+.page-month {
+  padding: 3px 4px;
+  font-size: 15px;
+  font-weight: 700;
+  background: var(--green-900);
+  color: var(--cream);
+}
+.page-day { font-family: var(--display); font-size: 36px; font-weight: 800; line-height: 50px; }
+.page-day.long { font-size: 24px; letter-spacing: -.5px; }
+.holiday-name { font-size: 18px; font-weight: 700; line-height: 1.3; }
+.holiday-note { font-size: 16px; font-style: italic; color: #80500a; }
+
+/* Side of the road */
+.road { background: #dcefe3; }
+.road-row { display: grid; grid-template-columns: 1fr minmax(0, 150px); gap: 16px; align-items: center; }
+.road-side { font-family: var(--display); font-size: clamp(42px, 13vw, 52px); font-weight: 800; line-height: 1; }
+.road-extra { font-size: 18px; padding-top: 4px; }
+.road-picture { display: block; width: 100%; border-radius: 14px; }
+
+/* Politics: a newspaper cutting with a torn bottom edge */
+.paper {
+  padding: 16px 18px 28px;
+  background: #e9e6dc;
+  transform: rotate(calc(var(--tilt, -2deg) * -.5));
+  clip-path: polygon(0 0, 100% 0, 100% 95%, 93% 98%, 85% 95%, 76% 99%, 66% 96%, 57% 100%, 47% 96%, 38% 99%, 28% 95%, 19% 99%, 9% 96%, 0 99%);
+}
+.paper-headline {
+  font-family: var(--display);
+  font-size: 29px;
+  font-weight: 800;
+  line-height: 1.1;
+  padding: 10px 0 12px;
+  border-top: 4px double var(--ink);
+  border-bottom: 1px solid var(--ink);
+}
+.paper-line { font-family: Georgia, "Times New Roman", serif; font-size: 18px; padding: 8px 0; }
+.paper-line + .paper-line { border-top: 1px solid #c3beae; }
+
+/* Religions */
+.religions { display: flex; flex-wrap: wrap; gap: 10px; }
+.religions .religion {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 16px 10px 12px;
+  font-weight: 600;
+  line-height: 1.3;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--accent) 24%, var(--paper));
+}
+.religions .religion > span { font-size: 24px; line-height: 1; }
+
+/* Phone numbers: the whole button calls */
+.emergency { background: #9f1f18; color: #fff; }
+.embassy   { background: var(--green-700); color: var(--cream); }
+.emergency .ess-label, .embassy .ess-label { color: inherit; }
+.call {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 64px;
+  padding: 10px 16px;
+  border-radius: 14px;
+  background: #fff;
+  color: #9f1f18;
+  text-decoration: none;
+}
+.call + .call { margin-top: 10px; }
+.call:active { background: #f3e3dd; }
+.embassy .call { background: var(--cream); color: var(--green-800); }
+.call-number { display: block; font-size: 32px; font-weight: 800; line-height: 1.1; }
+.call-number.long { font-size: clamp(18px, 6vw, 23px); white-space: nowrap; }
+.call-label { display: block; font-size: 16px; color: var(--ink); line-height: 1.3; }
+.call-icon { flex: 0 0 28px; width: 28px; height: 28px; }
+.sec-body .call-note { margin-bottom: 10px; }
+.call + .call-note { margin-top: 16px; }
+
+/* Indented lines, used in every section */
 .sec-body li.indent { list-style: none; }
 .sec-body li.indent > ul { padding-left: 14px; }
-.fact.phone a { color: inherit; text-underline-offset: 3px; }
-.fact.big a { font-size: 26px; font-weight: 700; color: #b3261e; }
 
 /* Stay Out of Jail: three coloured lists */
 .rule-list {

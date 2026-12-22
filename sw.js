@@ -22,6 +22,7 @@ var CORE_FILES = [
   "js/map-shapes.js",
   "js/map.js",
   "js/travel.js",
+  "js/essentials.js",
   "js/country.js",
   "data/general.js",
   "fonts/fraunces.woff2",

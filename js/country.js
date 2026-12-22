@@ -47,26 +47,8 @@
     {
       key: "essentials", icon: "🧭", title: "The Essentials",
       intro: "The basics, before anything else.",
-      draw: function (d) {
-        var rows = [
-          ["Capital", d.capital],
-          ["Languages", d.languages],
-          ["English speakers", d.englishSpeakers],
-          ["Time from Ireland", d.timeZone],
-          ["Currency", d.currency, "", d.currencyImage],
-          ["Holidays & festivals", d.holidays],
-          ["Side of the road", d.roadSide],
-          ["Political situation", d.politics],
-          ["Emergency number", d.emergency, "big phone"],
-          ["Irish embassy number", d.embassy, "phone"],
-          ["Main religions", d.religions]
-        ];
-        return picture(d.image) + '<dl class="facts">' + rows.map(function (r) {
-          var value = Array.isArray(r[1]) ? textOrList(r[1]) : txt(r[1]);
-          if (/phone/.test(r[2])) value = callable(value);
-          return '<div class="fact ' + (r[2] || "") + '"><dt>' + r[0] + '</dt><dd>' + value + picture(r[3]) + '</dd></div>';
-        }).join("") + '</dl>';
-      }
+      // This one has its own file: js/essentials.js
+      draw: function (d) { return drawEssentials(d, country); }
     },
     {
       key: "jail", icon: "🚔", title: "Stay Out of Jail",
@@ -311,18 +293,6 @@
   }
 
   /* ---------- Little helpers ----------------------------------------- */
-  // Makes phone numbers tappable, so one tap starts a call
-  function callable(html) {
-    return html.replace(/\+?\d[\d ]+\d/g, function (number) {
-      return '<a href="tel:' + number.replace(/ /g, "") + '">' + number + '</a>';
-    });
-  }
-
-  // A picture from the data file. Leave its path as "" to show no picture.
-  function picture(path) {
-    return path ? '<img class="ess-img" src="' + attr(path) + '" alt="">' : '';
-  }
-
   function attr(value) {
     return String(value).replace(/"/g, "&quot;").replace(/</g, "&lt;");
   }
