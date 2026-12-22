@@ -57,17 +57,43 @@ REGAN_DATA["laos"] = {
   /* 2. STAY OUT OF JAIL ---------------------------------------------- */
   jail: {
     bannedItems: [
-      "TODO: Something you can’t bring in or carry",
-      "TODO: Another banned item"
+      "Vapes",
+      "Narcotics",
+      "RELIGIOUS LEAFLETS AND PAMPHLETS"
     ],
     doNot: [
-      "TODO: A rule an Irish person might not know",
-      "TODO: Another thing not to do"
+      "Order anything prefaced by “happy” on a menu (e.g. happy pizza)",
+      ["Euphemism for illegal drugs"],
+      "Stay overnight in a local home without village chief approval",
+      "Criticise the government or Communism",
+      "Join protests",
+      "Gamble",
+      "Photograph military or police buildings",
+      "Leave your passport as a deposit for anything",
+      "Overstay your 30 day visa",
+      "Try to bring Lao kip into or out of the country",
+      "Enter the Golden Triangle or Boten Special Economic Zones",
+      "Stray from marked paths",
+      ["Unexploded landmines"]
     ],
     pleaseDo: [
-      "TODO: Something you must do (e.g. carry your passport)",
-      "TODO: Another thing to do"
-    ]
+      "Complete Lao Digital Immigration Form before arrival",
+      "Carry your documents with you"
+    ],
+    // The official document at the bottom of the section (Irish passport)
+    entry: {
+      stamp: "Visa needed",
+      stay: "Up to 30 days",
+      cost: "About US$35 to US$50, bring cash if paying at the border",
+      toDo: [
+        "Get an e-visa before you go, or a visa on arrival",
+        ["laoevisa.gov.la", "Not every crossing takes both, so check yours first"],
+        "Fill in the Lao Digital Immigration Form in the 3 days before you arrive",
+        ["immigration.gov.la"]
+      ],
+      passport: "At least 6 months left on it and 2 blank pages",
+      checked: "December 2026"
+    }
   },
 
   /* 3. WOW. (culture and etiquette) ---------------------------------- */

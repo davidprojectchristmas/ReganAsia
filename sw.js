@@ -6,7 +6,7 @@
    That's how Regan's phone knows there's something new to download.
    ===================================================================== */
 
-var VERSION = "regan-asia-v19";
+var VERSION = "regan-asia-v20";
 
 // Every file the app needs. If you add a new file (not a picture in a data
 // file, those are found automatically), add its name to this list.
@@ -25,6 +25,7 @@ var CORE_FILES = [
   "js/travel.js",
   "js/sections.js",
   "js/essentials.js",
+  "js/jail.js",
   "js/country.js",
   "js/request.js",
   "data/general.js",

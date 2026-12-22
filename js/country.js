@@ -54,13 +54,8 @@
     {
       key: "jail",
       intro: "Regan please genuinely do not get imprisoned.",
-      draw: function (d) {
-        return (
-          '<div class="rule-list banned"><h4>🚫 Common Banned Items</h4>' + textOrList(d.bannedItems) + '</div>' +
-          '<div class="rule-list dont"><h4>✋ Do Not</h4>' + textOrList(d.doNot) + '</div>' +
-          '<div class="rule-list do"><h4>✅ Do</h4>' + textOrList(d.pleaseDo) + '</div>'
-        );
-      }
+      // This one has its own file: js/jail.js
+      draw: function (d) { return drawJail(d, country); }
     },
     {
       key: "wow",

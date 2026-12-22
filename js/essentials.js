@@ -195,17 +195,6 @@ function drawEssentials(d, country) {
     return '<section class="ess-block ' + name + '"><h4 class="ess-label">' + label + '</h4>' + html + '</section>';
   }
 
-  // Pairs each line with the indented lines underneath it:
-  // [ "Fruit", [ "Apples" ] ]  becomes  { text: "Fruit", notes: ["Apples"] }
-  function groups(value) {
-    var list = [];
-    [].concat(value).forEach(function (item) {
-      if (Array.isArray(item) && list.length) list[list.length - 1].notes = item;
-      else list.push({ text: item === undefined ? "TODO" : String(item), notes: [] });
-    });
-    return list;
-  }
-
   function small(notes) {
     return notes.length ? '<div class="ess-small">' + (notes.length > 1 ? textOrList(notes) : '<p>' + txt(notes[0]) + '</p>') + '</div>' : '';
   }

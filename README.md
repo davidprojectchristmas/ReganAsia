@@ -20,6 +20,7 @@ Once it's added to the iPhone Home Screen, it works with no internet.
 | `js/essentials.js` | Draws The Essentials as a scrapbook | Only to change the design |
 | `js/sections.js` | The names and icons of the 9 sections | Only to rename a section |
 | `request.html` + `js/request.js` | The request form Regan uses to ask for changes | Only to change its questions |
+| `js/jail.js` | Draws Stay Out of Jail | Only to change the design |
 | `css/style.css` | All the colours and styling, including each country's theme | Only to change the design |
 | `fonts/`, `images/icons/` | Fonts and the app icon | No |
 

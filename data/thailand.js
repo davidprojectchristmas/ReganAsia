@@ -53,17 +53,38 @@ REGAN_DATA["thailand"] = {
   /* 2. STAY OUT OF JAIL ---------------------------------------------- */
   jail: {
     bannedItems: [
-      "TODO: Something you can’t bring in or carry",
-      "TODO: Another banned item"
+      "Vapes",
+      "Narcotics"
     ],
     doNot: [
-      "TODO: A rule an Irish person might not know",
-      "TODO: Another thing not to do"
+      "Insult their monarchy",
+      "Step on things with the royal image",
+      ["Includes notes and coins"],
+      "Gamble",
+      "Litter",
+      "Do drugs (includes marijuana)",
+      "Overstay your 30 day visa-free limit",
+      "Give bad online reviews",
+      "Buy Buddha statues as souvenirs",
+      ["Need export permit"]
     ],
     pleaseDo: [
-      "TODO: Something you must do (e.g. carry your passport)",
-      "TODO: Another thing to do"
-    ]
+      "Fill in TDAC and have a screenshot of your confirmation code",
+      "Check if any basic medication needs a permit",
+      "Carry your documents with you"
+    ],
+    // The official document at the bottom of the section (Irish passport)
+    entry: {
+      stamp: "No visa needed",
+      stay: "Up to 30 days",
+      cost: "Free",
+      toDo: [
+        "Fill in the TDAC (arrival card) in the 3 days before you arrive",
+        ["tdac.immigration.go.th"]
+      ],
+      passport: "At least 6 months left on it",
+      checked: "December 2026"
+    }
   },
 
   /* 3. WOW. (culture and etiquette) ---------------------------------- */

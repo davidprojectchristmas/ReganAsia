@@ -59,17 +59,36 @@ REGAN_DATA["china"] = {
   /* 2. STAY OUT OF JAIL ---------------------------------------------- */
   jail: {
     bannedItems: [
-      "TODO: Something you can’t bring in or carry",
-      "TODO: Another banned item"
+      "Narcotics",
+      "Painkillers with codeine",
+      "Some cold medicines",
+      "Maps/books with Taiwan as a separate country"
     ],
     doNot: [
-      "TODO: A rule an Irish person might not know",
-      "TODO: Another thing not to do"
+      "Criticise government or Communism",
+      "Photograph military sites, police or airports",
+      ["Includes while on plane"],
+      "Overstay 30 day visa-free limit",
+      "Use a VPN"
     ],
     pleaseDo: [
-      "TODO: Something you must do (e.g. carry your passport)",
-      "TODO: Another thing to do"
-    ]
+      "Fill in online Arrival Card before arrival",
+      "Carry your documents with you",
+      "Register accommodation online with police within 24 hours",
+      ["If hotel, hotel will do it for you"]
+    ],
+    // The official document at the bottom of the section (Irish passport)
+    entry: {
+      stamp: "No visa needed",
+      stay: "Up to 30 days",
+      cost: "Free",
+      toDo: [
+        "Fill in the online arrival card before you arrive",
+        ["s.nia.gov.cn/ArrivalCardFillingPC"]
+      ],
+      passport: "At least 6 months left on it after you leave China",
+      checked: "December 2026"
+    }
   },
 
   /* 3. WOW. (culture and etiquette) ---------------------------------- */

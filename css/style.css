@@ -747,19 +747,128 @@ a { color: inherit; }
 .sec-body li.indent { list-style: none; }
 .sec-body li.indent > ul { padding-left: 14px; }
 
-/* Stay Out of Jail: three coloured lists */
-.rule-list {
-  border-radius: 14px;
-  padding: 12px 14px 8px;
-  margin-top: 12px;
+/* Stay Out of Jail (drawn by js/jail.js) */
+.signs, .rules { list-style: none; }
+.sec-body .signs, .sec-body .rules { padding: 0; }
+.signs { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 12px; }
+.sec-body .signs li { margin: 0; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.sec-body .signs li:last-child:nth-child(odd) { grid-column: 1 / -1; }   /* an odd one out sits in the middle */
+.sign-face {                 /* a round "not allowed" road sign */
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 92px;
+  height: 92px;
+  margin: 4px 0 8px;
+  border: 9px solid #c0281d;
+  border-radius: 50%;
+  background: #fff;
+  font-size: 38px;
+  line-height: 1;
 }
-.rule-list h4 { margin-top: 0; }
-.rule-list.banned { background: #f6e1dc; }
-.rule-list.banned h4 { color: #9c2a1e; }
-.rule-list.dont   { background: #f5ead2; }
-.rule-list.dont h4 { color: #8a5a00; }
-.rule-list.do     { background: #dcefe3; }
-.rule-list.do h4  { color: var(--green-700); }
+.sign-face::after {
+  content: "";
+  position: absolute;
+  left: -2px; right: -2px;
+  top: 50%;
+  height: 8px;
+  margin-top: -4px;
+  background: #c0281d;
+  transform: rotate(45deg);
+}
+.sign-face .flip { transform: scaleX(-1); }   /* so the slash doesn't hide it */
+.sign-name { font-weight: 700; line-height: 1.3; }
+.rule-note { display: block; font-size: 16px; line-height: 1.4; color: var(--ink-soft); }
+
+.cell {                      /* the Do Not list, behind bars */
+  position: relative;
+  margin: 26px -18px 0;
+  padding: 88px 18px 14px;
+  background: #1c2421;
+  color: #fff;
+}
+.cell::before {              /* the bars */
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 74px;
+  background:
+    linear-gradient(#56605b, #a9b3ae 40%, #56605b) 0 12px / 100% 9px no-repeat,
+    linear-gradient(#56605b, #a9b3ae 40%, #56605b) 0 53px / 100% 9px no-repeat,
+    repeating-linear-gradient(90deg, transparent 0 15px, #56605b 15px, #a9b3ae 18px, #56605b 23px, transparent 23px 38px);
+}
+.cell h4 { margin: 8px 0 10px; font-size: 30px; line-height: 1.1; color: #ff9c90; }
+.cell .rule-note { color: #c3cdc8; }
+.sec-body .rules li { display: flex; gap: 13px; margin: 0; padding: 12px 0; line-height: 1.4; }
+.rules li > div { min-width: 0; overflow-wrap: anywhere; }
+.rules li + li { border-top: 1px solid rgba(255,255,255,.16); }
+.rules li::before {
+  flex: 0 0 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+}
+.cell .rules li::before { content: "✕"; border-radius: 50%; background: #c0281d; font-size: 15px; }
+
+.checklist { margin: 0 -18px; padding: 18px 18px 14px; background: #dcefe3; }
+.checklist h4 { margin: 4px 0 6px; font-size: 30px; line-height: 1.1; }
+.checklist .rules li + li { border-top-color: #b4d3c1; }
+.checklist .rules li::before { content: "✓"; border-radius: 7px; background: var(--green-700); color: #fff; font-size: 16px; }
+.cell .todo { color: #e6d9b8; }
+
+/* The entry requirements document */
+.entry-doc {
+  position: relative;
+  margin: 26px 0 24px;
+  padding: 20px 16px 0;
+  overflow: hidden;
+  border: 1px solid var(--green-700);
+  outline: 1px solid var(--green-700);
+  outline-offset: 3px;
+  background:                /* faint security-paper rings, like a passport page */
+    repeating-radial-gradient(circle at 12% 110%, transparent 0 7px, rgba(21,82,58,.07) 7px 8px),
+    repeating-radial-gradient(circle at 95% -5%, transparent 0 7px, rgba(21,82,58,.07) 7px 8px),
+    #fffdf6;
+}
+.entry-head { padding-bottom: 12px; border-bottom: 2px solid var(--green-700); text-align: center; }
+.sec-body .entry-head h4 { margin: 0; font-size: 23px; line-height: 1.2; }
+.sec-body .entry-doc p { margin: 0; }
+.entry-stamp {
+  width: fit-content;
+  padding: 5px 14px;
+  border: 3px solid;
+  border-radius: 6px;
+  outline: 1px solid;
+  outline-offset: -7px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--green-700);
+  transform: rotate(-4deg);
+}
+.entry-stamp.needed { color: #b3261b; }
+.sec-body .entry-doc .entry-stamp { margin: 20px auto 12px; }
+.sec-body .entry-doc dl { margin: 0; }
+.entry-doc dl > div { display: grid; grid-template-columns: 74px 1fr; gap: 10px; align-items: baseline; padding: 8px 0; border-bottom: 1px dashed #a9b9af; }
+.entry-doc dl > .entry-todo { display: block; }
+.entry-doc dt { font-size: 15px; color: var(--ink-soft); }
+.entry-doc dd { margin: 0; font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }
+.entry-doc dd p + p { padding-top: 10px; }
+.entry-doc .rule-note { font-weight: 400; }
+.entry-checked { padding: 12px 0; font-size: 15px; line-height: 1.4; color: var(--ink-soft); }
+.entry-code {                /* the machine-readable strip from a passport */
+  padding: 9px 0;
+  overflow: hidden;
+  border-top: 1px solid #a9b9af;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 15px;
+  white-space: nowrap;
+  color: var(--ink-soft);
+}
 
 /* Phrases */
 .warning {

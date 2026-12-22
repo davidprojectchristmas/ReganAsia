@@ -51,17 +51,36 @@ REGAN_DATA["vietnam"] = {
   /* 2. STAY OUT OF JAIL ---------------------------------------------- */
   jail: {
     bannedItems: [
-      "TODO: Something you can’t bring in or carry",
-      "TODO: Another banned item"
+      "Vapes",
+      "Narcotics",
+      "Any emblems of former South Vietnam"
     ],
     doNot: [
-      "TODO: A rule an Irish person might not know",
-      "TODO: Another thing not to do"
+      "Criticise the government, Communism or Ho Chi Minh",
+      "Photograph military sites or border crossings",
+      "Gamble",
+      "Overstay your visa"
     ],
     pleaseDo: [
-      "TODO: Something you must do (e.g. carry your passport)",
-      "TODO: Another thing to do"
-    ]
+      "Ensure you get an e-visa before arrival",
+      ["That covers the crossings/airports you will use"],
+      "Give your passport for check-in at hotels",
+      ["To register with police"]
+    ],
+    // The official document at the bottom of the section (Irish passport)
+    entry: {
+      stamp: "Visa needed",
+      stay: "Up to 90 days",
+      cost: "US$25 for one entry, US$50 for multiple entries",
+      toDo: [
+        "Get an e-visa before you go",
+        ["evisa.gov.vn", "You can only use the entry and exit points you pick on the form"],
+        "If flying in, fill in the pre-arrival form in the 3 days before (free)",
+        ["prearrival.immigration.gov.vn", "Possibly optional, but worth doing"]
+      ],
+      passport: "At least 6 months left on it and 2 blank pages",
+      checked: "December 2026"
+    }
   },
 
   /* 3. WOW. (culture and etiquette) ---------------------------------- */
