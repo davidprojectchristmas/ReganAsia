@@ -41,8 +41,10 @@ function drawJail(d, country) {
 
   function signs(items) {
     return '<ul class="signs">' + groups(items).map(function (g) {
-      return '<li><span class="sign-face" aria-hidden="true">' + picture(g.text) + '</span>' +
-        '<span class="sign-name">' + txt(g.text) + '</span>' + notes(g) + '</li>';
+      var huge = g.text.indexOf("!!!") === 0;       // "!!!" at the start = a giant sign with hazard tape
+      var name = huge ? g.text.slice(3).trim() : g.text;
+      return '<li' + (huge ? ' class="huge"' : '') + '><span class="sign-face" aria-hidden="true">' + picture(name) + '</span>' +
+        '<span class="sign-name">' + txt(name) + '</span>' + notes(g) + '</li>';
     }).join("") + '</ul>';
   }
 
