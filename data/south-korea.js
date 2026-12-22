@@ -77,9 +77,7 @@ REGAN_DATA["south-korea"] = {
       cost: "Free",
       toDo: [
         "Fill in the e-Arrival card in the 3 days before you arrive",
-        ["e-arrivalcard.go.kr"],
-        "No K-ETA needed",
-        ["Irish passports are exempt until 31st December 2027"]
+        ["e-arrivalcard.go.kr"]
       ],
       passport: "Valid for your whole stay",
       checked: "December 2026"
