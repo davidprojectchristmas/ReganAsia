@@ -209,15 +209,52 @@ REGAN_DATA["china"] = {
   // disasters: words like "flood" or "earthquake" pick the drawing.
   weather: {
     months: [
-      { month: "February", note: "TODO: e.g. Hot and dry" },
-      { month: "March", note: "TODO" },
-      { month: "April", note: "TODO" },
-      { month: "May", note: "TODO" },
-      { month: "June", note: "TODO" }
+      { month: "February", note: "Cold and dry north, mild south" },
+      { month: "March", note: "Chilly north, warmer south" },
+      { month: "April", note: "Mild, rain south" },
+      { month: "May", note: "Warm, rain south" },
+      { month: "June", note: "Hot, rain" }
     ],
-    areas: [],
+    areas: [
+      { name: "North", map: "beijing",
+        day: [7, 16, 23, 29, 33], night: [-7, 0, 7, 13, 19],
+        places: "Beijing" },
+      { name: "Northeast", map: "northeast",
+        day: [-3, 8, 17, 23, 27], night: [-17, -6, 2, 9, 16],
+        places: "Harbin, Shenyang" },
+      { name: "Northwest", map: "northwest",
+        day: [2, 12, 20, 26, 30], night: [-11, -2, 6, 11, 17],
+        places: "Urumqi, Dunhuang" },
+      { name: "Central", map: "central",
+        day: [11, 18, 24, 27, 31], night: [1, 7, 12, 16, 21],
+        places: "Xi’an, Zhangjiajie" },
+      { name: "East", map: "east",
+        day: [12, 17, 23, 27, 30], night: [3, 8, 13, 18, 22],
+        places: "Shanghai, Hangzhou" },
+      { name: "Sichuan", map: "sichuan",
+        day: [14, 19, 25, 28, 30], night: [6, 11, 15, 18, 22],
+        places: "Chengdu, Chongqing" },
+      { name: "Yunnan", map: "yunnan",
+        day: [18, 21, 23, 25, 26], night: [4, 7, 10, 13, 16],
+        places: "Kunming, Dali, Lijiang" },
+      { name: "South", map: "south",
+        day: [20, 23, 27, 30, 32], night: [11, 15, 18, 22, 25],
+        places: "Guilin, Guangzhou, Shenzhen" },
+      { name: "Hainan", map: "hainan",
+        day: [23, 25, 27, 29, 29], night: [17, 19, 22, 24, 24],
+        places: "Sanya" },
+      { name: "Tibet", map: "tibet",
+        day: [11, 14, 17, 20, 24], night: [-4, 0, 3, 7, 11],
+        places: "Lhasa" }
+    ],
     disasters: [
-      "TODO: Natural disaster to watch out for"
+      "Sandstorms",
+      "Toxic smog",
+      "Floods and landslides",
+      "Extreme heat",
+      "Earthquakes",
+      "Typhoons",
+      "Tsunamis"
     ]
   },
 

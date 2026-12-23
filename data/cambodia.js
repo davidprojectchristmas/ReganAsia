@@ -224,15 +224,35 @@ REGAN_DATA["cambodia"] = {
   // disasters: words like "flood" or "earthquake" pick the drawing.
   weather: {
     months: [
-      { month: "February", note: "TODO: e.g. Hot and dry" },
-      { month: "March", note: "TODO" },
-      { month: "April", note: "TODO" },
-      { month: "May", note: "TODO" },
-      { month: "June", note: "TODO" }
+      { month: "February", note: "Hot and dry" },
+      { month: "March", note: "Hotter and dry" },
+      { month: "April", note: "Hottest month, thunderstorms" },
+      { month: "May", note: "Hot, rainy season starts" },
+      { month: "June", note: "Hot, humid, rain" }
     ],
-    areas: [],
+    areas: [
+      { name: "Siem Reap", map: "siemreap",
+        day: [33, 35, 36, 35, 34], night: [22, 24, 26, 26, 26],
+        places: "Angkor Wat" },
+      { name: "Phnom Penh", map: "phnompenh",
+        day: [33, 35, 36, 36, 35], night: [23, 25, 26, 26, 26],
+        places: "" },
+      { name: "Northeast", map: "northeast",
+        day: [34, 35, 36, 35, 33], night: [22, 24, 26, 25, 25],
+        places: "Stung Treng" },
+      { name: "South coast", map: "south",
+        day: [32, 32, 33, 33, 31], night: [23, 24, 25, 26, 26],
+        places: "Kampot" },
+      { name: "Southwest coast", map: "southwest",
+        day: [33, 33, 34, 33, 32], night: [23, 25, 25, 25, 24],
+        places: "Koh Kong" }
+    ],
     disasters: [
-      "TODO: Natural disaster to watch out for"
+      "Extreme heat",
+      "Lightning and storms",
+      "Toxic smoke from forest fires",
+      "Floods",
+      "Earthquakes"
     ]
   },
 

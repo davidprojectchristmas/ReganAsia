@@ -207,15 +207,40 @@ REGAN_DATA["south-korea"] = {
   // disasters: words like "flood" or "earthquake" pick the drawing.
   weather: {
     months: [
-      { month: "February", note: "TODO: e.g. Hot and dry" },
-      { month: "March", note: "TODO" },
-      { month: "April", note: "TODO" },
-      { month: "May", note: "TODO" },
-      { month: "June", note: "TODO" }
+      { month: "February", note: "Freezing" },
+      { month: "March", note: "Chilly" },
+      { month: "April", note: "Mild" },
+      { month: "May", note: "Warm" },
+      { month: "June", note: "Hot, humid" }
     ],
-    areas: [],
+    areas: [
+      { name: "Seoul", map: "seoul",
+        day: [5, 12, 18, 22, 27], night: [-4, 2, 8, 13, 19],
+        places: "Seoul, Incheon" },
+      { name: "Gangwon", map: "gangwon",
+        day: [6, 12, 18, 23, 27], night: [-4, 2, 7, 12, 18],
+        places: "Sokcho, Gangneung, Chuncheon" },
+      { name: "Central", map: "central",
+        day: [7, 14, 20, 25, 29], night: [-4, 2, 7, 13, 19],
+        places: "Daejeon, Cheongju" },
+      { name: "Southeast", map: "southeast",
+        day: [9, 14, 19, 24, 27], night: [-1, 4, 9, 14, 19],
+        places: "Busan, Daegu, Gyeongju" },
+      { name: "Southwest", map: "southwest",
+        day: [8, 14, 20, 24, 28], night: [-2, 3, 8, 13, 19],
+        places: "Jeonju, Gwangju" },
+      { name: "Jeju Island", map: "jeju",
+        day: [11, 14, 19, 22, 25], night: [4, 8, 12, 16, 20],
+        places: "Jeju City, Seogwipo" }
+    ],
     disasters: [
-      "TODO: Natural disaster to watch out for"
+      "Toxic smog",
+      "Freezing temperatures",
+      "Wildfires",
+      "Floods and landslides",
+      "Earthquakes",
+      "Typhoons",
+      "Tsunamis"
     ]
   },
 
