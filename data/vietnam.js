@@ -164,23 +164,25 @@ REGAN_DATA["vietnam"] = {
 
   /* 5. BEFRIENDING THE LOCALS (phrases) ------------------------------ */
   // english = what it means, local = in the local script, sound = how to say it
+  // note = a small extra line (optional), **two stars** = the part to stress
   phrases: [
-    { english: "Hi", local: "TODO", sound: "TODO" },
-    { english: "Bye", local: "TODO", sound: "TODO" },
-    { english: "Thank you", local: "TODO", sound: "TODO" },
-    { english: "Please", local: "TODO", sound: "TODO" },
-    { english: "One", local: "TODO", sound: "TODO" },
-    { english: "Two", local: "TODO", sound: "TODO" },
-    { english: "Three", local: "TODO", sound: "TODO" },
-    { english: "No", local: "TODO", sound: "TODO" },
-    { english: "Yes", local: "TODO", sound: "TODO" },
-    { english: "Help!", local: "TODO", sound: "TODO" },
-    { english: "I am Irish", local: "TODO", sound: "TODO" },
-    { english: "My name is Regan", local: "TODO", sound: "TODO" },
-    { english: "Water", local: "TODO", sound: "TODO" },
-    { english: "Sorry", local: "TODO", sound: "TODO" },
-    { english: "How much?", local: "TODO", sound: "TODO" },
-    { english: "Where is the toilet?", local: "TODO", sound: "TODO" }
+    { english: "Hi", local: "Xin chào", sound: "Shin-chow" },
+    { english: "Bye", local: "Tạm biệt", sound: "Tah-baiyt" },
+    { english: "Thank you", local: "Cảm ơn", sound: "Cam on" },
+    { english: "Please", local: "Làm ơn", sound: "Lam on" },
+    { english: "One", local: "Một", sound: "Moat" },
+    { english: "Two", local: "Hai", sound: "High" },
+    { english: "Three", local: "Ba", sound: "Bah" },
+    { english: "Yes", local: "Vâng", sound: "Vahng",
+      note: "This is Northern\nIn the South, it is “dza”" },
+    { english: "No", local: "Không", sound: "Khaong" },
+    { english: "Help!", local: "Cứu tôi với", sound: "Coo toy voy" },
+    { english: "Water", local: "Nước suối", sound: "Nuke-soy" },
+    { english: "Sorry", local: "Xin lỗi", sound: "Sin loy" },
+    { english: "How much?", local: "Bao nhiêu tiền", sound: "Bow nyew tyen" },
+    { english: "Where is the toilet?", local: "Nhà vệ sinh ở đâu", sound: "Nya vey sin ow dow" },
+    { english: "I am Irish", local: "Tôi là người Ireland", sound: "Toy la n’goyee eye-lan" },
+    { english: "My name is Regan", local: "Tôi tên là Regan", sound: "Toy ten la Regan" }
   ],
 
   // The bonus phrase: NO English is shown in the app, only these two lines.
@@ -188,15 +190,14 @@ REGAN_DATA["vietnam"] = {
   //   "My hair is black", "Where can I buy a banana", "I love Liverpool",
   //   "I promise I am not racist", "It’s my birthday today",
   //   "Is that your real name?", "I’m confused"
-  // Note it here so you remember which one you picked: TODO
-  bonusPhrase: { local: "TODO", sound: "TODO" },
+  // Note it here so you remember which one you picked: I promise I am not racist
+  bonusPhrase: { local: "Tôi hứa tôi không phân biệt chủng tộc", sound: "Toy hua toy khaong fun byet chyung tao" },
 
   // Extra notes, shown in a "Good to know" box under the phrases.
   // Add as many as you like: [ "First note", "Second note" ]
   // To hide the box, delete all the notes so only [] is left.
   phraseNotes: [
-    "TODO: A handy language note",
-    "TODO: Another one"
+    "Say “no, thank you” to politely turn down something - “Khaong, cam on”"
   ],
 
   /* 6. I LOVE RAIN (weather) ---------------------------------------- */

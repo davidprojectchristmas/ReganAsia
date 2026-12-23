@@ -160,23 +160,28 @@ REGAN_DATA["south-korea"] = {
 
   /* 5. BEFRIENDING THE LOCALS (phrases) ------------------------------ */
   // english = what it means, local = in the local script, sound = how to say it
+  // note = a small extra line (optional), **two stars** = the part to stress
   phrases: [
-    { english: "Hi", local: "TODO", sound: "TODO" },
-    { english: "Bye", local: "TODO", sound: "TODO" },
-    { english: "Thank you", local: "TODO", sound: "TODO" },
-    { english: "Please", local: "TODO", sound: "TODO" },
-    { english: "One", local: "TODO", sound: "TODO" },
-    { english: "Two", local: "TODO", sound: "TODO" },
-    { english: "Three", local: "TODO", sound: "TODO" },
-    { english: "No", local: "TODO", sound: "TODO" },
-    { english: "Yes", local: "TODO", sound: "TODO" },
-    { english: "Help!", local: "TODO", sound: "TODO" },
-    { english: "I am Irish", local: "TODO", sound: "TODO" },
-    { english: "My name is Regan", local: "TODO", sound: "TODO" },
-    { english: "Water", local: "TODO", sound: "TODO" },
-    { english: "Sorry", local: "TODO", sound: "TODO" },
-    { english: "How much?", local: "TODO", sound: "TODO" },
-    { english: "Where is the toilet?", local: "TODO", sound: "TODO" }
+    { english: "Hi", local: "안녕하세요", sound: "Ah-nyung-ha say oh" },
+    { english: "Bye", local: "안녕히 계세요", sound: "Ah-nyung-hee geh-zayo",
+      note: "Change “geh” for “ga” when the other person is leaving" },
+    { english: "Thank you", local: "감사합니다", sound: "Kam-zam-needa" },
+    { english: "Please", local: "주세요", sound: "Ju-zayo" },
+    { english: "One", local: "하나", sound: "Hanna",
+      note: "price = il" },
+    { english: "Two", local: "둘", sound: "Tool",
+      note: "price = ee" },
+    { english: "Three", local: "셋", sound: "T’syet",
+      note: "price = sam" },
+    { english: "Yes", local: "네", sound: "Neigh" },
+    { english: "No", local: "아니요", sound: "Ah-nee-yo" },
+    { english: "Help!", local: "도와주세요", sound: "Toe-wah jo-zayo" },
+    { english: "Water", local: "물", sound: "Mool" },
+    { english: "Sorry", local: "죄송합니다", sound: "Chay-sung ham-needa" },
+    { english: "How much?", local: "얼마예요", sound: "Ulma-yeh-yo" },
+    { english: "Where is the toilet?", local: "화장실이 어디예요", sound: "Ha-jang-shir ee uh-dee yeh-yo" },
+    { english: "I am Irish", local: "저는 아일랜드 사람이에요", sound: "Chan-un eye-lande saram-ee-ey-yah" },
+    { english: "My name is Regan", local: "제 이름은 리건이에요", sound: "Tey-rum-en Regan" }
   ],
 
   // The bonus phrase: NO English is shown in the app, only these two lines.
@@ -184,15 +189,14 @@ REGAN_DATA["south-korea"] = {
   //   "My hair is black", "Where can I buy a banana", "I love Liverpool",
   //   "I promise I am not racist", "It’s my birthday today",
   //   "Is that your real name?", "I’m confused"
-  // Note it here so you remember which one you picked: TODO
-  bonusPhrase: { local: "TODO", sound: "TODO" },
+  // Note it here so you remember which one you picked: I love Liverpool
+  bonusPhrase: { local: "저는 리버풀을 사랑해요", sound: "Chan-un ree-buh-pool-ul s’rang-ehy-yo" },
 
   // Extra notes, shown in a "Good to know" box under the phrases.
   // Add as many as you like: [ "First note", "Second note" ]
   // To hide the box, delete all the notes so only [] is left.
   phraseNotes: [
-    "TODO: A handy language note",
-    "TODO: Another one"
+    "Say “no, thank you” to politely turn down something - “Gwen-cha ny-yo”"
   ],
 
   /* 6. I LOVE RAIN (weather) ---------------------------------------- */

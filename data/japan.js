@@ -171,23 +171,24 @@ REGAN_DATA["japan"] = {
 
   /* 5. BEFRIENDING THE LOCALS (phrases) ------------------------------ */
   // english = what it means, local = in the local script, sound = how to say it
+  // note = a small extra line (optional), **two stars** = the part to stress
   phrases: [
-    { english: "Hi", local: "TODO", sound: "TODO" },
-    { english: "Bye", local: "TODO", sound: "TODO" },
-    { english: "Thank you", local: "TODO", sound: "TODO" },
-    { english: "Please", local: "TODO", sound: "TODO" },
-    { english: "One", local: "TODO", sound: "TODO" },
-    { english: "Two", local: "TODO", sound: "TODO" },
-    { english: "Three", local: "TODO", sound: "TODO" },
-    { english: "No", local: "TODO", sound: "TODO" },
-    { english: "Yes", local: "TODO", sound: "TODO" },
-    { english: "Help!", local: "TODO", sound: "TODO" },
-    { english: "I am Irish", local: "TODO", sound: "TODO" },
-    { english: "My name is Regan", local: "TODO", sound: "TODO" },
-    { english: "Water", local: "TODO", sound: "TODO" },
-    { english: "Sorry", local: "TODO", sound: "TODO" },
-    { english: "How much?", local: "TODO", sound: "TODO" },
-    { english: "Where is the toilet?", local: "TODO", sound: "TODO" }
+    { english: "Hi", local: "こんにちは", sound: "Ko-nee-chee-wa" },
+    { english: "Bye", local: "さようなら", sound: "Sa-yo-nara" },
+    { english: "Thank you", local: "ありがとうございます", sound: "Arigato guh-zai-mas" },
+    { english: "Please", local: "お願いします", sound: "Oh-nee guy shee-mas" },
+    { english: "One", local: "一", sound: "Ee-chee" },
+    { english: "Two", local: "二", sound: "Nee" },
+    { english: "Three", local: "三", sound: "Sahng" },
+    { english: "Yes", local: "はい", sound: "Hai" },
+    { english: "No", local: "いいえ", sound: "Ee-yeah" },
+    { english: "Help!", local: "助けて", sound: "Tass-ke-teh" },
+    { english: "Water", local: "お水", sound: "Oh-mee-zeh" },
+    { english: "Sorry", local: "すみません", sound: "Soh-mee-mah-sen" },
+    { english: "How much?", local: "いくらですか", sound: "Ee-koo-rah dess-ka" },
+    { english: "Where is the toilet?", local: "トイレはどこですか", sound: "Toy-reh da-doko dess-ka" },
+    { english: "I am Irish", local: "私はアイルランド人です", sound: "Watashi-wah eye-roh-ran-doh h’to-dess" },
+    { english: "My name is Regan", local: "私の名前はリーガンです", sound: "Watashi-no-nah-mye-wah Ree-gan-dess" }
   ],
 
   // The bonus phrase: NO English is shown in the app, only these two lines.
@@ -195,16 +196,13 @@ REGAN_DATA["japan"] = {
   //   "My hair is black", "Where can I buy a banana", "I love Liverpool",
   //   "I promise I am not racist", "It’s my birthday today",
   //   "Is that your real name?", "I’m confused"
-  // Note it here so you remember which one you picked: TODO
-  bonusPhrase: { local: "TODO", sound: "TODO" },
+  // Note it here so you remember which one you picked: I’m confused
+  bonusPhrase: { local: "混乱しています", sound: "Conran-shtay-mass" },
 
   // Extra notes, shown in a "Good to know" box under the phrases.
   // Add as many as you like: [ "First note", "Second note" ]
   // To hide the box, delete all the notes so only [] is left.
-  phraseNotes: [
-    "TODO: A handy language note",
-    "TODO: Another one"
-  ],
+  phraseNotes: [],
 
   /* 6. I LOVE RAIN (weather) ---------------------------------------- */
   weather: {
