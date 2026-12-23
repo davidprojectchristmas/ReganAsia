@@ -153,8 +153,9 @@ REGAN_DATA["japan"] = {
       ],
       "Uber",
       ["Can work in some places", "https://apps.apple.com/app/id368677368"],
-      "DiDi Rider (Chinese app)",
-      ["Can work in some places", "https://apps.apple.com/app/id1362398401"]
+      // No button: DiDi's app for Japan isn't in the Irish App Store
+      "DiDi (Chinese app)",
+      ["Can work in some places"]
     ],
     payment: [
       "Japan Rail Pass",
