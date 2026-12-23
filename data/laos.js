@@ -279,7 +279,6 @@ REGAN_DATA["laos"] = {
   // its path here, e.g. image: "images/wildlife/mosquito.jpg". It is saved for
   // offline use automatically. Without a photo, the emoji is shown.
   // credit: who took the photo, when its licence says to name them.
-  // accept: the reply if she accepts the friend request.
   wildlife: [
     {
       name: "Mosquito",
@@ -288,8 +287,7 @@ REGAN_DATA["laos"] = {
       where: "Everywhere, especially by the Mekong and in the rainy season.",
       whatToDo: "Use a strong DEET repellent (up to 50%), day and night, and put it on after sun cream. Wear long sleeves and sleep under a net.",
       weakness: "Wind. It’s a terrible flyer, so point a fan at yourself.",
-      ifItGetsYou: "Try not to scratch. If you get a fever, a bad headache or aching joints, see a doctor. Take paracetamol, **not ibuprofen or aspirin**, until they rule out dengue.",
-      accept: "It already followed you. It’s behind you now."
+      ifItGetsYou: "Try not to scratch. If you get a fever, a bad headache or aching joints, see a doctor. Take paracetamol, **not ibuprofen or aspirin**, until they rule out dengue."
     },
     {
       name: "Stray dog",
@@ -298,8 +296,7 @@ REGAN_DATA["laos"] = {
       where: "Villages, temples and guesthouse steps, often at night.",
       whatToDo: "Stand still, arms by your sides, and look away. Don’t run. When it settles, back away slowly.",
       weakness: "Boredom. If you don’t run, there’s nothing to chase.",
-      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t wait until it’s convenient.",
-      accept: "Look but don’t pet. Yes, even that one."
+      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t wait until it’s convenient."
     },
     {
       name: "Malayan pit viper",
@@ -310,8 +307,7 @@ REGAN_DATA["laos"] = {
       where: "Dead leaves on forest paths and in plantations. It’s very well hidden and doesn’t move when you get close.",
       whatToDo: "Stop and step back the way you came. Stay on clear paths, and watch where you put your feet and hands.",
       weakness: "Shoes and a torch. Wear closed shoes in the forest, never flip-flops.",
-      ifItGetsYou: "Call 1195, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it.",
-      accept: "You were about to stand on it, weren’t you?"
+      ifItGetsYou: "Call 1195, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it."
     },
     {
       name: "Giant centipede",
@@ -320,8 +316,7 @@ REGAN_DATA["laos"] = {
       where: "Damp, dark places: under logs, in bathrooms and inside shoes.",
       whatToDo: "Don’t pick it up or flick it with your hand. Let it leave, or trap it under a bowl.",
       weakness: "Your shoes. Shake them out every morning, before your foot finds it first.",
-      ifItGetsYou: "Wash it with soap and water. Hot (not scalding) water or an ice pack both help, and so do painkillers. See a doctor if you feel unwell or it gets worse.",
-      accept: "So many legs. All of them running at you."
+      ifItGetsYou: "Wash it with soap and water. Hot (not scalding) water or an ice pack both help, and so do painkillers. See a doctor if you feel unwell or it gets worse."
     },
     {
       name: "Asian forest scorpion",
@@ -330,8 +325,7 @@ REGAN_DATA["laos"] = {
       where: "Forest floors, under rocks and in woodpiles, mostly at night.",
       whatToDo: "Leave it alone and step away. Don’t lift rocks or logs with bare hands.",
       weakness: "UV light. It glows bright blue-green under one, so it’s awful at hide and seek.",
-      ifItGetsYou: "It usually feels like a bad bee sting. Wash it, cool it and take a painkiller. See a doctor if you feel unwell.",
-      accept: "It gives very firm handshakes."
+      ifItGetsYou: "It usually feels like a bad bee sting. Wash it, cool it and take a painkiller. See a doctor if you feel unwell."
     }
   ],
 
@@ -343,18 +337,10 @@ REGAN_DATA["laos"] = {
       "Women run most of the markets, but far fewer hold power in villages and politics.",
       "People are gentle and a bit shy. Loud or flirty behaviour can embarrass them."
     ],
-    // What to wear: these hang on the washing line. Start each with an emoji.
-    wear: [
-      "👗 A sinh, the woven skirt that Lao women wear every day. You’re welcome to wear one too",
-      "👚 Shoulders and chest covered in towns and temples",
-      "🩱 A sarong to walk around in at Kuang Si waterfall",
-      "🥿 Shoes that slip off easily"
-    ],
     challenges: [
       "Women can’t touch monks or hand them things, including at the morning alms giving.",
-      "Streets get very dark and quiet early. Get a lift home rather than walking alone.",
-      "Watch your drink in Vang Vieng and Vientiane, and avoid free or homemade spirits.",
-      "Pads are sold everywhere, but tampons can be hard to find outside the cities. Bring plenty."
+      "Streets get very dark and quiet early. Take a tuk-tuk after dark rather than walking alone.",
+      "Watch your drink in Vang Vieng and Vientiane, and avoid free or homemade spirits."
     ],
     benefits: [
       "Street hassle is rare, and people mostly leave you alone.",
@@ -367,12 +353,12 @@ REGAN_DATA["laos"] = {
   },
 
   /* 9. PUT THAT ON A TSHIRT (hidden gem) ----------------------------- */
-  // slogan: the words on the T-shirt. print: the drawing (see js/tshirt.js).
+  // print: the drawing on the T-shirt (see js/tshirt.js).
+  // mapLink: where the location button goes. dot: where the dot sits on the
+  // little map (how far across, how far down).
   // image: a photo of the spot, if you add one, e.g. "images/spots/laos.jpg"
   tshirt: {
     name: "Laos Buffalo Dairy",
-    place: "Near Luang Prabang",
-    slogan: "Udderly brilliant",
     print: "buffalo",
     image: "",
     goodFor: ["🐃 Animals", "🍦 Ice cream"],
@@ -381,7 +367,9 @@ REGAN_DATA["laos"] = {
       "It rents buffalo from local farmers, looks after their health, and gives them back in better shape. So visiting helps the village too.",
       "They turn the milk into cheese and ice cream, in flavours like lemongrass and coconut. You know what to do."
     ],
-    where: "On the road to Kuang Si waterfall, 23 km from Luang Prabang. Any tuk-tuk going to the falls can stop here.",
+    where: "Near Luang Prabang",
+    mapLink: "https://www.google.com/maps/search/?api=1&query=Laos%20Buffalo%20Dairy%20Luang%20Prabang",
+    dot: [93, 134],
     open: "Daytime. Message them for tour times",
     price: "About 220,000 kip for the short tour",
     tips: [

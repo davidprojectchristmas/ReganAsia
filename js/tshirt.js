@@ -1,6 +1,6 @@
 /* =====================================================================
    PUT THAT ON A TSHIRT: the hidden spot, printed on a T-shirt, with a
-   price tag (the practical details) and a care label (the tips).
+   price tag (where it is and what it costs) and a care label (the tips).
 
    The words are in data/<country>.js, under "tshirt". "print" picks one
    of the drawings below.
@@ -25,25 +25,42 @@
     statue: '<path d="M22 78Q18 50 34 44H66Q82 50 78 78Z" fill="#a3a59c"/><path d="M34 58Q50 68 66 58M36 68Q50 76 64 68" stroke="#7f8279" stroke-width="2.5" fill="none"/><ellipse cx="50" cy="28" rx="19" ry="21" fill="#b7b9b0"/><path d="M31 26q-6 0-4 9t7 5M69 26q6 0 4 9t-7 5" fill="#b7b9b0"/><path d="M38 25q4-5 8 0M54 25q4-5 8 0" stroke="#4e524a" stroke-width="2.8" fill="none" stroke-linecap="round"/><path d="M39 34Q50 50 61 34Z" fill="#4e524a"/><path d="M42 35H58" stroke="#e9eae4" stroke-width="2.5"/><g fill="#6f9a4e"><path d="M33 17Q36 6 50 6T67 17Q60 11 55 15T45 13 33 17Z"/><circle cx="26" cy="56" r="4.5"/><circle cx="30" cy="51" r="3.5"/><circle cx="73" cy="60" r="4"/><circle cx="75" cy="66" r="3"/></g><path d="M31 27Q31 4 50 4T69 27" fill="none" stroke="#e5484d" stroke-width="3.5"/><rect x="26" y="23" width="8" height="14" rx="4" fill="#e5484d"/><rect x="66" y="23" width="8" height="14" rx="4" fill="#e5484d"/>'
   };
 
-  self.drawTshirt = function (d) {
-    var tag = [["Where", d.where], ["Open", d.open], ["Price", d.price]];
-    return '<div class="tee">' +
-        '<svg class="tee-shape" viewBox="0 0 300 290" aria-hidden="true">' +
-          '<path class="hanger" d="M150 34V22q0-9 9-9t8 9M150 34L62 66M150 34L238 66"/>' +
-          '<path class="tee-cloth" d="M104 40Q150 76 196 40L226 50L288 104L254 146L228 126V274Q150 284 72 274V126L46 146L12 104L74 50Z"/>' +
-          '<path class="tee-seam" d="M96 43Q150 88 204 43M228 126L222 92M72 126L78 92M74 264Q150 274 226 264"/>' +
-          '<svg x="90" y="92" width="120" height="96" viewBox="0 0 100 80">' + (PRINTS[d.print] || "") + '</svg>' +
-        '</svg>' +
-        '<p class="tee-words">' + txt(d.slogan) + '</p>' +
-      '</div>' +
+  // A small map of the country with a dot on the spot. The outline comes
+  // from js/weather-shapes.js.
+  function littleMap(country, dot) {
+    var shapes = self.WEATHER_SHAPES[country.id];
+    if (!shapes || !dot) return "";
+    var size = Math.max(shapes.width, shapes.height) / 100;   // keeps the dot the same size on every map
+    var land = Object.keys(shapes.areas).map(function (area) {
+      return area === "okinawa" ? "" : '<path d="' + shapes.areas[area] + '"/>';   // (drawn in its own box on the weather map)
+    }).join("");
+    return '<svg class="spot-map" viewBox="' + [-3 * size, -3 * size, shapes.width + 6 * size, shapes.height + 6 * size].join(" ") + '" role="img" aria-label="Map of ' + txt(country.name) + ' with a dot on ' + txt(country.name) + '’s hidden spot">' +
+      '<g style="stroke-width:' + size * 0.8 + '">' + land + '</g>' +
+      '<circle class="spot-ring" cx="' + dot[0] + '" cy="' + dot[1] + '" r="' + size * 8 + '"/>' +
+      '<circle class="spot-dot" cx="' + dot[0] + '" cy="' + dot[1] + '" r="' + size * 4 + '" style="stroke-width:' + size * 1.4 + '"/></svg>';
+  }
+
+  self.drawTshirt = function (d, country) {
+    var app = /apple/.test(d.mapLink) ? "Apple Maps" : "Google Maps";
+    return '<svg class="tee" viewBox="0 0 300 290" aria-hidden="true">' +
+        '<path class="hanger" d="M150 34V22q0-9 9-9t8 9M150 34L62 66M150 34L238 66"/>' +
+        '<path class="tee-cloth" d="M104 40Q150 76 196 40L226 50L288 104L254 146L228 126V274Q150 284 72 274V126L46 146L12 104L74 50Z"/>' +
+        '<path class="tee-seam" d="M96 43Q150 88 204 43M228 126L222 92M72 126L78 92M74 264Q150 274 226 264"/>' +
+        '<svg x="80" y="102" width="140" height="112" viewBox="0 0 100 80">' + (PRINTS[d.print] || "") + '</svg>' +
+      '</svg>' +
       '<h4 class="tee-name">' + txt(d.name) + '</h4>' +
-      '<p class="tee-place">' + txt(d.place) + '</p>' +
       '<ul class="tee-badges">' + (d.goodFor || []).map(function (g) { return '<li>' + txt(g) + '</li>'; }).join("") + '</ul>' +
       (d.image ? '<img class="spot-img" src="' + txt(d.image) + '" alt="' + txt(d.name) + '">' : '') +
       textOrList(d.why) +
-      '<div class="tee-tag"><dl>' + tag.map(function (t) {
-        return '<div><dt>' + t[0] + '</dt><dd>' + txt(t[1]) + '</dd></div>';
-      }).join("") + '</dl></div>' +
+      '<div class="tee-tag">' +
+        '<div class="tee-where">' + littleMap(country, d.dot) +
+          '<div><h5>Where</h5><p>' + txt(d.where) + '</p>' +
+            '<a class="spot-link" href="' + txt(d.mapLink) + '" target="_blank" rel="noopener" aria-label="Open in ' + app + '">' +
+              '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5a8 8 0 0 0-8 8c0 5.5 8 13 8 13s8-7.5 8-13a8 8 0 0 0-8-8Zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z"/></svg></a>' +
+          '</div></div>' +
+        '<h5>Open</h5><p>' + txt(d.open) + '</p>' +
+        '<h5>Price</h5><p>' + txt(d.price) + '</p>' +
+      '</div>' +
       '<div class="tee-care"><h5>Care instructions</h5>' + textOrList(d.tips) +
         '<p class="tee-checked">Times and prices checked ' + txt(d.checked) + '. Look them up again before you go.</p></div>';
   };

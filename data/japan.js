@@ -262,7 +262,6 @@ REGAN_DATA["japan"] = {
   // its path here, e.g. image: "images/wildlife/mosquito.jpg". It is saved for
   // offline use automatically. Without a photo, the emoji is shown.
   // credit: who took the photo, when its licence says to name them.
-  // accept: the reply if she accepts the friend request.
   wildlife: [
     {
       name: "Asian giant hornet",
@@ -271,8 +270,7 @@ REGAN_DATA["japan"] = {
       where: "Woods, parks and hiking trails, more in summer and autumn.",
       whatToDo: "Don’t swat it. Back away calmly. If you’ve disturbed a nest, cover your head and get at least 20 metres away. Don’t crouch down.",
       weakness: "Distance, and it’s less interested in pale clothes. It goes for dark colours, dark hair and strong perfume, so wear a hat.",
-      ifItGetsYou: "Go inside or get well away, then wash the sting and cool it down. If your face swells, you feel faint or it’s hard to breathe, **call 119**.",
-      accept: "It’s the size of your thumb. Think about that."
+      ifItGetsYou: "Go inside or get well away, then wash the sting and cool it down. If your face swells, you feel faint or it’s hard to breathe, **call 119**."
     },
     {
       name: "Giant centipede",
@@ -281,8 +279,7 @@ REGAN_DATA["japan"] = {
       where: "Damp places: old wooden houses, bathrooms and futons. It’s called a mukade.",
       whatToDo: "Don’t grab it. Trap it under a bowl or tell the staff, who will have seen one before.",
       weakness: "Hot water. It can’t cope with it at all.",
-      ifItGetsYou: "Wash it with soap and water. Hot (not scalding) water or an ice pack both help, and so do painkillers. See a doctor if you feel unwell or it gets worse.",
-      accept: "It just wants to share your futon."
+      ifItGetsYou: "Wash it with soap and water. Hot (not scalding) water or an ice pack both help, and so do painkillers. See a doctor if you feel unwell or it gets worse."
     },
     {
       name: "Japanese macaque",
@@ -291,8 +288,7 @@ REGAN_DATA["japan"] = {
       where: "Mountains, hot springs and monkey parks.",
       whatToDo: "Keep about 2 metres away. Don’t stare, touch it or show any food. If it opens its mouth wide, look away and leave.",
       weakness: "Hot baths. It’s far too relaxed to bother you.",
-      ifItGetsYou: "Wash it with soap and water for 15 minutes and see a doctor. Japan doesn’t have rabies, but a monkey bite still needs checking.",
-      accept: "Fine, he’s lovely. Still no."
+      ifItGetsYou: "Wash it with soap and water for 15 minutes and see a doctor. Japan doesn’t have rabies, but a monkey bite still needs checking."
     },
     {
       name: "Asian black bear",
@@ -301,8 +297,7 @@ REGAN_DATA["japan"] = {
       where: "Mountains and forests, and sometimes the edge of towns. There have been far more sightings in the last couple of years.",
       whatToDo: "Check local warnings and carry a bell. If you see one, stay calm and back away slowly while you watch it. **Never run.**",
       weakness: "Surprises. It wants to avoid you, so make noise and let it hear you coming.",
-      ifItGetsYou: "If it charges and there’s nowhere to go, lie on your front and cover your head and neck with your hands. **Call 119** as soon as it’s gone.",
-      accept: "Looks the most like a friend. Is the least."
+      ifItGetsYou: "If it charges and there’s nowhere to go, lie on your front and cover your head and neck with your hands. **Call 119** as soon as it’s gone."
     },
     {
       name: "Mamushi (pit viper)",
@@ -311,8 +306,7 @@ REGAN_DATA["japan"] = {
       where: "Long grass, rice fields and streams.",
       whatToDo: "Step back and go around it. Stay on the path, and look before you sit down.",
       weakness: "Boots. It’s small and stays near the ground.",
-      ifItGetsYou: "Call 119, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it.",
-      accept: "Small, brown and not a stick."
+      ifItGetsYou: "Call 119, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it."
     }
   ],
 
@@ -324,13 +318,6 @@ REGAN_DATA["japan"] = {
       "Being quiet, neat and considerate is expected of everyone, and of women most of all.",
       "Travelling and eating alone is so normal that restaurants have seats made for it."
     ],
-    // What to wear: these hang on the washing line. Start each with an emoji.
-    wear: [
-      "👗 Neat and simple. Short skirts are fine, low-cut tops stand out",
-      "🧥 Something to cover your shoulders",
-      "♨️ Nothing at all in hot spring baths. They’re split into men and women",
-      "🧦 Clean socks without holes, because shoes come off a lot"
-    ],
     challenges: [
       "Groping happens on packed trains. Use the women-only carriages at rush hour, marked in pink on the platform.",
       "If it happens, shout “chikan!” (chee-kahn), and tell staff at the next station.",
@@ -338,8 +325,7 @@ REGAN_DATA["japan"] = {
     ],
     benefits: [
       "The highest safety score on your whole trip.",
-      "Many hotels and hostels have women-only floors, with better toiletries.",
-      "Pads are in every convenience store, and pharmacies usually have tampons."
+      "Many hotels and hostels have women-only floors, with better toiletries."
     ],
     // Women, Peace and Security (WPS) Index, from Georgetown University.
     // Numbers without quotes.
@@ -347,12 +333,12 @@ REGAN_DATA["japan"] = {
   },
 
   /* 9. PUT THAT ON A TSHIRT (hidden gem) ----------------------------- */
-  // slogan: the words on the T-shirt. print: the drawing (see js/tshirt.js).
+  // print: the drawing on the T-shirt (see js/tshirt.js).
+  // mapLink: where the location button goes. dot: where the dot sits on the
+  // little map (how far across, how far down).
   // image: a photo of the spot, if you add one, e.g. "images/spots/japan.jpg"
   tshirt: {
     name: "Otagi Nenbutsu-ji",
-    place: "Arashiyama, Kyoto",
-    slogan: "1,200 friends and counting",
     print: "statue",
     image: "",
     goodFor: ["🗿 Art", "⛩️ History", "😂 Very funny"],
@@ -361,7 +347,9 @@ REGAN_DATA["japan"] = {
       "They were carved in the 1980s and 90s by ordinary people, most of whom had never carved anything before. So some are laughing, some are drinking, and some just look like your uncle.",
       "Arashiyama’s bamboo forest is packed. This is just up the road, and far fewer people make it this far."
     ],
-    where: "Bus 62, 72, 92 or 94 from Arashiyama to Otagi-dera-mae. It stops right outside.",
+    where: "Arashiyama, Kyoto",
+    mapLink: "https://www.google.com/maps/search/?api=1&query=Otagi%20Nenbutsuji%20Temple%20Kyoto",
+    dot: [156, 299],
     open: "9:00 to 16:15. Closed Wednesdays, unless it’s a public holiday",
     price: "500 yen",
     tips: [

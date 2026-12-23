@@ -263,7 +263,6 @@ REGAN_DATA["cambodia"] = {
   // its path here, e.g. image: "images/wildlife/mosquito.jpg". It is saved for
   // offline use automatically. Without a photo, the emoji is shown.
   // credit: who took the photo, when its licence says to name them.
-  // accept: the reply if she accepts the friend request.
   wildlife: [
     {
       name: "Mosquito",
@@ -272,8 +271,7 @@ REGAN_DATA["cambodia"] = {
       where: "Everywhere, especially at Angkor around sunrise and sunset.",
       whatToDo: "Use a strong DEET repellent (up to 50%), day and night, and put it on after sun cream. Wear long sleeves and sleep under a net.",
       weakness: "Wind. It’s a terrible flyer, so point a fan at yourself.",
-      ifItGetsYou: "Try not to scratch. If you get a fever, a bad headache or aching joints, see a doctor. Take paracetamol, **not ibuprofen or aspirin**, until they rule out dengue.",
-      accept: "It would like to have you for dinner."
+      ifItGetsYou: "Try not to scratch. If you get a fever, a bad headache or aching joints, see a doctor. Take paracetamol, **not ibuprofen or aspirin**, until they rule out dengue."
     },
     {
       name: "Stray dog",
@@ -282,8 +280,7 @@ REGAN_DATA["cambodia"] = {
       where: "Beaches, side streets and temples.",
       whatToDo: "Stand still, arms by your sides, and look away. Don’t run. When it settles, back away slowly.",
       weakness: "Boredom. If you don’t run, there’s nothing to chase.",
-      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t wait until it’s convenient.",
-      accept: "Look but don’t pet. Yes, even that one."
+      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t wait until it’s convenient."
     },
     {
       name: "Long-tailed macaque",
@@ -292,8 +289,7 @@ REGAN_DATA["cambodia"] = {
       where: "Around the Angkor temples, waiting for a picnic.",
       whatToDo: "Hide food, drinks and plastic bags. Don’t stare or show your teeth, because it takes that as a threat. Walk away slowly.",
       weakness: "Being ignored. No snacks, no interest.",
-      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t wait until it’s convenient.",
-      accept: "Your sunglasses are his sunglasses now."
+      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t wait until it’s convenient."
     },
     {
       name: "Indochinese spitting cobra",
@@ -304,8 +300,7 @@ REGAN_DATA["cambodia"] = {
       where: "Fields, long grass and villages, mostly at night.",
       whatToDo: "Turn your face away and back off, because it can spit venom a couple of metres. Never try to move it.",
       weakness: "Glasses. Sunglasses or ordinary ones block most of the spit.",
-      ifItGetsYou: "**In your eyes:** rinse them with lots of water straight away, keep going, and get to a hospital.\n**If it bites:** Call 119, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it.",
-      accept: "It will spit in your face. Literally."
+      ifItGetsYou: "**In your eyes:** rinse them with lots of water straight away, keep going, and get to a hospital.\n**If it bites:** Call 119, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it."
     },
     {
       name: "White-lipped pit viper",
@@ -314,8 +309,7 @@ REGAN_DATA["cambodia"] = {
       where: "Bushes, bamboo and low branches, mostly at night. It’s bright green.",
       whatToDo: "Step back and leave it be. Look before you put your hand on a branch or railing.",
       weakness: "A torch. It barely moves, so it’s easy to avoid once you’ve seen it.",
-      ifItGetsYou: "Call 119, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it.",
-      accept: "Gorgeous colour. Terrible personality."
+      ifItGetsYou: "Call 119, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it."
     }
   ],
 
@@ -327,18 +321,10 @@ REGAN_DATA["cambodia"] = {
       "Women run most of the market stalls and small shops, and often look after the family’s money.",
       "People may ask if you’re married or have children. They’re being friendly, not rude."
     ],
-    // What to wear: these hang on the washing line. Start each with an emoji.
-    wear: [
-      "🧣 Shoulders and knees covered at Angkor, or you can be turned away",
-      "👖 Light, loose trousers for the heat",
-      "👕 A T-shirt and shorts to swim where locals swim",
-      "👙 Bikinis on tourist beaches only"
-    ],
     challenges: [
       "Women can’t touch monks or hand them things.",
       "Phones and bags get snatched by people on motorbikes. Wear your bag across your front, away from the road.",
-      "Watch your drink in Siem Reap and Sihanoukville, and use Grab or PassApp at night.",
-      "Pads are sold everywhere, but tampons can be hard to find outside the cities. Bring plenty."
+      "Watch your drink in Siem Reap and Sihanoukville, and use Grab or PassApp at night."
     ],
     benefits: [
       "Siem Reap is full of other people travelling alone.",
@@ -351,12 +337,12 @@ REGAN_DATA["cambodia"] = {
   },
 
   /* 9. PUT THAT ON A TSHIRT (hidden gem) ----------------------------- */
-  // slogan: the words on the T-shirt. print: the drawing (see js/tshirt.js).
+  // print: the drawing on the T-shirt (see js/tshirt.js).
+  // mapLink: where the location button goes. dot: where the dot sits on the
+  // little map (how far across, how far down).
   // image: a photo of the spot, if you add one, e.g. "images/spots/cambodia.jpg"
   tshirt: {
     name: "The Ta Prohm Dinosaur",
-    place: "Angkor, Siem Reap",
-    slogan: "Clever girl",
     print: "dinosaur",
     image: "",
     goodFor: ["🎬 Films", "🏛️ History", "🦕 Animals (sort of)"],
@@ -365,11 +351,13 @@ REGAN_DATA["cambodia"] = {
       "It’s probably a rhino or a boar in front of some leaves. But look at it.",
       "It’s the same temple used in Tomb Raider, with giant tree roots pouring over the walls. Most people walk straight past the dinosaur."
     ],
-    where: "Ta Prohm temple, a short tuk-tuk ride from Angkor Wat. It’s in a doorway called Gopura III, east of the middle, in a column of little round carvings.",
+    where: "Angkor, Siem Reap",
+    mapLink: "https://www.google.com/maps/search/?api=1&query=Ta%20Prohm%20Temple%20Siem%20Reap",
+    dot: [112, 86],
     open: "Daytime. Go early, before the tour groups",
     price: "Included in the Angkor pass: $37 for 1 day, $62 for 3 days",
     tips: [
-      "It’s only about 30 cm wide, so save a photo of it or ask any guard for “the dinosaur”.",
+      "It’s in a doorway called Gopura III, east of the middle, in a column of little round carvings. It’s only about 30 cm wide, so save a photo of it or ask any guard for “the dinosaur”.",
       "Buy your pass from Angkor Enterprise (the official seller), and cover your shoulders and knees."
     ],
     checked: "December 2026"

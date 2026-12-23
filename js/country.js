@@ -97,7 +97,7 @@
       key: "tshirt",
       intro: "You can go here or not. I thought it sounded cool. Do your own research though just in case.",
       // This one has its own file: js/tshirt.js
-      draw: function (d) { return drawTshirt(d); }
+      draw: function (d) { return drawTshirt(d, country); }
     }
   ];
 
