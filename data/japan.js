@@ -217,7 +217,7 @@ REGAN_DATA["japan"] = {
       { month: "March", note: "Mild" },
       { month: "April", note: "Mild" },
       { month: "May", note: "Warm" },
-      { month: "June", note: "Warm and humid" }
+      { month: "June", note: "Warm and humid, rainy season starts" }
     ],
     areas: [
       { name: "Hokkaido", map: "hokkaido",
