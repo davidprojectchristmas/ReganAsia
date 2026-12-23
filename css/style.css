@@ -1038,35 +1038,36 @@ a { color: inherit; }
   background: #1c2421;
 }
 #gettingAround .sec-body .go-phone ul { list-style: none; padding: 0; }
-#gettingAround .sec-body .go-phone li { margin: 10px 0 0; }
-.go-card {
+#gettingAround .sec-body .go-phone li {
   display: flex;
   align-items: center;
-  gap: 12px;
-  color: inherit;
-  text-decoration: none;
+  gap: 14px;
+  margin: 10px 0 0;
   padding: 11px 12px;
   border-radius: 18px;
   background: var(--paper);
 }
 .go-app {
-  flex: 0 0 44px;
-  height: 44px;
+  flex: 0 0 60px;
+  height: 60px;
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 11px;
+  border-radius: 14px;
+  overflow: hidden;
+  text-decoration: none;
   background: var(--accent);
   color: var(--on-accent);
   font-family: var(--display);
-  font-size: 24px;
+  font-size: 28px;
   font-weight: 800;
 }
 .go-phone li:nth-child(even) .go-app { background: var(--green-700); color: #fff; }
-.go-card strong, .go-card div span { display: block; }
-.go-card div span { font-size: 16px; line-height: 1.35; color: var(--ink-soft); }
-.go-card div .go-get { margin-top: 4px; font-weight: 700; color: var(--green-700); text-decoration: underline; }
-a.go-card:active { transform: scale(.97); }
+.go-phone strong, .go-phone li div span { display: block; }
+.go-phone li div span { font-size: 16px; line-height: 1.35; color: var(--ink-soft); }
+.go-app img { display: block; width: 100%; height: 100%; }
+a.go-app { box-shadow: 0 2px 6px rgba(0, 0, 0, .3); }
+a.go-app:active { transform: scale(.92); }
 .go-phone + .go-alert { border-radius: 0 0 10px 10px; }
 
 .go-ticket {                 /* a ticket with a tear-off end */

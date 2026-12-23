@@ -35,8 +35,9 @@ Once it's added to the iPhone Home Screen, it works with no internet.
 4. If a page ever says *"There's a typo in data/xxx.js"*, there's a missing comma or quote mark
    near your last change.
 
-**Taxi app buttons:** under the app's name in `taxiApps`, add its App Store link as one of the notes,
-e.g. `"Grab", ["Most reliable", "https://apps.apple.com/app/id647268330"]`. The button appears by itself.
+**Taxi app buttons:** under the app's name in `taxiApps`, add its logo and its App Store link as notes, e.g.
+`"Grab", ["Most reliable", "images/apps/grab.jpg", "https://apps.apple.com/app/id647268330"]`.
+Tapping the logo opens the App Store.
 
 **Photos:** put the photo in `images/wildlife/`, then write its path in the data file, e.g.
 `image: "images/wildlife/japan-hornet.jpg"`. It's saved for offline use automatically.
