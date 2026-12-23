@@ -232,8 +232,9 @@ REGAN_DATA["thailand"] = {
 
   /* 6. I LOVE RAIN (weather) ---------------------------------------- */
   // months: the note also picks the sky (words like "rain", "storm" or "snow").
-  // areas: one line per area. "temps" is the average for Feb, Mar, Apr, May
-  // and Jun, and "map" is that area's name in js/weather-shapes.js.
+  // areas: "day" is the average highest temperature for Feb, Mar, Apr, May and
+  // Jun, and "night" is the average lowest. They come from NOAA weather station
+  // records, 2015 to 2025. "map" is the area's name in js/weather-shapes.js.
   // disasters: words like "flood" or "earthquake" pick the drawing.
   weather: {
     months: [
@@ -244,19 +245,26 @@ REGAN_DATA["thailand"] = {
       { month: "June", note: "Hot, humid, rain" }
     ],
     areas: [
-      { name: "North", map: "north", temps: [26, 28, 30, 30, 29],
+      { name: "North", map: "north",
+        day: [32, 35, 36, 36, 34], night: [16, 20, 23, 24, 25],
         places: "Chiang Mai, Chiang Rai, Pai" },
-      { name: "Northeast", map: "northeast", temps: [26, 29, 30, 30, 29],
+      { name: "Northeast", map: "northeast",
+        day: [32, 35, 37, 36, 34], night: [19, 22, 24, 25, 25],
         places: "Udon Thani, Khon Kaen" },
-      { name: "Central", map: "central", temps: [28, 30, 31, 31, 30],
+      { name: "Central", map: "central",
+        day: [35, 37, 38, 37, 35], night: [22, 24, 25, 25, 25],
         places: "Ayutthaya, Kanchanaburi" },
-      { name: "Bangkok", map: "bangkok", temps: [29, 30, 31, 31, 30],
+      { name: "Bangkok", map: "bangkok",
+        day: [34, 35, 36, 36, 35], night: [25, 27, 28, 27, 27],
         places: "" },
-      { name: "East", map: "east", temps: [28, 29, 30, 30, 29],
+      { name: "East", map: "east",
+        day: [32, 33, 33, 33, 32], night: [24, 25, 26, 26, 26],
         places: "Pattaya, Koh Chang" },
-      { name: "South, west coast", map: "southwest", temps: [29, 29, 29, 29, 28],
+      { name: "South, west coast", map: "southwest",
+        day: [34, 35, 35, 33, 32], night: [23, 24, 24, 25, 24],
         places: "Phuket, Krabi" },
-      { name: "South, east coast", map: "southeast", temps: [27, 28, 29, 29, 29],
+      { name: "South, east coast", map: "southeast",
+        day: [29, 30, 32, 33, 34], night: [25, 26, 26, 26, 25],
         places: "Koh Samui, Koh Phangan, Koh Tao" }
     ],
     disasters: [

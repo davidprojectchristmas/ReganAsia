@@ -2,8 +2,9 @@
    I LOVE RAIN: draws section 6 of every country page.
 
    - A map of the country, cut into the areas from the temperature table.
-     The month buttons change the colours, the numbers and the sky.
-   - Every area with all five months side by side.
+     The month buttons and the Day / Night switch change the colours, the
+     numbers and the sky.
+   - Every area with all five months side by side, day and night.
    - A warning sign for each natural disaster.
 
    The words and numbers come from data/<country>.js, the map outlines from
@@ -15,8 +16,8 @@
   /* ---------- Colours: the same temperature is the same colour in every
      country. Blue is cold, cream is mild, and it gets darker red with heat. */
   var COLOURS = [
-    [-10, "#1f5280"], [0, "#4f93b5"], [7, "#a3cbd8"], [14, "#f3ead2"], [19, "#fbdc96"],
-    [23, "#f8bd5e"], [26, "#f09a3e"], [28, "#dd6b2b"], [30, "#b93a1f"], [32, "#7f1717"]
+    [-10, "#1f5280"], [0, "#4f93b5"], [8, "#a3cbd8"], [14, "#edf0dc"], [19, "#fbe2a0"],
+    [23, "#f9c463"], [27, "#f09a3e"], [31, "#dd6b2b"], [34, "#b93a1f"], [38, "#7a1515"]
   ];
 
   function colourFor(temp) {
@@ -33,7 +34,7 @@
   }
 
   // Dark writing on light colours, white writing on dark ones
-  function inkFor(temp) { return temp > 28 || temp < 3 ? "#fff" : "#13261e"; }
+  function inkFor(temp) { return temp > 31 || temp < 0 ? "#fff" : "#13261e"; }
 
 
   /* ---------- Sky: picked from the words in the month's note */
@@ -143,7 +144,7 @@
         '<span aria-hidden="true">' + SKY_ICONS[skyFor(m.note)] + '</span>' + txt(m.month.slice(0, 3)) + '</button>';
     }).join("");
 
-    var temps = [].concat.apply([], areas.map(function (a) { return a.temps; }));
+    var temps = [].concat.apply([], areas.map(function (a) { return a.day.concat(a.night); }));
     var low = Math.min.apply(null, temps), high = Math.max.apply(null, temps), bar = [];
     for (var t = low; t <= high; t++) bar.push(colourFor(t));
 
@@ -153,23 +154,33 @@
 
     var table = areas.map(function (a) {
       return '<div class="wx-area"><h5>' + txt(a.name) + '</h5>' + (a.places ? '<p>' + txt(a.places) + '</p>' : '') +
-        '<div class="wx-strip">' + a.temps.map(function (temp, i) {
-          return '<span class="wx-cell" data-month="' + i + '" style="background:' + colourFor(temp) + ';color:' + inkFor(temp) + '">' +
-            '<small>' + txt(months[i].month.slice(0, 3)) + '</small>' + temp + '°</span>';
-        }).join("") + '</div></div>';
+        '<div class="wx-strip"><span></span>' +
+          months.map(function (m) { return '<small>' + txt(m.month.slice(0, 3)) + '</small>'; }).join("") +
+          row("day", "☀️", a.day) + row("night", "🌙", a.night) +
+        '</div></div>';
     }).join("");
+
+    // One line of the table: a sun or moon, then a temperature for each month
+    function row(time, icon, temps) {
+      return '<span class="wx-when" role="img" aria-label="' + time + '">' + icon + '</span>' + temps.map(function (temp, i) {
+        return '<span class="wx-cell" data-month="' + i + '" data-time="' + time + '" style="background:' + colourFor(temp) + ';color:' + inkFor(temp) + '">' + temp + '°</span>';
+      }).join("");
+    }
 
     return '<div class="wx" id="wx">' +
         '<div class="wx-tabs">' + tabs + '</div>' +
         '<div class="wx-scene">' +
-          '<div class="wx-sky" aria-hidden="true"><i class="wx-sun"></i><i class="wx-fall"></i></div>' +
+          '<div class="wx-sky" aria-hidden="true"><i class="wx-stars"></i><i class="wx-sun"></i><i class="wx-fall"></i></div>' +
+          (map ? '<div class="wx-switch">' +
+            '<button type="button" data-time="day"><span aria-hidden="true">☀️</span> Day</button>' +
+            '<button type="button" data-time="night"><span aria-hidden="true">🌙</span> Night</button></div>' : '') +
           '<div class="wx-now" aria-live="polite"><strong></strong><span></span></div>' +
           map + key +
         '</div>' +
         (map ? '<p class="wx-readout" aria-live="polite"></p>' : '') +
       '</div>' +
-      '<h4>🌡️ Average temperatures</h4>' +
-      (table || '<p>' + txt("TODO: Average temperatures for each area") + '</p>') +
+      '<h4>🌡️ Day and night temperatures</h4>' +
+      (table && '<p class="wx-from">Average highs and lows from weather stations, 2015 to 2025</p>' + table || '<p>' + txt("TODO: Day and night temperatures") + '</p>') +
       '<h4>⚠️ Natural disasters and dangers</h4>' + drawSigns(d.disasters);
   };
 
@@ -178,26 +189,29 @@
   self.setUpWeather = function (d) {
     var box = document.getElementById("wx");
     if (!box) return;
-    var months = d.months || [], areas = d.areas || [], month = 0, chosen = null;
+    var months = d.months || [], areas = d.areas || [], month = 0, time = "day", chosen = null;
     var section = box.parentNode, readout = box.querySelector(".wx-readout");
 
     function each(what, job) { [].forEach.call(section.querySelectorAll(what), job); }
 
     function show() {
       var m = months[month];
-      box.querySelector(".wx-scene").setAttribute("data-sky", skyFor(m.note));
+      var scene = box.querySelector(".wx-scene");
+      scene.setAttribute("data-sky", skyFor(m.note));
+      scene.setAttribute("data-now", time);
+      each(".wx-switch button", function (b) { b.setAttribute("aria-pressed", String(b.dataset.time === time)); });
       box.querySelector(".wx-now strong").textContent = m.month;
       box.querySelector(".wx-now span").innerHTML = txt(m.note);
       each(".wx-tab", function (b) { b.setAttribute("aria-pressed", String(+b.dataset.month === month)); });
-      each(".wx-cell", function (c) { c.classList.toggle("now", +c.dataset.month === month); });
+      each(".wx-cell", function (c) { c.classList.toggle("now", +c.dataset.month === month && c.dataset.time === time); });
       each(".wx-land", function (p) {
-        p.style.fill = colourFor(areas[p.dataset.area].temps[month]);
+        p.style.fill = colourFor(areas[p.dataset.area][time][month]);
         p.classList.toggle("chosen", +p.dataset.area === chosen);
       });
       each(".wx-label", function (g) {
         var a = areas[g.dataset.area];
-        g.querySelector(".wx-temp").textContent = a.temps[month] + "°";
-        g.setAttribute("aria-label", a.name + ", " + a.temps[month] + " degrees");
+        g.querySelector(".wx-temp").textContent = a[time][month] + "°";
+        g.setAttribute("aria-label", a.name + ", " + time + " " + a[time][month] + " degrees");
         g.classList.toggle("chosen", +g.dataset.area === chosen);
       });
       if (!readout) return;
@@ -208,7 +222,9 @@
 
     function tap(e) {
       var tab = e.target.closest(".wx-tab"), area = e.target.closest("[data-area]");
+      var side = e.target.closest(".wx-switch button");
       if (tab) month = +tab.dataset.month;
+      else if (side) time = side.dataset.time;
       else if (area) chosen = chosen === +area.dataset.area ? null : +area.dataset.area;
       else return;
       show();

@@ -1243,10 +1243,23 @@ a.go-app:active { transform: scale(.92); }
 .wx-scene[data-sky="showers"] { background: linear-gradient(#93b7c9, #cfe0e2 60%, #c4dcdf); }
 .wx-scene[data-sky="rain"]    { background: linear-gradient(#7c98a8, #b3c7cd 60%, #b5cdd1); }
 .wx-scene[data-sky="snow"]    { background: linear-gradient(#a9b9c9, #e6edf1); }
+/* At night: a dark sky with stars, and the sun turns into a moon */
+.wx-scene[data-now="night"] { background: linear-gradient(#0e1c3d, #2b3f6b 60%, #40597f); }
+.wx-scene[data-now="night"][data-sky="storm"], .wx-scene[data-now="night"][data-sky="rain"] { background: linear-gradient(#141b2b, #2d3a50 60%, #42536a); }
+.wx-switch {
+  position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 4px;
+  margin: 0 6px 12px; padding: 4px; border-radius: 99px;
+  background: rgba(255, 255, 255, .98);
+}
+.wx-switch button {
+  min-height: 46px; border: 0; border-radius: 99px; background: none; color: var(--ink-soft);
+  font: inherit; font-size: 18px; font-weight: 700; cursor: pointer;
+}
+.wx-switch button[aria-pressed="true"] { background: var(--green-800); color: #fff; }
 .wx-now {
   position: relative; width: fit-content; max-width: calc(100% - 12px);
   margin: 0 0 4px 6px; padding: 8px 14px 9px;
-  border-radius: 14px; background: rgba(255, 255, 255, .92);
+  border-radius: 14px; background: rgba(255, 255, 255, .98);
 }
 .wx-now strong { display: block; font-family: var(--display); font-size: 25px; line-height: 1.15; color: var(--green-700); }
 .wx-now span { font-size: 17px; line-height: 1.3; }
@@ -1255,7 +1268,7 @@ a.go-app:active { transform: scale(.92); }
 .wx-land.chosen { stroke: var(--green-950); stroke-width: 3.5; }
 .wx-lines line { stroke: var(--green-950); stroke-width: 1.8; }
 .wx-lines circle { fill: #fff; stroke: var(--green-950); stroke-width: 1.8; }
-.wx-lines { pointer-events: none; }
+.wx-lines { pointer-events: none; filter: drop-shadow(0 0 .8px #fff) drop-shadow(0 0 .8px #fff) drop-shadow(0 0 .8px #fff); }
 .wx-label { cursor: pointer; outline: none; }
 .wx-label rect { fill: #fff; filter: drop-shadow(0 1px 2px rgba(7, 31, 22, .4)); }
 .wx-label.chosen rect, .wx-label:focus-visible rect { stroke: var(--green-950); stroke-width: 3; }
@@ -1265,7 +1278,7 @@ a.go-app:active { transform: scale(.92); }
 .wx-key {
   position: relative; display: flex; align-items: center; gap: 9px;
   margin: 12px 6px 0; padding: 7px 12px;
-  border-radius: 99px; background: rgba(255, 255, 255, .92);
+  border-radius: 99px; background: rgba(255, 255, 255, .98);
   font-size: 14px; font-weight: 700;
 }
 .wx-key i { flex: 1; height: 12px; border-radius: 99px; }
@@ -1275,10 +1288,18 @@ a.go-app:active { transform: scale(.92); }
 /* The sky behind the map: a sun, or falling rain or snow */
 .wx-sky, .wx-fall { position: absolute; inset: 0; }
 .wx-sun {
-  position: absolute; top: -46px; right: -46px; width: 150px; height: 150px; border-radius: 50%;
+  position: absolute; top: 50px; right: -50px; width: 150px; height: 150px; border-radius: 50%;
   background: radial-gradient(circle, #ffd84d 0 38%, rgba(255, 216, 77, .45) 39% 52%, rgba(255, 216, 77, .2) 53% 70%, transparent 71%);
 }
 [data-sky="storm"] .wx-sun, [data-sky="rain"] .wx-sun, [data-sky="snow"] .wx-sun { display: none; }
+[data-now="night"] .wx-sun {
+  width: 76px; height: 76px; top: 88px; right: 18px;
+  background: radial-gradient(circle at 30% 34%, #0e1c3d00 0, #0e1c3d00 100%);
+  box-shadow: inset -17px -9px 0 0 #fbf0c4;
+}
+.wx-stars { display: none; position: absolute; inset: 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='170' fill='%23fff'%3E%3Ccircle cx='18' cy='26' r='1.6'/%3E%3Ccircle cx='74' cy='12' r='1'/%3E%3Ccircle cx='122' cy='52' r='1.9'/%3E%3Ccircle cx='46' cy='84' r='1.200'/%3E%3Ccircle cx='96' cy='112' r='1.500'/%3E%3Ccircle cx='14' cy='140' r='1'/%3E%3Ccircle cx='136' cy='150' r='1.200'/%3E%3C/svg%3E"); }
+[data-now="night"][data-sky="sun"] .wx-stars, [data-now="night"][data-sky="showers"] .wx-stars { display: block; }
 .wx-fall { display: none; top: -160px; }
 [data-sky="storm"] .wx-fall, [data-sky="showers"] .wx-fall, [data-sky="rain"] .wx-fall, [data-sky="snow"] .wx-fall {
   display: block;
@@ -1286,7 +1307,8 @@ a.go-app:active { transform: scale(.92); }
   opacity: .75;
 }
 [data-sky="showers"] .wx-fall { opacity: .5; }
-[data-sky="rain"] .wx-fall { background-size: 56px 112px; opacity: .85; }
+[data-now="night"] .wx-fall { opacity: .4; }
+[data-sky="rain"] .wx-fall { background-size: 56px 112px; }
 [data-sky="snow"] .wx-fall {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='160' fill='%23fff'%3E%3Ccircle cx='12' cy='14' r='3'/%3E%3Ccircle cx='54' cy='48' r='4'/%3E%3Ccircle cx='30' cy='92' r='3'/%3E%3Ccircle cx='68' cy='132' r='3.500'/%3E%3C/svg%3E");
 }
@@ -1302,9 +1324,11 @@ a.go-app:active { transform: scale(.92); }
 .wx-area { padding: 12px 0 14px; border-bottom: 1px dashed #d8d0b8; }
 .wx-area h5 { margin: 0; font-family: var(--display); font-size: 19px; line-height: 1.25; }
 .sec-body .wx-area p { margin: 1px 0 8px; font-size: 15px; color: var(--ink-soft); }
-.wx-strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 7px; margin: 9px 4px 0; }
-.wx-cell { padding: 5px 0 6px; border-radius: 8px; text-align: center; font-size: 19px; font-weight: 800; line-height: 1.15; }
-.wx-cell small { display: block; font-size: 13px; font-weight: 600; }
+.sec-body .wx-from { font-size: 15px; color: var(--ink-soft); margin-bottom: 2px; }
+.wx-strip { display: grid; grid-template-columns: 26px repeat(5, 1fr); gap: 5px 7px; margin: 6px 4px 0 0; align-items: center; }
+.wx-strip small { text-align: center; font-size: 14px; font-weight: 600; color: var(--ink-soft); }
+.wx-when { font-size: 18px; line-height: 1; text-align: center; }
+.wx-cell { padding: 6px 0; border-radius: 8px; text-align: center; font-size: 19px; font-weight: 800; line-height: 1.15; }
 .wx-cell.now { box-shadow: 0 0 0 2px var(--paper), 0 0 0 4.5px var(--green-800); }
 
 /* Warning signs, like the yellow ones on the road */

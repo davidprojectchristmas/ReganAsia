@@ -206,8 +206,9 @@ REGAN_DATA["japan"] = {
 
   /* 6. I LOVE RAIN (weather) ---------------------------------------- */
   // months: the note also picks the sky (words like "rain", "storm" or "snow").
-  // areas: one line per area. "temps" is the average for Feb, Mar, Apr, May
-  // and Jun, and "map" is that area's name in js/weather-shapes.js.
+  // areas: "day" is the average highest temperature for Feb, Mar, Apr, May and
+  // Jun, and "night" is the average lowest. They come from NOAA weather station
+  // records, 2015 to 2025. "map" is the area's name in js/weather-shapes.js.
   // disasters: words like "flood" or "earthquake" pick the drawing.
   weather: {
     months: [
