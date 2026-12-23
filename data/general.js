@@ -28,6 +28,24 @@ REGAN_DATA.general = {
   // To start a new line, type \n inside the quote marks, e.g. "Line one\nLine two"
   signOff: "I love you so much\nDavid",
 
+  // The present she unwraps the first time she opens the app.
+  // tag: what's on the gift tag. button: the button on the card.
+  // message: leave it as "" to use your note above, or write a different one.
+  // It's signed off the same way as the note.
+  present: {
+    tag: "for Regan",
+    message: "",
+    button: "Open your guide"
+  },
+
+  // The live clock on the home page. Times are Irish time, on the 24-hour clock.
+  irishTime: {
+    asleepFrom: "1:00",
+    asleepUntil: "8:30",
+    asleep: "David is asleep 💤",
+    awake: "David is awake"
+  },
+
   // The name of the request form. Change it here and it changes everywhere.
   requestTitle: "Give David some work",
 

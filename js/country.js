@@ -203,18 +203,39 @@
   // Tap a phrase -> show it full screen. Tap again -> close.
   function setUpPhrases(data) {
     var overlay = document.getElementById("big-phrase");
+    var local = document.getElementById("big-local");
+
+    // Makes the writing as big as will fit
+    function fit() {
+      if (overlay.hidden) return;
+      var space = local.parentNode;
+      var short = local.textContent.length <= 6;       // short words stay on one line
+      local.style.whiteSpace = short ? "nowrap" : "";
+      var size = short ? 200 : Math.floor(space.clientWidth / 4);
+      do {
+        local.style.fontSize = size + "px";
+        size -= 2;
+      } while (size > 24 && (local.scrollWidth > space.clientWidth || local.offsetHeight > space.clientHeight));
+    }
+    window.addEventListener("resize", fit);            // turning the phone sideways
+
     document.getElementById("sections").addEventListener("click", function (e) {
       var btn = e.target.closest("[data-phrase]");
       if (!btn) return;
       var which = btn.getAttribute("data-phrase");
       var p = which === "bonus" ? data.bonusPhrase : data.phrases[which];
-      var local = document.getElementById("big-local");
       local.innerHTML = txt(p.local);
       local.setAttribute("lang", country.lang);
+      document.getElementById("big-english").innerHTML = p.english ? txt(p.english) : "";   // the extra phrase keeps its secret
       document.getElementById("big-sound").innerHTML = txt(p.sound);
+      overlay.classList.remove("turned");
       overlay.hidden = false;
+      fit();
     });
-    overlay.addEventListener("click", function () { overlay.hidden = true; });
+
+    // Upside down for her is the right way up for the person opposite
+    document.getElementById("big-turn").addEventListener("click", function () { overlay.classList.toggle("turned"); });
+    document.getElementById("big-close").addEventListener("click", function () { overlay.hidden = true; });
   }
 
   /* ---------- Little helpers ----------------------------------------- */

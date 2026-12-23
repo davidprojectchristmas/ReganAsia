@@ -8,13 +8,15 @@ Once it's added to the iPhone Home Screen, it works with no internet.
 | Folder / file | What it is | Do you edit it? |
 |---|---|---|
 | `data/thailand.js` … `data/japan.js` | **All the words for each country** (one file per country) | ✅ Yes, this is where the content goes |
-| `data/general.js` | Home page title, your handwritten note, the fake phrase warning, the name of the request form | ✅ Yes |
+| `data/general.js` | Home page title, your handwritten note, the words on the present, David's bedtime, the fake phrase warning, the name of the request form | ✅ Yes |
 | `js/countries.js` | The list of countries in travel order, with local names and taglines | Only to change taglines |
 | `images/essentials/` | Put the opening picture and currency picture for each country here | ✅ Add photos |
 | `images/wildlife/` | Put animal photos here (about 600px wide, `.jpg` or `.webp`) | ✅ Add photos |
 | `sw.js` | Makes it work offline. **Bump the version every time you change anything.** | Only the version line |
 | `index.html` | Home page | No |
 | `js/map.js` + `js/map-shapes.js` | The map on the home page | No |
+| `js/present.js` | The present she unwraps the first time | No |
+| `js/irish-time.js` | The live Irish clock on the home page | No |
 | `js/travel.js` | The plane animation between pages | Only to change its speed |
 | `country.html` + `js/country.js` | The one shared template for all 7 country pages | Only to change the design |
 | `js/essentials.js` | Draws The Essentials as a scrapbook | Only to change the design |
@@ -72,3 +74,8 @@ version her phone has saved.)
 2. Tap the **Share** button → **Add to Home Screen** → **Add**.
 3. Open it once from the Home Screen while on Wi-Fi and wait a few seconds. Everything gets saved to the phone then.
 4. From then on it works in airplane mode. 🎉
+
+**The present:** it shows when the app is opened from the Home Screen, until someone taps it and then
+taps the button on the card. So if you set the app up for her, **don't tap the present**. Just close the
+app, and it will still be wrapped when she opens it. To see it yourself, add `?present` to the web address:
+`https://<your-username>.github.io/ReganAsia/index.html?present`

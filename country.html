@@ -40,9 +40,15 @@
 
   <!-- Full-screen phrase (shown when a phrase is tapped) -->
   <div class="big-phrase" id="big-phrase" hidden>
-    <div class="local" id="big-local"></div>
-    <div class="sound" id="big-sound"></div>
-    <div class="close-hint">Tap anywhere to close</div>
+    <div class="big-space"><div class="local" id="big-local"></div></div>
+    <div class="big-mine">    <!-- the part that's for Regan -->
+      <div><p class="en" id="big-english"></p>
+      <p class="sound" id="big-sound"></p></div>
+      <div class="big-buttons">
+        <button type="button" id="big-turn">Turn it around</button>
+        <button type="button" id="big-close">Close</button>
+      </div>
+    </div>
   </div>
 
   <script src="js/countries.js"></script>

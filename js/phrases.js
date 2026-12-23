@@ -16,7 +16,7 @@ function drawPhrases(data, country) {
   var warning = (REGAN_DATA.general || {}).phraseWarning;
 
   return '<div class="warning">⚠️ ' + txt(warning) + '</div>' +
-    '<p class="phrase-hint">Tap a bubble to show it full screen</p>' +
+    '<p class="phrase-hint">Tap a bubble to show it to a local</p>' +
     '<div class="phrases">' + phrases.map(bubble).join("") + '</div>' +
     bonus(data.bonusPhrase) +
     goodToKnow(data.phraseNotes);
