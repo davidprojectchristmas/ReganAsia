@@ -1,5 +1,5 @@
 /* =====================================================================
-   LOOKS LIKE FRIEND, MIGHT NOT BE: each animal sends a friend request.
+   LOOKS LIKE FRIEND, MIGHT NOT BE: a card for each animal.
 
    The words are in data/<country>.js, under "wildlife". Without a photo,
    the animal's emoji fills the space until one is added.
@@ -20,13 +20,7 @@
         : '<div class="friend-photo friend-emoji" aria-hidden="true">' + txt(a.emoji || "🐾") + '</div>';
       return '<article class="friend">' + photo +
         '<div class="friend-body">' +
-          '<p class="friend-label">Friend request</p>' +
           '<h4>' + txt(a.name) + '</h4>' +
-          '<div class="friend-answer">' +
-            '<button type="button" data-reply="' + txt(a.accept || "Absolutely not.") + '">Accept</button>' +
-            '<button type="button" data-reply="Correct answer.">Decline</button>' +
-          '</div>' +
-          '<p class="friend-reply" aria-live="polite"></p>' +
           '<dl>' +
             '<div><dt>📍 Hangs around</dt><dd>' + txt(a.where) + '</dd></div>' +
             '<div><dt>👀 If you meet it</dt><dd>' + txt(a.whatToDo) + '</dd></div>' +
@@ -36,15 +30,4 @@
         '</div></article>';
     }).join("") + '</div>';
   };
-
-  // Accept or Decline: shows the reply, and marks the button she pressed
-  document.addEventListener("click", function (e) {
-    var button = e.target.closest && e.target.closest(".friend-answer button");
-    if (!button) return;
-    var card = button.closest(".friend");
-    card.querySelectorAll(".friend-answer button").forEach(function (b) {
-      b.setAttribute("aria-pressed", b === button);
-    });
-    card.querySelector(".friend-reply").textContent = button.getAttribute("data-reply");
-  });
 })();

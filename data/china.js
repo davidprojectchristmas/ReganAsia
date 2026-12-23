@@ -265,7 +265,6 @@ REGAN_DATA["china"] = {
   // its path here, e.g. image: "images/wildlife/mosquito.jpg". It is saved for
   // offline use automatically. Without a photo, the emoji is shown.
   // credit: who took the photo, when its licence says to name them.
-  // accept: the reply if she accepts the friend request.
   wildlife: [
     {
       name: "Mosquito",
@@ -274,8 +273,7 @@ REGAN_DATA["china"] = {
       where: "Mostly the south, such as Guangdong, Yunnan and Hainan, when it’s warm and wet.",
       whatToDo: "Use a strong DEET repellent (up to 50%), day and night, and put it on after sun cream. Wear long sleeves and sleep under a net.",
       weakness: "Wind. It’s a terrible flyer, so point a fan at yourself.",
-      ifItGetsYou: "Try not to scratch. If you get a fever, a bad headache or aching joints, see a doctor. Take paracetamol, **not ibuprofen or aspirin**, until they rule out dengue.",
-      accept: "It came all the way from Thailand to see you."
+      ifItGetsYou: "Try not to scratch. If you get a fever, a bad headache or aching joints, see a doctor. Take paracetamol, **not ibuprofen or aspirin**, until they rule out dengue."
     },
     {
       name: "Stray dog",
@@ -284,8 +282,7 @@ REGAN_DATA["china"] = {
       where: "Villages and the edges of towns.",
       whatToDo: "Stand still, arms by your sides, and look away. Don’t run. When it settles, back away slowly.",
       weakness: "Boredom. If you don’t run, there’s nothing to chase.",
-      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t wait until it’s convenient.",
-      accept: "Look but don’t pet. Yes, even that one."
+      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t wait until it’s convenient."
     },
     {
       name: "Tibetan macaque",
@@ -294,8 +291,7 @@ REGAN_DATA["china"] = {
       where: "Mountain steps, such as Mount Emei and Huangshan.",
       whatToDo: "Keep your hands empty and food zipped away in your backpack. Don’t touch, feed or tease it. Keep walking.",
       weakness: "Empty hands. If it can’t see a bag or a snack, you’re boring.",
-      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t wait until it’s convenient.",
-      accept: "He’s a big lad and he wants your crisps."
+      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t wait until it’s convenient."
     },
     {
       name: "Asian giant hornet",
@@ -304,8 +300,7 @@ REGAN_DATA["china"] = {
       where: "Woods, parks and mountain paths, more in summer and autumn.",
       whatToDo: "Don’t swat it. Back away calmly. If you’ve disturbed a nest, cover your head and get at least 20 metres away. Don’t crouch down.",
       weakness: "Distance, and it’s less interested in pale clothes. It goes for dark colours, dark hair and strong perfume, so wear a hat.",
-      ifItGetsYou: "Go inside or get well away, then wash the sting and cool it down. If your face swells, you feel faint or it’s hard to breathe, **call 120**.",
-      accept: "It’s the size of your thumb. Think about that."
+      ifItGetsYou: "Go inside or get well away, then wash the sting and cool it down. If your face swells, you feel faint or it’s hard to breathe, **call 120**."
     },
     {
       name: "Chinese cobra",
@@ -314,8 +309,7 @@ REGAN_DATA["china"] = {
       where: "Fields and woods in the south, near farms and streams.",
       whatToDo: "Stop, then back away slowly and give it a clear way out. Never try to move it.",
       weakness: "Shyness. Stamp your feet and use a torch, and it usually leaves first.",
-      ifItGetsYou: "Call 120, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it.",
-      accept: "The hood is not a fashion choice."
+      ifItGetsYou: "Call 120, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it."
     }
   ],
 
@@ -327,17 +321,9 @@ REGAN_DATA["china"] = {
       "There’s still a lot of pressure to get married young. Unmarried women over about 27 are rudely called “leftover women”.",
       "You may get stared at or asked for a photo, mostly outside big cities. It’s curiosity, and you can say no."
     ],
-    // What to wear: these hang on the washing line. Start each with an emoji.
-    wear: [
-      "👖 Wear more or less what you’d wear at home",
-      "👚 Shorts and short skirts are fine, but low-cut tops get looks",
-      "🧣 Shoulders and knees covered in temples",
-      "🧻 Tissues in your pocket, because toilets often have none"
-    ],
     challenges: [
       "Many public toilets are the squat kind, with no toilet paper.",
-      "Tampons are hard to find, so bring enough for the whole stay. Pads are everywhere.",
-      "Don’t follow a stranger to a tea house or bar. It’s a common scam, and the bill is huge."
+      "Check the prices before you order in tea houses. Huge surprise bills are a common tourist scam."
     ],
     benefits: [
       "Many solo travellers say it’s one of the places they feel safest walking at night.",
@@ -350,12 +336,12 @@ REGAN_DATA["china"] = {
   },
 
   /* 9. PUT THAT ON A TSHIRT (hidden gem) ----------------------------- */
-  // slogan: the words on the T-shirt. print: the drawing (see js/tshirt.js).
+  // print: the drawing on the T-shirt (see js/tshirt.js).
+  // mapLink: where the location button goes. dot: where the dot sits on the
+  // little map (how far across, how far down).
   // image: a photo of the spot, if you add one, e.g. "images/spots/china.jpg"
   tshirt: {
     name: "Dafen Oil Painting Village",
-    place: "Shenzhen",
-    slogan: "I’d rather Van Gogh here",
     print: "painting",
     image: "",
     goodFor: ["🎨 Art", "🎬 Films"],
@@ -364,7 +350,9 @@ REGAN_DATA["china"] = {
       "For years, a huge share of the world’s copies of Van Gogh and Monet were painted on these few streets.",
       "There’s a lovely documentary about it, China’s Van Goghs, where one of the painters finally goes to see the real ones. Watch it first."
     ],
-    where: "Shenzhen Metro Line 3 to Dafen, Exit A1, then walk for about 5 minutes.",
+    where: "Shenzhen",
+    mapLink: "https://maps.apple.com/?q=%E5%A4%A7%E8%8A%AC%E6%B2%B9%E7%94%BB%E6%9D%91%20%E6%B7%B1%E5%9C%B3",
+    dot: [265, 262],
     open: "Every day. Most studios are open by late morning",
     price: "Free to walk around",
     tips: [

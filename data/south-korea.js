@@ -251,7 +251,6 @@ REGAN_DATA["south-korea"] = {
   // its path here, e.g. image: "images/wildlife/mosquito.jpg". It is saved for
   // offline use automatically. Without a photo, the emoji is shown.
   // credit: who took the photo, when its licence says to name them.
-  // accept: the reply if she accepts the friend request.
   wildlife: [
     {
       name: "Asian longhorned tick",
@@ -260,8 +259,7 @@ REGAN_DATA["south-korea"] = {
       where: "Long grass and bushes, from April to November.",
       whatToDo: "Wear long sleeves, long trousers and long socks on hikes. Don’t sit straight on the grass. Have a shower and check your skin afterwards.",
       weakness: "Long socks. Tuck your trousers in and it can’t get to you.",
-      ifItGetsYou: "Use tweezers close to the skin and pull straight out, or let a clinic do it. **See a doctor if you get a fever or a bad stomach within two weeks**, and tell them about the tick.",
-      accept: "Gets attached far too quickly."
+      ifItGetsYou: "Use tweezers close to the skin and pull straight out, or let a clinic do it. **See a doctor if you get a fever or a bad stomach within two weeks**, and tell them about the tick."
     },
     {
       name: "Asian giant hornet",
@@ -270,8 +268,7 @@ REGAN_DATA["south-korea"] = {
       where: "Woods, parks and hiking trails, more in summer and autumn.",
       whatToDo: "Don’t swat it. Back away calmly. If you’ve disturbed a nest, cover your head and get at least 20 metres away. Don’t crouch down.",
       weakness: "Distance, and it’s less interested in pale clothes. It goes for dark colours, dark hair and strong perfume, so wear a hat.",
-      ifItGetsYou: "Go inside or get well away, then wash the sting and cool it down. If your face swells, you feel faint or it’s hard to breathe, **call 119**.",
-      accept: "It’s the size of your thumb. Think about that."
+      ifItGetsYou: "Go inside or get well away, then wash the sting and cool it down. If your face swells, you feel faint or it’s hard to breathe, **call 119**."
     },
     {
       name: "Wild boar",
@@ -280,8 +277,7 @@ REGAN_DATA["south-korea"] = {
       where: "Forests, and sometimes the parks and streets on the edge of Seoul and Busan.",
       whatToDo: "Don’t shout, run or turn your back. Back away slowly and get behind a tree or a wall. Call 119 to report it.",
       weakness: "Trees. Put a solid one between the two of you.",
-      ifItGetsYou: "Get somewhere safe and **call 119**. Wash any wound and get it checked at a hospital.",
-      accept: "Heavier than you, faster than you, and in a mood."
+      ifItGetsYou: "Get somewhere safe and **call 119**. Wash any wound and get it checked at a hospital."
     },
     {
       name: "Ussuri pit viper",
@@ -292,8 +288,7 @@ REGAN_DATA["south-korea"] = {
       where: "Grass, rocks and streams on hiking trails.",
       whatToDo: "Step back and go around it. Stay on the path, and look before you sit on a rock.",
       weakness: "Hiking boots. It’s small and stays near the ground.",
-      ifItGetsYou: "Call 119, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it.",
-      accept: "Small, brown and not a stick."
+      ifItGetsYou: "Call 119, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it."
     },
     {
       name: "Nomura’s jellyfish",
@@ -304,8 +299,7 @@ REGAN_DATA["south-korea"] = {
       where: "The sea, usually from early summer. It can be wider than you are tall.",
       whatToDo: "Get out of the water. Don’t touch one on the beach, because it can still sting.",
       weakness: "It’s enormous, so you can see it coming. It also just drifts.",
-      ifItGetsYou: "Rinse it with **sea water**, not fresh water or vinegar. Don’t rub it. Call 119 if you feel unwell.",
-      accept: "There’s plenty more fish in the sea. Pick one of those."
+      ifItGetsYou: "Rinse it with **sea water**, not fresh water or vinegar. Don’t rub it. Call 119 if you feel unwell."
     }
   ],
 
@@ -317,17 +311,9 @@ REGAN_DATA["south-korea"] = {
       "Looks matter a lot here. You’ll see mirrors, beauty shops and skincare on every corner.",
       "Strangers might comment on your appearance. It’s usually meant as a compliment."
     ],
-    // What to wear: these hang on the washing line. Start each with an emoji.
-    wear: [
-      "👗 Short skirts are completely normal",
-      "👚 Low-cut tops and bare shoulders get more looks than short skirts do",
-      "🧦 Nice socks, because shoes come off a lot",
-      "🧣 Covered up for temples"
-    ],
     challenges: [
       "Hidden cameras are a known problem in some toilets, changing rooms and cheap motels. Look for odd holes, and cover them with tissue.",
-      "The pink seats on the subway are for pregnant women. Leave them empty.",
-      "Pads are much more common than tampons. Try Olive Young or a pharmacy."
+      "The pink seats on the subway are for pregnant women. Leave them empty."
     ],
     benefits: [
       "It’s one of the safest countries in the world for walking around at night.",
@@ -341,12 +327,12 @@ REGAN_DATA["south-korea"] = {
   },
 
   /* 9. PUT THAT ON A TSHIRT (hidden gem) ----------------------------- */
-  // slogan: the words on the T-shirt. print: the drawing (see js/tshirt.js).
+  // print: the drawing on the T-shirt (see js/tshirt.js).
+  // mapLink: where the location button goes. dot: where the dot sits on the
+  // little map (how far across, how far down).
   // image: a photo of the spot, if you add one, e.g. "images/spots/south-korea.jpg"
   tshirt: {
     name: "Seokpajeong",
-    place: "Buam-dong, Seoul",
-    slogan: "My other house is a palace",
     print: "pavilion",
     image: "",
     goodFor: ["🏯 History", "🎨 Art"],
@@ -355,7 +341,9 @@ REGAN_DATA["south-korea"] = {
       "There’s an old pavilion by a stream, a giant pine tree that’s hundreds of years old, and a view of the mountains.",
       "The palaces get the crowds. Far fewer people know about this."
     ],
-    where: "Get a bus (1711, 7016, 7018, 7022 or 7212) from Gyeongbokgung Station, Exit 3, to the Jahamun Tunnel stop.",
+    where: "Buam-dong, Seoul",
+    mapLink: "https://www.google.com/maps/search/?api=1&query=Seokpajeong%20Seoul%20Museum%20Buam-dong%20Seoul",
+    dot: [90, 75],
     open: "Wednesday to Sunday, 10:00 to 18:00. The garden closes at 17:00",
     price: "About 20,000 won, with the museum included",
     tips: [
