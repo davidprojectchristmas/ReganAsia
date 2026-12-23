@@ -207,11 +207,7 @@
       return (
         '<details class="section" id="' + s.key + '">' +
           '<summary>' +
-            '<span class="sec-icon" aria-hidden="true">' + name.icon + '</span>' +
-            '<span class="sec-text">' +
-              '<span class="sec-num">' + (i + 1) + ' of ' + SECTIONS.length + '</span>' +
-              '<span class="sec-title">' + name.title + '</span>' +
-            '</span>' +
+            sectionHeading(name, (i + 1) + ' of ' + SECTIONS.length) +
             '<span class="sec-chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>' +
           '</summary>' +
           '<div class="sec-body">' +
@@ -226,6 +222,32 @@
     setUpBottomBar();
     setUpOpenAll();
     setUpPhrases(data);
+  }
+
+  // The icon and title of a section, or a phone notification if it has a message
+  function sectionHeading(name, number) {
+    var icon = name.image ? '<img src="' + attr(name.image) + '" alt="">' : name.icon;
+    var num = '<span class="sec-num">' + number + '</span>';
+    var m = name.message;
+    if (m) {
+      return (
+        '<span class="sec-text">' + num +
+          '<span class="message">' +
+            '<span class="message-photo" aria-hidden="true">' + icon +
+              '<svg class="message-badge" viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#2fae5b"/><path d="M5 6h14v10h-8l-4 3v-3H5z" fill="#fff"/></svg>' +
+            '</span>' +
+            '<span class="message-text">' +
+              '<span class="message-top"><strong>' + txt(m.from) + '</strong><small><span>' + txt(m.app) + ' · </span>now</small></span>' +
+              '<span class="message-words">' + txt(m.text) + '</span>' +
+            '</span>' +
+          '</span>' +
+        '</span>'
+      );
+    }
+    return (
+      '<span class="sec-icon" aria-hidden="true">' + icon + '</span>' +
+      '<span class="sec-text">' + num + '<span class="sec-title">' + name.title + '</span></span>'
+    );
   }
 
   // Home button in the middle, previous / next country either side
