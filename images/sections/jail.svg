@@ -2,31 +2,27 @@
   <!-- A backpacker having her mugshot taken -->
   <rect width="100" height="100" fill="#f3e6c4"/>
   <path d="M0 14H100M0 30H100M0 46H100M0 62H100" stroke="#b9a673" stroke-width="2.5"/>
-  <!-- big teal backpack, taller than her shoulders -->
-  <rect x="25" y="6" width="50" height="20" rx="9" fill="#0b6f70"/>
-  <rect x="13" y="17" width="74" height="83" rx="17" fill="#12999a"/>
-  <path d="M13 45H87" stroke="#0b6f70" stroke-width="3"/>
-  <rect x="7" y="52" width="13" height="32" rx="6" fill="#0b6f70"/>
-  <rect x="80" y="52" width="13" height="32" rx="6" fill="#0b6f70"/>
-  <!-- long dark brown hair, behind -->
-  <path d="M29 72Q26 60 28 42Q30 17 50 17T72 42Q74 60 71 72Z" fill="#2b1a14"/>
+  <!-- large teal backpack, up to her shoulders -->
+  <rect x="7" y="50" width="86" height="60" rx="15" fill="#12999a"/>
+  <rect x="2" y="66" width="12" height="30" rx="6" fill="#0b6f70"/>
+  <rect x="86" y="66" width="12" height="30" rx="6" fill="#0b6f70"/>
+  <!-- long curly hair, behind -->
+  <g fill="#2b1a14"><rect x="28" y="22" width="44" height="46" rx="14"/><circle cx="50" cy="17" r="10"/><circle cx="40" cy="18" r="9"/><circle cx="60" cy="18" r="9"/><circle cx="32" cy="24" r="9"/><circle cx="68" cy="24" r="9"/><circle cx="27" cy="33" r="9"/><circle cx="73" cy="33" r="9"/><circle cx="24" cy="43" r="9"/><circle cx="76" cy="43" r="9"/><circle cx="23" cy="53" r="9"/><circle cx="77" cy="53" r="9"/><circle cx="22" cy="63" r="9"/><circle cx="78" cy="63" r="9"/><circle cx="24" cy="72" r="8"/><circle cx="76" cy="72" r="8"/><circle cx="33" cy="50" r="8"/><circle cx="67" cy="50" r="8"/><circle cx="33" cy="62" r="8"/><circle cx="67" cy="62" r="8"/></g>
   <!-- dark top -->
   <path d="M18 100V84Q19 69 38 66L50 70L62 66Q81 69 82 84V100Z" fill="#20242c"/>
+  <!-- backpack straps -->
+  <path d="M34 67V100M66 67V100" stroke="#12999a" stroke-width="7"/>
   <!-- neck and face -->
   <path d="M43 54H57V67Q50 74 43 67Z" fill="#eebf9f"/>
-  <ellipse cx="50" cy="42" rx="15" ry="18" fill="#fad7bf"/>
-  <!-- hair in front, parted in the middle -->
-  <path d="M50 21Q34 22 33 52Q29 42 32 31Q37 18 50 18T68 31Q71 42 67 52Q66 22 50 21Z" fill="#2b1a14"/>
-  <path d="M50 21Q48 32 34 42L33 30Q40 19 50 19T67 30L66 42Q52 32 50 21Z" fill="#2b1a14"/>
+  <ellipse cx="50" cy="42" rx="16" ry="18" fill="#fad7bf"/>
+  <!-- curls in front -->
+  <g fill="#2b1a14"><circle cx="50" cy="20" r="5.5"/><circle cx="43" cy="21" r="6"/><circle cx="57" cy="21" r="6"/><circle cx="37" cy="26" r="6"/><circle cx="63" cy="26" r="6"/><circle cx="33.5" cy="33" r="5.5"/><circle cx="66.5" cy="33" r="5.5"/><circle cx="32" cy="41" r="5"/><circle cx="68" cy="41" r="5"/><circle cx="31.5" cy="49" r="5"/><circle cx="68.5" cy="49" r="5"/><circle cx="31" cy="58" r="5.5"/><circle cx="69" cy="58" r="5.5"/><circle cx="30" cy="67" r="5.5"/><circle cx="70" cy="67" r="5.5"/></g>
+  <path d="M23.4 34a3.6 3.6 0 1 1 5.4 3M76.6 34a3.6 3.6 0 1 0 -5.4 3M19.9 45a3.6 3.6 0 1 1 5.4 3M80.1 45a3.6 3.6 0 1 0 -5.4 3M20.4 56a3.6 3.6 0 1 1 5.4 3M79.6 56a3.6 3.6 0 1 0 -5.4 3M19.4 67a3.6 3.6 0 1 1 5.4 3M80.6 67a3.6 3.6 0 1 0 -5.4 3M34.4 21a3.6 3.6 0 1 1 5.4 3M65.6 21a3.6 3.6 0 1 0 -5.4 3M28.4 62a3.6 3.6 0 1 1 5.4 3M71.6 62a3.6 3.6 0 1 0 -5.4 3" fill="none" stroke="#4d3125" stroke-width="1.7" stroke-linecap="round"/>
   <!-- unimpressed face -->
-  <g fill="none" stroke="#2b1a14" stroke-width="2" stroke-linecap="round">
-    <path d="M40 38.5L46 39.5M60 38.5L54 39.5"/>
-    <path d="M46 53.5Q50 51.5 54 53.5" stroke="#b4544f" stroke-width="2.4"/>
-  </g>
-  <circle cx="43.5" cy="44" r="1.9" fill="#2b1a14"/><circle cx="56.5" cy="44" r="1.9" fill="#2b1a14"/>
-  <!-- backpack straps -->
-  <path d="M31 68V100M69 68V100" stroke="#12999a" stroke-width="7"/>
+  <path d="M40.5 37.5L46 38.5M59.5 37.5L54 38.5" stroke="#2b1a14" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="43.5" cy="43.5" r="1.9" fill="#2b1a14"/><circle cx="56.5" cy="43.5" r="1.9" fill="#2b1a14"/>
+  <path d="M46 53Q50 51 54 53" fill="none" stroke="#b4544f" stroke-width="2.4" stroke-linecap="round"/>
   <!-- the board she has to hold -->
-  <rect x="22" y="77" width="56" height="18" rx="2.5" fill="#1c2421" stroke="#fff" stroke-width="2"/>
-  <text x="50" y="91" text-anchor="middle" font-family="Courier New,Courier,monospace" font-weight="700" font-size="15" fill="#fff">OOPS</text>
+  <rect x="22" y="78" width="56" height="18" rx="2.5" fill="#1c2421" stroke="#fff" stroke-width="2"/>
+  <text x="50" y="92" text-anchor="middle" font-family="Courier New,Courier,monospace" font-weight="700" font-size="15" fill="#fff">OOPS</text>
 </svg>
