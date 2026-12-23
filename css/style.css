@@ -1142,7 +1142,8 @@ a.go-app:active { transform: scale(.92); }
   color: var(--ink);
   background: var(--bubble);
   cursor: pointer;
-  --bubble: #ece6d3;
+  --bubble: #fff;
+  filter: drop-shadow(0 0 1px rgba(16, 56, 42, .45)) drop-shadow(0 3px 5px rgba(16, 56, 42, .16));   /* outlines the tail too */
 }
 .phrase::after {             /* the bubble's tail */
   content: "";
@@ -1154,7 +1155,7 @@ a.go-app:active { transform: scale(.92); }
 }
 .phrase:nth-child(even)::after { left: auto; right: 22px; border-width: 12px 0 0 16px; }
 .phrase:active { transform: scale(.97); }
-.phrase .en { font-size: 15px; font-weight: 700; color: var(--green-700); }
+.phrase .en { font-size: 21px; font-weight: 700; line-height: 1.25; color: var(--green-700); }
 .phrase .local { font-size: 22px; font-weight: 600; line-height: 1.4; max-width: 100%; overflow-wrap: anywhere; }
 .phrase .sound { font-size: 16px; line-height: 1.35; color: var(--ink-soft); max-width: 100%; overflow-wrap: anywhere; }
 .phrase .sound strong { color: var(--ink); font-weight: 800; }
@@ -1170,9 +1171,7 @@ a.go-app:active { transform: scale(.92); }
 .phrase-number { grid-column: span 2; align-items: center; text-align: center; padding: 10px 8px 14px; }
 .phrase-number .en { display: none; }
 .big-number { font-family: var(--display); font-size: 40px; font-weight: 800; line-height: 1; color: var(--green-700); }
-.phrase-help { --bubble: #b3261e; color: #fff; }
-.phrase-help .en, .phrase-help .sound, .phrase-help .sound strong { color: #fff; }
-.phrase-help .en { font-family: var(--display); font-size: 24px; line-height: 1.1; }
+.phrase-help .en { font-family: var(--display); font-size: 29px; line-height: 1.1; color: #b3261e; }
 .phrase-badge {              /* a sticky name badge */
   align-items: center;
   text-align: center;
@@ -1180,6 +1179,7 @@ a.go-app:active { transform: scale(.92); }
   overflow: hidden;
   background: #fff;
   box-shadow: 0 0 0 4px var(--green-700);
+  filter: none;
   margin: 6px 4px 4px;
 }
 .phrase-badge::after { display: none; }
@@ -1190,7 +1190,7 @@ a.go-app:active { transform: scale(.92); }
   background: var(--green-700);
   color: #fff;
   font-family: var(--display);
-  font-size: 21px;
+  font-size: 25px;
 }
 .phrase-badge .local { font-size: 27px; }
 
@@ -1207,7 +1207,7 @@ a.go-app:active { transform: scale(.92); }
   color: var(--green-700);
   margin: 0;
 }
-.bonus .phrase { width: 100%; align-items: center; text-align: center; background: transparent; }
+.bonus .phrase { width: 100%; align-items: center; text-align: center; background: transparent; filter: none; }
 .bonus .phrase::after { display: none; }
 .bonus .local { font-size: 26px; }
 

@@ -4,7 +4,7 @@
    Each phrase is a speech bubble. Tap one to see it full screen (that part
    is in js/country.js). Some get a special look, chosen by their English:
    - One, Two, Three: side by side, with a big number
-   - Help!: a red bubble
+   - Help!: bigger, in red
    - My name is Regan: a name badge
    Everything else pairs up two to a row, with longer phrases on their own.
    The words come from data/<country>.js, the styling is in css/style.css.
