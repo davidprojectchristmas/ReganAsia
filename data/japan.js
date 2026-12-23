@@ -148,10 +148,13 @@ REGAN_DATA["japan"] = {
       "GO",
       [
         "Best",
-        "Accepts foreign numbers and cards"
+        "Accepts foreign numbers and cards",
+        "https://apps.apple.com/app/id1254341709"
       ],
-      "Uber and DiDi (Chinese app)",
-      ["Can work in some places"]
+      "Uber",
+      ["Can work in some places", "https://apps.apple.com/app/id368677368"],
+      "DiDi Rider (Chinese app)",
+      ["Can work in some places", "https://apps.apple.com/app/id1362398401"]
     ],
     payment: [
       "Japan Rail Pass",

@@ -180,7 +180,7 @@ REGAN_DATA["laos"] = {
     ],
     taxiApps: [
       "LOCA",
-      ["The main app used"]
+      ["The main app used", "https://apps.apple.com/app/id1374380531"]
     ],
     payment: [
       "Most tuk-tuks and local buses only accept cash",

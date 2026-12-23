@@ -172,9 +172,9 @@ REGAN_DATA["thailand"] = {
     ],
     taxiApps: [
       "Grab",
-      ["Most reliable"],
+      ["Most reliable", "https://apps.apple.com/app/id647268330"],
       "Bolt",
-      ["Cheaper"],
+      ["Cheaper", "https://apps.apple.com/app/id675033630"],
       "⚠️ Make sure driver details match before getting in"
     ],
     payment: [
