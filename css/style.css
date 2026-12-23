@@ -156,10 +156,11 @@ a { color: inherit; }
   text-align: center;
 }
 .kicker {
+  width: fit-content;       /* so the tilt never sticks out past the screen */
   font-family: var(--hand);
   font-size: 30px;
   color: var(--accent);
-  margin: 0;
+  margin: 0 auto;
   transform: rotate(-4deg);
 }
 .home-title {
