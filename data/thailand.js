@@ -279,67 +279,117 @@ REGAN_DATA["thailand"] = {
   },
 
   /* 7. LOOKS LIKE FRIEND, MIGHT NOT BE (wildlife) -------------------- */
-  // For each picture: put a photo (about 600px wide, .jpg or .webp) in the
-  // images/wildlife folder and write its path here,
-  // e.g. "images/wildlife/thailand-cobra.jpg". It is saved for offline use
-  // automatically.
+  // Listed from most to least likely to meet. For each picture: put a photo
+  // (about 600px wide, .jpg or .webp) in the images/wildlife folder and write
+  // its path here, e.g. image: "images/wildlife/mosquito.jpg". It is saved for
+  // offline use automatically. Until then, the emoji is shown.
+  // accept: the reply if she accepts the friend request.
   wildlife: [
     {
-      name: "TODO: Animal 1",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Mosquito",
+      emoji: "🦟",
+      image: "",
+      where: "Everywhere, especially near still water and around sunrise and sunset.",
+      whatToDo: "Use a strong DEET repellent (up to 50%), day and night, and put it on after sun cream. Wear long sleeves and sleep under a net.",
+      weakness: "Wind. It’s a terrible flyer, so point a fan at yourself.",
+      ifItGetsYou: "Try not to scratch. If you get a fever, a bad headache or aching joints, see a doctor. Take paracetamol, **not ibuprofen or aspirin**, until they rule out dengue.",
+      accept: "It has 400 mutual friends and they’re all in your room."
     },
     {
-      name: "TODO: Animal 2",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Stray dog",
+      emoji: "🐕",
+      image: "",
+      where: "Beaches, temples and quiet side streets. Most of them are asleep.",
+      whatToDo: "Stand still, arms by your sides, and look away. Don’t run. When it settles, back away slowly.",
+      weakness: "Boredom. If you don’t run, there’s nothing to chase.",
+      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t wait until it’s convenient.",
+      accept: "Look but don’t pet. Yes, even that one."
     },
     {
-      name: "TODO: Animal 3",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Long-tailed macaque",
+      emoji: "🐒",
+      image: "",
+      where: "Temples, viewpoints and islands. It works in a gang.",
+      whatToDo: "Hide food, drinks, sunglasses and plastic bags. Don’t stare or show your teeth, because it takes that as a threat. Walk away slowly.",
+      weakness: "Being ignored. No snacks, no interest.",
+      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t wait until it’s convenient.",
+      accept: "It only wants you for your snacks."
     },
     {
-      name: "TODO: Animal 4",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Box jellyfish",
+      emoji: "🪼",
+      image: "",
+      where: "The sea, mostly around Gulf islands such as Koh Samui and Koh Phangan. It’s almost see-through.",
+      whatToDo: "Swim where there are nets, and ask locals if any have been seen. A rash vest or leggings helps a lot.",
+      weakness: "Vinegar. Many beaches keep a bottle on a post.",
+      ifItGetsYou: "Get out of the water and pour vinegar on it for at least 30 seconds. Don’t rub it or use fresh water. **Call 1669** if the pain is bad or it’s hard to breathe.",
+      accept: "It’s clingy. Really clingy."
     },
     {
-      name: "TODO: Animal 5",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Monocled cobra",
+      emoji: "🐍",
+      image: "",
+      where: "Long grass, fields and sometimes gardens, mostly in the evening.",
+      whatToDo: "Stop, then back away slowly and give it a clear way out. Never try to move it.",
+      weakness: "Shyness. It would much rather leave, so stamp your feet and use a torch at night.",
+      ifItGetsYou: "Call 1669, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it.",
+      accept: "That isn’t a hug it’s offering."
     }
   ],
 
   /* 8. BEING A WOMAN ------------------------------------------------- */
   woman: {
+    // How women are seen here
     views: [
-      "TODO: How women are generally seen and treated"
+      "Women run a lot of the shops, markets and businesses, and the country has had two female prime ministers.",
+      "Being polite, calm and modest is still expected, especially by older people.",
+      "Foreign women are treated with respect, and solo travellers are completely normal here."
     ],
-    expectations: [
-      "TODO: Clothing or things women are expected to do"
+    // What to wear: these hang on the washing line. Start each with an emoji.
+    wear: [
+      "🧣 A light scarf, to cover up quickly at temples",
+      "👖 Loose trousers or a long skirt",
+      "👙 Bikinis at the beach only. Going topless is not OK",
+      "👕 A T-shirt over it for shops and cafés"
     ],
-    // Women, Peace and Security (WPS) Index. Use numbers without quotes,
-    // e.g.  rank: 52,  score: 0.712
-    wps: {
-      rank: "TODO",
-      score: "TODO",
-      outOf: 177,
-      edition: "TODO: e.g. 2023/24"
-    }
+    challenges: [
+      "Women can’t touch monks or hand them things. Put it down in front of them instead.",
+      "A few temples in Chiang Mai don’t let women into the holiest building, such as the Silver Temple’s main hall. There’ll be a sign.",
+      "Drink spiking happens in party areas and at full moon parties. Watch it being poured and keep hold of it.",
+      "Pads are sold everywhere, but tampons can be hard to find outside the cities. Bring plenty."
+    ],
+    benefits: [
+      "It’s one of the easiest places in the world to travel alone, so you’ll always find someone to team up with.",
+      "Grab lets you share your trip with a friend.",
+      "Hostels nearly always have female-only dorms."
+    ],
+    // Women, Peace and Security (WPS) Index, from Georgetown University.
+    // Numbers without quotes.
+    wps: { rank: 57, score: 0.761, outOf: 181, edition: "2025/26" }
   },
 
   /* 9. PUT THAT ON A TSHIRT (hidden gem) ----------------------------- */
+  // slogan: the words on the T-shirt. print: the drawing (see js/tshirt.js).
+  // image: a photo of the spot, if you add one, e.g. "images/spots/thailand.jpg"
   tshirt: {
-    name: "TODO: Name of the hidden spot",
-    where: "TODO: Where it is / how to get there",
-    why: "TODO: Why it’s so cool",
-    tip: "TODO: A little insider tip",
-    image: "images/placeholder.svg"
+    name: "The Artist’s House",
+    place: "Baan Silapin, Bangkok",
+    slogan: "No strings attached",
+    print: "canalhouse",
+    image: "",
+    goodFor: ["🎨 Art", "🎭 Puppets", "🏠 History"],
+    why: [
+      "A wooden house over 100 years old, hanging over a quiet canal and full of paintings, masks and statues.",
+      "It’s the home of a small Thai puppet theatre. It takes three people to move each puppet, and they like to tease the audience.",
+      "Have a coffee with your feet over the water and watch the boats go by."
+    ],
+    where: "Khlong Bang Luang, on the west side of the river. Take the MRT to Bang Phai, then walk or get a short taxi.",
+    open: "About 10:00 to 18:00",
+    price: "Free. Leave something for the puppeteers",
+    tips: [
+      "Puppet show times have changed over the years: some guides say 14:00 every day but Wednesday, others say weekends only. Ask your hostel to ring first.",
+      "Go at the weekend, when more of the little shops along the canal are open."
+    ],
+    checked: "December 2026"
   }
 };

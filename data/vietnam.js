@@ -254,67 +254,117 @@ REGAN_DATA["vietnam"] = {
   },
 
   /* 7. LOOKS LIKE FRIEND, MIGHT NOT BE (wildlife) -------------------- */
-  // For each picture: put a photo (about 600px wide, .jpg or .webp) in the
-  // images/wildlife folder and write its path here,
-  // e.g. "images/wildlife/vietnam-cobra.jpg". It is saved for offline use
-  // automatically.
+  // Listed from most to least likely to meet. For each picture: put a photo
+  // (about 600px wide, .jpg or .webp) in the images/wildlife folder and write
+  // its path here, e.g. image: "images/wildlife/mosquito.jpg". It is saved for
+  // offline use automatically. Until then, the emoji is shown.
+  // accept: the reply if she accepts the friend request.
   wildlife: [
     {
-      name: "TODO: Animal 1",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Mosquito",
+      emoji: "🦟",
+      image: "",
+      where: "Everywhere, especially the Mekong Delta and in the rainy season.",
+      whatToDo: "Use a strong DEET repellent (up to 50%), day and night, and put it on after sun cream. Wear long sleeves and sleep under a net.",
+      weakness: "Wind. It’s a terrible flyer, so point a fan at yourself.",
+      ifItGetsYou: "Try not to scratch. If you get a fever, a bad headache or aching joints, see a doctor. Take paracetamol, **not ibuprofen or aspirin**, until they rule out dengue.",
+      accept: "It has your room number."
     },
     {
-      name: "TODO: Animal 2",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Stray dog",
+      emoji: "🐕",
+      image: "",
+      where: "Villages, beaches and side streets.",
+      whatToDo: "Stand still, arms by your sides, and look away. Don’t run. When it settles, back away slowly.",
+      weakness: "Boredom. If you don’t run, there’s nothing to chase.",
+      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t wait until it’s convenient.",
+      accept: "Look but don’t pet. Yes, even that one."
     },
     {
-      name: "TODO: Animal 3",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Rove beetle",
+      emoji: "🪲",
+      image: "",
+      where: "Bedrooms at night, near bright lights, mostly in the rainy season. It’s tiny, with orange and black stripes.",
+      whatToDo: "**Don’t squash it.** The irritating stuff is inside it. Blow it off, or let it walk onto a piece of paper.",
+      weakness: "Darkness. It comes for the light, so close the windows and curtains, and check your sheets and towel.",
+      ifItGetsYou: "Wash gently with soap and water straight away, and don’t scratch. It can turn into a burning, blistered line. See a pharmacist or doctor if it does.",
+      accept: "Looks like a ladybird’s evil cousin. Is."
     },
     {
-      name: "TODO: Animal 4",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Many-banded krait",
+      emoji: "🐍",
+      image: "",
+      where: "Near water and rice fields, and only out at night. It has black and white stripes.",
+      whatToDo: "Back away and leave it alone, even if it looks sleepy.",
+      weakness: "Mosquito nets. Tuck yours in, don’t sleep on the floor, and use a torch at night.",
+      ifItGetsYou: "**Go to hospital even if it doesn’t hurt**, because this one often doesn’t. Call 115, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it.",
+      accept: "Stripes are slimming. Still no."
     },
     {
-      name: "TODO: Animal 5",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Long-spined sea urchin",
+      emoji: "🌊",
+      image: "",
+      where: "Rocks and coral, anywhere you might put your foot down while snorkelling.",
+      whatToDo: "Float, don’t stand. Look before you put your feet down and wear water shoes.",
+      weakness: "It can’t chase you. It can barely walk.",
+      ifItGetsYou: "Soak it in hot (not scalding) water for at least 30 minutes. Pull out any spines you can reach with tweezers, and see a doctor about deep ones.",
+      accept: "A pincushion with a grudge."
     }
   ],
 
   /* 8. BEING A WOMAN ------------------------------------------------- */
   woman: {
+    // How women are seen here
     views: [
-      "TODO: How women are generally seen and treated"
+      "Vietnam has two women’s days: 8 March and 20 October. Both mean flowers everywhere.",
+      "Two of the country’s biggest heroes are the Trung sisters, who led an army nearly 2,000 years ago.",
+      "Most women work, but they’re usually expected to do most of the housework too."
     ],
-    expectations: [
-      "TODO: Clothing or things women are expected to do"
+    // What to wear: these hang on the washing line. Start each with an emoji.
+    wear: [
+      "👗 An áo dài, the long silk tunic. You can hire one for photos in Hoi An and Hue",
+      "🧣 Shoulders and knees covered in temples and in Hue’s royal sites",
+      "👙 Bikinis at the beach only",
+      "🧥 A light sun shirt, like the locals wear on motorbikes"
     ],
-    // Women, Peace and Security (WPS) Index. Use numbers without quotes,
-    // e.g.  rank: 52,  score: 0.712
-    wps: {
-      rank: "TODO",
-      score: "TODO",
-      outOf: 177,
-      edition: "TODO: e.g. 2023/24"
-    }
+    challenges: [
+      "Phones and bags get snatched by people on motorbikes, mostly in Ho Chi Minh City. Keep them away from the road.",
+      "Only use Grab or a proper taxi at night. Assaults have been linked to unlicensed drivers.",
+      "Expect very direct questions about your age, weight and love life.",
+      "Pads are sold everywhere, but tampons can be hard to find outside the cities. Bring plenty."
+    ],
+    benefits: [
+      "Grab has a share trip button, and it shows the driver’s name and number plate.",
+      "If you’re there on 8 March, you’ll probably be given a flower.",
+      "Older women will treat you like a granddaughter. Accept the food."
+    ],
+    // Women, Peace and Security (WPS) Index, from Georgetown University.
+    // Numbers without quotes.
+    wps: { rank: 73, score: 0.721, outOf: 181, edition: "2025/26" }
   },
 
   /* 9. PUT THAT ON A TSHIRT (hidden gem) ----------------------------- */
+  // slogan: the words on the T-shirt. print: the drawing (see js/tshirt.js).
+  // image: a photo of the spot, if you add one, e.g. "images/spots/vietnam.jpg"
   tshirt: {
-    name: "TODO: Name of the hidden spot",
-    where: "TODO: Where it is / how to get there",
-    why: "TODO: Why it’s so cool",
-    tip: "TODO: A little insider tip",
-    image: "images/placeholder.svg"
+    name: "Bat Trang Pottery Museum",
+    place: "Bat Trang village, near Hanoi",
+    slogan: "Feat of clay",
+    print: "pottery",
+    image: "",
+    goodFor: ["🎨 Art", "🏺 History", "👐 Make your own"],
+    why: [
+      "The building looks like a set of giant pots spinning on a potter’s wheel. It’s wonderfully strange.",
+      "People in this village have made pottery for hundreds of years, and nearly every house is still a workshop.",
+      "You can make your own bowl on a wheel. It’ll be terrible and you’ll love it."
+    ],
+    where: "About 15 km from the middle of Hanoi. Take bus 47A from Long Bien to the last stop, or a Grab.",
+    open: "About 8:00 to 17:30",
+    price: "About 60,000 dong, and a bit more to make a pot",
+    tips: [
+      "Wander around the pottery market too. It’s cheaper than Hanoi’s Old Quarter.",
+      "Clay needs time to dry and bake, so ask if they can have yours ready, or post it."
+    ],
+    checked: "December 2026"
   }
 };

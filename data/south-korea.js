@@ -246,67 +246,118 @@ REGAN_DATA["south-korea"] = {
   },
 
   /* 7. LOOKS LIKE FRIEND, MIGHT NOT BE (wildlife) -------------------- */
-  // For each picture: put a photo (about 600px wide, .jpg or .webp) in the
-  // images/wildlife folder and write its path here,
-  // e.g. "images/wildlife/south-korea-cobra.jpg". It is saved for offline use
-  // automatically.
+  // Listed from most to least likely to meet. For each picture: put a photo
+  // (about 600px wide, .jpg or .webp) in the images/wildlife folder and write
+  // its path here, e.g. image: "images/wildlife/mosquito.jpg". It is saved for
+  // offline use automatically. Until then, the emoji is shown.
+  // accept: the reply if she accepts the friend request.
   wildlife: [
     {
-      name: "TODO: Animal 1",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Asian longhorned tick",
+      emoji: "🕷️",
+      image: "",
+      where: "Long grass and bushes, from April to November.",
+      whatToDo: "Wear long sleeves, long trousers and long socks on hikes. Don’t sit straight on the grass. Have a shower and check your skin afterwards.",
+      weakness: "Long socks. Tuck your trousers in and it can’t get to you.",
+      ifItGetsYou: "Use tweezers close to the skin and pull straight out, or let a clinic do it. **See a doctor if you get a fever or a bad stomach within two weeks**, and tell them about the tick.",
+      accept: "Gets attached far too quickly."
     },
     {
-      name: "TODO: Animal 2",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Asian giant hornet",
+      emoji: "🐝",
+      image: "",
+      where: "Woods, parks and hiking trails, more in summer and autumn.",
+      whatToDo: "Don’t swat it. Back away calmly. If you’ve disturbed a nest, cover your head and get at least 20 metres away. Don’t crouch down.",
+      weakness: "Distance, and it’s less interested in pale clothes. It goes for dark colours, dark hair and strong perfume, so wear a hat.",
+      ifItGetsYou: "Go inside or get well away, then wash the sting and cool it down. If your face swells, you feel faint or it’s hard to breathe, **call 119**.",
+      accept: "It’s the size of your thumb. Think about that."
     },
     {
-      name: "TODO: Animal 3",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Wild boar",
+      emoji: "🐗",
+      image: "",
+      where: "Forests, and sometimes the parks and streets on the edge of Seoul and Busan.",
+      whatToDo: "Don’t shout, run or turn your back. Back away slowly and get behind a tree or a wall. Call 119 to report it.",
+      weakness: "Trees. Put a solid one between the two of you.",
+      ifItGetsYou: "Get somewhere safe and **call 119**. Wash any wound and get it checked at a hospital.",
+      accept: "Heavier than you, faster than you, and in a mood."
     },
     {
-      name: "TODO: Animal 4",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Ussuri pit viper",
+      emoji: "🐍",
+      image: "",
+      where: "Grass, rocks and streams on hiking trails.",
+      whatToDo: "Step back and go around it. Stay on the path, and look before you sit on a rock.",
+      weakness: "Hiking boots. It’s small and stays near the ground.",
+      ifItGetsYou: "Call 119, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it.",
+      accept: "Small, brown and not a stick."
     },
     {
-      name: "TODO: Animal 5",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Nomura’s jellyfish",
+      emoji: "🪼",
+      image: "",
+      where: "The sea, usually from early summer. It can be wider than you are tall.",
+      whatToDo: "Get out of the water. Don’t touch one on the beach, because it can still sting.",
+      weakness: "It’s enormous, so you can see it coming. It also just drifts.",
+      ifItGetsYou: "Rinse it with **sea water**, not fresh water or vinegar. Don’t rub it. Call 119 if you feel unwell.",
+      accept: "There’s plenty more fish in the sea. Pick one of those."
     }
   ],
 
   /* 8. BEING A WOMAN ------------------------------------------------- */
   woman: {
+    // How women are seen here
     views: [
-      "TODO: How women are generally seen and treated"
+      "Korea is modern, but there’s a big gap between men’s and women’s pay, and equality is a heated topic.",
+      "Looks matter a lot here. You’ll see mirrors, beauty shops and skincare on every corner.",
+      "Strangers might comment on your appearance. It’s usually meant as a compliment."
     ],
-    expectations: [
-      "TODO: Clothing or things women are expected to do"
+    // What to wear: these hang on the washing line. Start each with an emoji.
+    wear: [
+      "👗 Short skirts are completely normal",
+      "👚 Low-cut tops and bare shoulders get more looks than short skirts do",
+      "🧦 Nice socks, because shoes come off a lot",
+      "🧣 Covered up for temples"
     ],
-    // Women, Peace and Security (WPS) Index. Use numbers without quotes,
-    // e.g.  rank: 52,  score: 0.712
-    wps: {
-      rank: "TODO",
-      score: "TODO",
-      outOf: 177,
-      edition: "TODO: e.g. 2023/24"
-    }
+    challenges: [
+      "Hidden cameras are a known problem in some toilets, changing rooms and cheap motels. Look for odd holes, and cover them with tissue.",
+      "The pink seats on the subway are for pregnant women. Leave them empty.",
+      "Pads are much more common than tampons. Try Olive Young or a pharmacy."
+    ],
+    benefits: [
+      "It’s one of the safest countries in the world for walking around at night.",
+      "Hostels and bathhouses often have women-only floors.",
+      "Skincare heaven. Budget for it.",
+      "1330 is a tourist helpline that speaks English."
+    ],
+    // Women, Peace and Security (WPS) Index, from Georgetown University.
+    // Numbers without quotes.
+    wps: { rank: 37, score: 0.815, outOf: 181, edition: "2025/26" }
   },
 
   /* 9. PUT THAT ON A TSHIRT (hidden gem) ----------------------------- */
+  // slogan: the words on the T-shirt. print: the drawing (see js/tshirt.js).
+  // image: a photo of the spot, if you add one, e.g. "images/spots/south-korea.jpg"
   tshirt: {
-    name: "TODO: Name of the hidden spot",
-    where: "TODO: Where it is / how to get there",
-    why: "TODO: Why it’s so cool",
-    tip: "TODO: A little insider tip",
-    image: "images/placeholder.svg"
+    name: "Seokpajeong",
+    place: "Buam-dong, Seoul",
+    slogan: "My other house is a palace",
+    print: "pavilion",
+    image: "",
+    goodFor: ["🏯 History", "🎨 Art"],
+    why: [
+      "A royal holiday villa from the 1800s, hidden behind an art museum. You go up through the museum and walk out into a secret garden.",
+      "There’s an old pavilion by a stream, a giant pine tree that’s hundreds of years old, and a view of the mountains.",
+      "The palaces get the crowds. Far fewer people know about this."
+    ],
+    where: "Get a bus (1711, 7016, 7018, 7022 or 7212) from Gyeongbokgung Station, Exit 3, to the Jahamun Tunnel stop.",
+    open: "Wednesday to Sunday, 10:00 to 18:00. The garden closes at 17:00",
+    price: "About 20,000 won, with the museum included",
+    tips: [
+      "Do the garden first. The last entry to it is at 16:00.",
+      "Use Naver Map or KakaoMap for the bus. Google Maps isn’t much help in Korea.",
+      "Buam-dong is full of nice cafés, so stay for one."
+    ],
+    checked: "December 2026"
   }
 };
