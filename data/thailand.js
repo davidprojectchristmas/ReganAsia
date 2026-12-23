@@ -282,13 +282,14 @@ REGAN_DATA["thailand"] = {
   // Listed from most to least likely to meet. For each picture: put a photo
   // (about 600px wide, .jpg or .webp) in the images/wildlife folder and write
   // its path here, e.g. image: "images/wildlife/mosquito.jpg". It is saved for
-  // offline use automatically. Until then, the emoji is shown.
+  // offline use automatically. Without a photo, the emoji is shown.
+  // credit: who took the photo, when its licence says to name them.
   // accept: the reply if she accepts the friend request.
   wildlife: [
     {
       name: "Mosquito",
       emoji: "🦟",
-      image: "",
+      image: "images/wildlife/mosquito.webp",
       where: "Everywhere, especially near still water and around sunrise and sunset.",
       whatToDo: "Use a strong DEET repellent (up to 50%), day and night, and put it on after sun cream. Wear long sleeves and sleep under a net.",
       weakness: "Wind. It’s a terrible flyer, so point a fan at yourself.",
@@ -298,7 +299,7 @@ REGAN_DATA["thailand"] = {
     {
       name: "Stray dog",
       emoji: "🐕",
-      image: "",
+      image: "images/wildlife/stray-dog.webp",
       where: "Beaches, temples and quiet side streets. Most of them are asleep.",
       whatToDo: "Stand still, arms by your sides, and look away. Don’t run. When it settles, back away slowly.",
       weakness: "Boredom. If you don’t run, there’s nothing to chase.",
@@ -308,7 +309,7 @@ REGAN_DATA["thailand"] = {
     {
       name: "Long-tailed macaque",
       emoji: "🐒",
-      image: "",
+      image: "images/wildlife/long-tailed-macaque.webp",
       where: "Temples, viewpoints and islands. It works in a gang.",
       whatToDo: "Hide food, drinks, sunglasses and plastic bags. Don’t stare or show your teeth, because it takes that as a threat. Walk away slowly.",
       weakness: "Being ignored. No snacks, no interest.",
@@ -318,7 +319,9 @@ REGAN_DATA["thailand"] = {
     {
       name: "Box jellyfish",
       emoji: "🪼",
-      image: "",
+      image: "images/wildlife/box-jellyfish.webp",
+      credit: { by: "Totti", link: "https://commons.wikimedia.org/wiki/File:Chironex_yamaguchii_Enosui_2.jpg",
+                licence: "CC BY-SA 4.0", licenceLink: "https://creativecommons.org/licenses/by-sa/4.0/" },
       where: "The sea, mostly around Gulf islands such as Koh Samui and Koh Phangan. It’s almost see-through.",
       whatToDo: "Swim where there are nets, and ask locals if any have been seen. A rash vest or leggings helps a lot.",
       weakness: "Vinegar. Many beaches keep a bottle on a post.",
@@ -328,7 +331,7 @@ REGAN_DATA["thailand"] = {
     {
       name: "Monocled cobra",
       emoji: "🐍",
-      image: "",
+      image: "images/wildlife/monocled-cobra.webp",
       where: "Long grass, fields and sometimes gardens, mostly in the evening.",
       whatToDo: "Stop, then back away slowly and give it a clear way out. Never try to move it.",
       weakness: "Shyness. It would much rather leave, so stamp your feet and use a torch at night.",

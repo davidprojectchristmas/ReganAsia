@@ -249,13 +249,14 @@ REGAN_DATA["south-korea"] = {
   // Listed from most to least likely to meet. For each picture: put a photo
   // (about 600px wide, .jpg or .webp) in the images/wildlife folder and write
   // its path here, e.g. image: "images/wildlife/mosquito.jpg". It is saved for
-  // offline use automatically. Until then, the emoji is shown.
+  // offline use automatically. Without a photo, the emoji is shown.
+  // credit: who took the photo, when its licence says to name them.
   // accept: the reply if she accepts the friend request.
   wildlife: [
     {
       name: "Asian longhorned tick",
       emoji: "🕷️",
-      image: "",
+      image: "images/wildlife/longhorned-tick.webp",
       where: "Long grass and bushes, from April to November.",
       whatToDo: "Wear long sleeves, long trousers and long socks on hikes. Don’t sit straight on the grass. Have a shower and check your skin afterwards.",
       weakness: "Long socks. Tuck your trousers in and it can’t get to you.",
@@ -265,7 +266,7 @@ REGAN_DATA["south-korea"] = {
     {
       name: "Asian giant hornet",
       emoji: "🐝",
-      image: "",
+      image: "images/wildlife/asian-giant-hornet.webp",
       where: "Woods, parks and hiking trails, more in summer and autumn.",
       whatToDo: "Don’t swat it. Back away calmly. If you’ve disturbed a nest, cover your head and get at least 20 metres away. Don’t crouch down.",
       weakness: "Distance, and it’s less interested in pale clothes. It goes for dark colours, dark hair and strong perfume, so wear a hat.",
@@ -275,7 +276,7 @@ REGAN_DATA["south-korea"] = {
     {
       name: "Wild boar",
       emoji: "🐗",
-      image: "",
+      image: "images/wildlife/wild-boar.webp",
       where: "Forests, and sometimes the parks and streets on the edge of Seoul and Busan.",
       whatToDo: "Don’t shout, run or turn your back. Back away slowly and get behind a tree or a wall. Call 119 to report it.",
       weakness: "Trees. Put a solid one between the two of you.",
@@ -285,7 +286,9 @@ REGAN_DATA["south-korea"] = {
     {
       name: "Ussuri pit viper",
       emoji: "🐍",
-      image: "",
+      image: "images/wildlife/ussuri-pit-viper.webp",
+      credit: { by: "Alexander A. Fomichev", link: "https://www.inaturalist.org/observations/182153702",
+                licence: "CC BY 4.0", licenceLink: "https://creativecommons.org/licenses/by/4.0/" },
       where: "Grass, rocks and streams on hiking trails.",
       whatToDo: "Step back and go around it. Stay on the path, and look before you sit on a rock.",
       weakness: "Hiking boots. It’s small and stays near the ground.",
@@ -295,7 +298,9 @@ REGAN_DATA["south-korea"] = {
     {
       name: "Nomura’s jellyfish",
       emoji: "🪼",
-      image: "",
+      image: "images/wildlife/nomuras-jellyfish.webp",
+      credit: { by: "Janne Hellsten", link: "https://commons.wikimedia.org/wiki/File:Nomura_jellyfish_2009_Korea_b.jpg",
+                licence: "CC BY 2.0", licenceLink: "https://creativecommons.org/licenses/by/2.0/" },
       where: "The sea, usually from early summer. It can be wider than you are tall.",
       whatToDo: "Get out of the water. Don’t touch one on the beach, because it can still sting.",
       weakness: "It’s enormous, so you can see it coming. It also just drifts.",

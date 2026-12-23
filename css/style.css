@@ -1387,6 +1387,8 @@ a.go-app:active { transform: scale(.92); }
 .friend dl { margin: 14px 0 0; display: grid; gap: 12px; }
 .friend dt { font-weight: 700; font-size: 16px; }
 .friend dd { margin: 2px 0 0; }
+.sec-body .friend-credit { margin: 12px 0 0; font-size: 13px; color: var(--ink-soft); }
+.friend-credit a { color: inherit; }
 .friend-weak, .friend-hurt { padding: 10px 12px; border-radius: 12px; }
 .friend-weak { background: #e3f0e4; }
 .friend-hurt { background: #fdebe4; }

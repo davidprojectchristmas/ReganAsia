@@ -82,6 +82,7 @@ try {
 
 function findPictures(thing) {
   if (typeof thing === "string") {
+    if (/^https?:/i.test(thing)) return;   // a link to a website, not one of our pictures
     if (/\.(jpe?g|png|webp|gif|svg|avif)$/i.test(thing) && PICTURES.indexOf(thing) === -1) PICTURES.push(thing);
   } else if (thing && typeof thing === "object") {
     Object.keys(thing).forEach(function (k) { findPictures(thing[k]); });

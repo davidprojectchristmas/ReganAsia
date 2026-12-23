@@ -260,13 +260,14 @@ REGAN_DATA["japan"] = {
   // Listed from most to least likely to meet. For each picture: put a photo
   // (about 600px wide, .jpg or .webp) in the images/wildlife folder and write
   // its path here, e.g. image: "images/wildlife/mosquito.jpg". It is saved for
-  // offline use automatically. Until then, the emoji is shown.
+  // offline use automatically. Without a photo, the emoji is shown.
+  // credit: who took the photo, when its licence says to name them.
   // accept: the reply if she accepts the friend request.
   wildlife: [
     {
       name: "Asian giant hornet",
       emoji: "🐝",
-      image: "",
+      image: "images/wildlife/asian-giant-hornet.webp",
       where: "Woods, parks and hiking trails, more in summer and autumn.",
       whatToDo: "Don’t swat it. Back away calmly. If you’ve disturbed a nest, cover your head and get at least 20 metres away. Don’t crouch down.",
       weakness: "Distance, and it’s less interested in pale clothes. It goes for dark colours, dark hair and strong perfume, so wear a hat.",
@@ -276,7 +277,7 @@ REGAN_DATA["japan"] = {
     {
       name: "Giant centipede",
       emoji: "🐛",
-      image: "",
+      image: "images/wildlife/mukade.webp",
       where: "Damp places: old wooden houses, bathrooms and futons. It’s called a mukade.",
       whatToDo: "Don’t grab it. Trap it under a bowl or tell the staff, who will have seen one before.",
       weakness: "Hot water. It can’t cope with it at all.",
@@ -286,7 +287,7 @@ REGAN_DATA["japan"] = {
     {
       name: "Japanese macaque",
       emoji: "🐒",
-      image: "",
+      image: "images/wildlife/japanese-macaque.webp",
       where: "Mountains, hot springs and monkey parks.",
       whatToDo: "Keep about 2 metres away. Don’t stare, touch it or show any food. If it opens its mouth wide, look away and leave.",
       weakness: "Hot baths. It’s far too relaxed to bother you.",
@@ -296,7 +297,7 @@ REGAN_DATA["japan"] = {
     {
       name: "Asian black bear",
       emoji: "🐻",
-      image: "",
+      image: "images/wildlife/asian-black-bear.webp",
       where: "Mountains and forests, and sometimes the edge of towns. There have been far more sightings in the last couple of years.",
       whatToDo: "Check local warnings and carry a bell. If you see one, stay calm and back away slowly while you watch it. **Never run.**",
       weakness: "Surprises. It wants to avoid you, so make noise and let it hear you coming.",
@@ -306,7 +307,7 @@ REGAN_DATA["japan"] = {
     {
       name: "Mamushi (pit viper)",
       emoji: "🐍",
-      image: "",
+      image: "images/wildlife/mamushi.webp",
       where: "Long grass, rice fields and streams.",
       whatToDo: "Step back and go around it. Stay on the path, and look before you sit down.",
       weakness: "Boots. It’s small and stays near the ground.",

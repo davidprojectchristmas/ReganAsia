@@ -263,13 +263,14 @@ REGAN_DATA["china"] = {
   // Listed from most to least likely to meet. For each picture: put a photo
   // (about 600px wide, .jpg or .webp) in the images/wildlife folder and write
   // its path here, e.g. image: "images/wildlife/mosquito.jpg". It is saved for
-  // offline use automatically. Until then, the emoji is shown.
+  // offline use automatically. Without a photo, the emoji is shown.
+  // credit: who took the photo, when its licence says to name them.
   // accept: the reply if she accepts the friend request.
   wildlife: [
     {
       name: "Mosquito",
       emoji: "🦟",
-      image: "",
+      image: "images/wildlife/mosquito.webp",
       where: "Mostly the south, such as Guangdong, Yunnan and Hainan, when it’s warm and wet.",
       whatToDo: "Use a strong DEET repellent (up to 50%), day and night, and put it on after sun cream. Wear long sleeves and sleep under a net.",
       weakness: "Wind. It’s a terrible flyer, so point a fan at yourself.",
@@ -279,7 +280,7 @@ REGAN_DATA["china"] = {
     {
       name: "Stray dog",
       emoji: "🐕",
-      image: "",
+      image: "images/wildlife/stray-dog.webp",
       where: "Villages and the edges of towns.",
       whatToDo: "Stand still, arms by your sides, and look away. Don’t run. When it settles, back away slowly.",
       weakness: "Boredom. If you don’t run, there’s nothing to chase.",
@@ -289,7 +290,7 @@ REGAN_DATA["china"] = {
     {
       name: "Tibetan macaque",
       emoji: "🐒",
-      image: "",
+      image: "images/wildlife/tibetan-macaque.webp",
       where: "Mountain steps, such as Mount Emei and Huangshan.",
       whatToDo: "Keep your hands empty and food zipped away in your backpack. Don’t touch, feed or tease it. Keep walking.",
       weakness: "Empty hands. If it can’t see a bag or a snack, you’re boring.",
@@ -299,7 +300,7 @@ REGAN_DATA["china"] = {
     {
       name: "Asian giant hornet",
       emoji: "🐝",
-      image: "",
+      image: "images/wildlife/asian-giant-hornet.webp",
       where: "Woods, parks and mountain paths, more in summer and autumn.",
       whatToDo: "Don’t swat it. Back away calmly. If you’ve disturbed a nest, cover your head and get at least 20 metres away. Don’t crouch down.",
       weakness: "Distance, and it’s less interested in pale clothes. It goes for dark colours, dark hair and strong perfume, so wear a hat.",
@@ -309,7 +310,7 @@ REGAN_DATA["china"] = {
     {
       name: "Chinese cobra",
       emoji: "🐍",
-      image: "",
+      image: "images/wildlife/chinese-cobra.webp",
       where: "Fields and woods in the south, near farms and streams.",
       whatToDo: "Stop, then back away slowly and give it a clear way out. Never try to move it.",
       weakness: "Shyness. Stamp your feet and use a torch, and it usually leaves first.",

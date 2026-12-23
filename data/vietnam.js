@@ -257,13 +257,14 @@ REGAN_DATA["vietnam"] = {
   // Listed from most to least likely to meet. For each picture: put a photo
   // (about 600px wide, .jpg or .webp) in the images/wildlife folder and write
   // its path here, e.g. image: "images/wildlife/mosquito.jpg". It is saved for
-  // offline use automatically. Until then, the emoji is shown.
+  // offline use automatically. Without a photo, the emoji is shown.
+  // credit: who took the photo, when its licence says to name them.
   // accept: the reply if she accepts the friend request.
   wildlife: [
     {
       name: "Mosquito",
       emoji: "🦟",
-      image: "",
+      image: "images/wildlife/mosquito.webp",
       where: "Everywhere, especially the Mekong Delta and in the rainy season.",
       whatToDo: "Use a strong DEET repellent (up to 50%), day and night, and put it on after sun cream. Wear long sleeves and sleep under a net.",
       weakness: "Wind. It’s a terrible flyer, so point a fan at yourself.",
@@ -273,7 +274,7 @@ REGAN_DATA["vietnam"] = {
     {
       name: "Stray dog",
       emoji: "🐕",
-      image: "",
+      image: "images/wildlife/stray-dog.webp",
       where: "Villages, beaches and side streets.",
       whatToDo: "Stand still, arms by your sides, and look away. Don’t run. When it settles, back away slowly.",
       weakness: "Boredom. If you don’t run, there’s nothing to chase.",
@@ -283,7 +284,7 @@ REGAN_DATA["vietnam"] = {
     {
       name: "Rove beetle",
       emoji: "🪲",
-      image: "",
+      image: "images/wildlife/rove-beetle.webp",
       where: "Bedrooms at night, near bright lights, mostly in the rainy season. It’s tiny, with orange and black stripes.",
       whatToDo: "**Don’t squash it.** The irritating stuff is inside it. Blow it off, or let it walk onto a piece of paper.",
       weakness: "Darkness. It comes for the light, so close the windows and curtains, and check your sheets and towel.",
@@ -293,7 +294,7 @@ REGAN_DATA["vietnam"] = {
     {
       name: "Many-banded krait",
       emoji: "🐍",
-      image: "",
+      image: "images/wildlife/many-banded-krait.webp",
       where: "Near water and rice fields, and only out at night. It has black and white stripes.",
       whatToDo: "Back away and leave it alone, even if it looks sleepy.",
       weakness: "Mosquito nets. Tuck yours in, don’t sleep on the floor, and use a torch at night.",
@@ -303,7 +304,7 @@ REGAN_DATA["vietnam"] = {
     {
       name: "Long-spined sea urchin",
       emoji: "🌊",
-      image: "",
+      image: "images/wildlife/sea-urchin.webp",
       where: "Rocks and coral, anywhere you might put your foot down while snorkelling.",
       whatToDo: "Float, don’t stand. Look before you put your feet down and wear water shoes.",
       weakness: "It can’t chase you. It can barely walk.",

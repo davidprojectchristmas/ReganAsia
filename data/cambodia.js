@@ -261,13 +261,14 @@ REGAN_DATA["cambodia"] = {
   // Listed from most to least likely to meet. For each picture: put a photo
   // (about 600px wide, .jpg or .webp) in the images/wildlife folder and write
   // its path here, e.g. image: "images/wildlife/mosquito.jpg". It is saved for
-  // offline use automatically. Until then, the emoji is shown.
+  // offline use automatically. Without a photo, the emoji is shown.
+  // credit: who took the photo, when its licence says to name them.
   // accept: the reply if she accepts the friend request.
   wildlife: [
     {
       name: "Mosquito",
       emoji: "🦟",
-      image: "",
+      image: "images/wildlife/mosquito.webp",
       where: "Everywhere, especially at Angkor around sunrise and sunset.",
       whatToDo: "Use a strong DEET repellent (up to 50%), day and night, and put it on after sun cream. Wear long sleeves and sleep under a net.",
       weakness: "Wind. It’s a terrible flyer, so point a fan at yourself.",
@@ -277,7 +278,7 @@ REGAN_DATA["cambodia"] = {
     {
       name: "Stray dog",
       emoji: "🐕",
-      image: "",
+      image: "images/wildlife/stray-dog.webp",
       where: "Beaches, side streets and temples.",
       whatToDo: "Stand still, arms by your sides, and look away. Don’t run. When it settles, back away slowly.",
       weakness: "Boredom. If you don’t run, there’s nothing to chase.",
@@ -287,7 +288,7 @@ REGAN_DATA["cambodia"] = {
     {
       name: "Long-tailed macaque",
       emoji: "🐒",
-      image: "",
+      image: "images/wildlife/long-tailed-macaque.webp",
       where: "Around the Angkor temples, waiting for a picnic.",
       whatToDo: "Hide food, drinks and plastic bags. Don’t stare or show your teeth, because it takes that as a threat. Walk away slowly.",
       weakness: "Being ignored. No snacks, no interest.",
@@ -297,7 +298,9 @@ REGAN_DATA["cambodia"] = {
     {
       name: "Indochinese spitting cobra",
       emoji: "🐍",
-      image: "",
+      image: "images/wildlife/spitting-cobra.webp",
+      credit: { by: "Tontanthailand", link: "https://commons.wikimedia.org/wiki/File:Naja-siamensis-indochinese-spitting-cobra-southwest-thailand.jpg",
+                licence: "CC BY-SA 4.0", licenceLink: "https://creativecommons.org/licenses/by-sa/4.0/" },
       where: "Fields, long grass and villages, mostly at night.",
       whatToDo: "Turn your face away and back off, because it can spit venom a couple of metres. Never try to move it.",
       weakness: "Glasses. Sunglasses or ordinary ones block most of the spit.",
@@ -307,7 +310,7 @@ REGAN_DATA["cambodia"] = {
     {
       name: "White-lipped pit viper",
       emoji: "🐍",
-      image: "",
+      image: "images/wildlife/white-lipped-pit-viper.webp",
       where: "Bushes, bamboo and low branches, mostly at night. It’s bright green.",
       whatToDo: "Step back and leave it be. Look before you put your hand on a branch or railing.",
       weakness: "A torch. It barely moves, so it’s easy to avoid once you’ve seen it.",

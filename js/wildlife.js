@@ -6,6 +6,13 @@
    ===================================================================== */
 
 (function () {
+  // "Photo: name, licence", needed for some of the photos
+  function creditLine(c) {
+    if (!c) return "";
+    return '<p class="friend-credit">Photo: <a href="' + txt(c.link) + '" target="_blank" rel="noopener">' + txt(c.by) + '</a>, ' +
+      '<a href="' + txt(c.licenceLink) + '" target="_blank" rel="noopener">' + txt(c.licence) + '</a> (cropped)</p>';
+  }
+
   self.drawWildlife = function (list) {
     return '<div class="friends">' + (list || []).map(function (a) {
       var photo = a.image
@@ -25,7 +32,7 @@
             '<div><dt>👀 If you meet it</dt><dd>' + txt(a.whatToDo) + '</dd></div>' +
             '<div class="friend-weak"><dt>💪 Its weakness</dt><dd>' + txt(a.weakness) + '</dd></div>' +
             '<div class="friend-hurt"><dt>🩹 If it gets you</dt><dd>' + txt(a.ifItGetsYou) + '</dd></div>' +
-          '</dl>' +
+          '</dl>' + creditLine(a.credit) +
         '</div></article>';
     }).join("") + '</div>';
   };
