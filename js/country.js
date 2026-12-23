@@ -72,35 +72,8 @@
     {
       key: "phrases",
       intro: "I wanted to include voice recordings of me saying these but time limited me.",
-      draw: function (d, data) {
-        var g = REGAN_DATA.general || {};
-        var html = '<div class="warning">⚠️ ' + txt(g.phraseWarning) + '</div><div class="phrases">';
-        (data.phrases || []).forEach(function (p, i) {
-          html +=
-            '<button class="phrase" type="button" data-phrase="' + i + '">' +
-              '<span class="en">' + txt(p.english) + '</span>' +
-              '<span class="local" lang="' + country.lang + '">' + txt(p.local) + '</span>' +
-              '<span class="sound">' + txt(p.sound) + '</span>' +
-            '</button>';
-        });
-        html += '</div>';
-        var b = data.bonusPhrase;
-        if (b) {
-          html +=
-            '<div class="bonus"><p class="bonus-label">Bonus round. Good luck figuring this one out!</p>' +
-              '<button class="phrase" type="button" data-phrase="bonus">' +
-                '<span class="local" lang="' + country.lang + '">' + txt(b.local) + '</span>' +
-                '<span class="sound">' + txt(b.sound) + '</span>' +
-              '</button>' +
-            '</div>';
-        }
-        // Extra notes: only shown if the data file has some
-        var notes = data.phraseNotes;
-        if (notes && notes.length) {
-          html += '<div class="phrase-notes"><h4>📝 Good to know</h4>' + textOrList(notes) + '</div>';
-        }
-        return html;
-      }
+      // This one has its own file: js/phrases.js
+      draw: function (d, data) { return drawPhrases(data, country); }
     },
     {
       key: "weather",

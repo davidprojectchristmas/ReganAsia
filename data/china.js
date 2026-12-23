@@ -163,23 +163,26 @@ REGAN_DATA["china"] = {
 
   /* 5. BEFRIENDING THE LOCALS (phrases) ------------------------------ */
   // english = what it means, local = in the local script, sound = how to say it
+  // note = a small extra line (optional), **two stars** = the part to stress
   phrases: [
-    { english: "Hi", local: "TODO", sound: "TODO" },
-    { english: "Bye", local: "TODO", sound: "TODO" },
-    { english: "Thank you", local: "TODO", sound: "TODO" },
-    { english: "Please", local: "TODO", sound: "TODO" },
-    { english: "One", local: "TODO", sound: "TODO" },
-    { english: "Two", local: "TODO", sound: "TODO" },
-    { english: "Three", local: "TODO", sound: "TODO" },
-    { english: "No", local: "TODO", sound: "TODO" },
-    { english: "Yes", local: "TODO", sound: "TODO" },
-    { english: "Help!", local: "TODO", sound: "TODO" },
-    { english: "I am Irish", local: "TODO", sound: "TODO" },
-    { english: "My name is Regan", local: "TODO", sound: "TODO" },
-    { english: "Water", local: "TODO", sound: "TODO" },
-    { english: "Sorry", local: "TODO", sound: "TODO" },
-    { english: "How much?", local: "TODO", sound: "TODO" },
-    { english: "Where is the toilet?", local: "TODO", sound: "TODO" }
+    { english: "Hi", local: "你好", sound: "Nee-how" },
+    { english: "Bye", local: "再见", sound: "Dzai-jyen" },
+    { english: "Thank you", local: "谢谢", sound: "Shyeah-shyeah" },
+    { english: "Please", local: "请", sound: "Cheeng" },
+    { english: "One", local: "一", sound: "Ee" },
+    { english: "Two", local: "二", sound: "Ar",
+      note: "Say lee-ang guh when ordering 2 of something" },
+    { english: "Three", local: "三", sound: "Sang" },
+    { english: "Yes", local: "对", sound: "D’way" },
+    { english: "No", local: "不是", sound: "Boo shee",
+      note: "Boo-yow = I don’t want" },
+    { english: "Help!", local: "救命", sound: "Jao ming" },
+    { english: "Water", local: "水", sound: "Shway" },
+    { english: "Sorry", local: "对不起", sound: "Doo-beh tsee" },
+    { english: "How much?", local: "多少钱", sound: "Door sh-ow chyen" },
+    { english: "Where is the toilet?", local: "洗手间在哪里", sound: "See show dyen zai nah-lee" },
+    { english: "I am Irish", local: "我是爱尔兰人", sound: "Woh shir eye-ehr-lan-jen" },
+    { english: "My name is Regan", local: "我叫 Regan", sound: "Woh t’y-ow" }
   ],
 
   // The bonus phrase: NO English is shown in the app, only these two lines.
@@ -187,15 +190,15 @@ REGAN_DATA["china"] = {
   //   "My hair is black", "Where can I buy a banana", "I love Liverpool",
   //   "I promise I am not racist", "It’s my birthday today",
   //   "Is that your real name?", "I’m confused"
-  // Note it here so you remember which one you picked: TODO
-  bonusPhrase: { local: "TODO", sound: "TODO" },
+  // Note it here so you remember which one you picked: Is that your real name?
+  bonusPhrase: { local: "那是你的真名吗", sound: "Nah shi needa jun-meeng mah" },
 
   // Extra notes, shown in a "Good to know" box under the phrases.
   // Add as many as you like: [ "First note", "Second note" ]
   // To hide the box, delete all the notes so only [] is left.
   phraseNotes: [
-    "TODO: A handy language note",
-    "TODO: Another one"
+    "Restaurants usually serve water hot - ask for “kwang-chwen shway” for bottled water",
+    "Again difficulties with R may mean you are Lee-gun"
   ],
 
   /* 6. I LOVE RAIN (weather) ---------------------------------------- */

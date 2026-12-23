@@ -190,23 +190,27 @@ REGAN_DATA["laos"] = {
 
   /* 5. BEFRIENDING THE LOCALS (phrases) ------------------------------ */
   // english = what it means, local = in the local script, sound = how to say it
+  // note = a small extra line (optional), **two stars** = the part to stress
   phrases: [
-    { english: "Hi", local: "TODO", sound: "TODO" },
-    { english: "Bye", local: "TODO", sound: "TODO" },
-    { english: "Thank you", local: "TODO", sound: "TODO" },
-    { english: "Please", local: "TODO", sound: "TODO" },
-    { english: "One", local: "TODO", sound: "TODO" },
-    { english: "Two", local: "TODO", sound: "TODO" },
-    { english: "Three", local: "TODO", sound: "TODO" },
-    { english: "No", local: "TODO", sound: "TODO" },
-    { english: "Yes", local: "TODO", sound: "TODO" },
-    { english: "Help!", local: "TODO", sound: "TODO" },
-    { english: "I am Irish", local: "TODO", sound: "TODO" },
-    { english: "My name is Regan", local: "TODO", sound: "TODO" },
-    { english: "Water", local: "TODO", sound: "TODO" },
-    { english: "Sorry", local: "TODO", sound: "TODO" },
-    { english: "How much?", local: "TODO", sound: "TODO" },
-    { english: "Where is the toilet?", local: "TODO", sound: "TODO" }
+    { english: "Hi", local: "ສະບາຍດີ", sound: "Sa-bye-**dee**" },
+    { english: "Bye", local: "ລາກ່ອນ", sound: "La-**gone**",
+      note: "can say Sa-bye-**dee** again\nor sohk-**dee** = good luck" },
+    { english: "Thank you", local: "ຂອບໃຈ", sound: "Cawp-**jai**",
+      note: "Cawp-jai **lai-lai** = thank you very much" },
+    { english: "Please", local: "ກະລຸນາ", sound: "Ga-loo-**naa**" },
+    { english: "One", local: "ໜຶ່ງ", sound: "Nung" },
+    { english: "Two", local: "ສອງ", sound: "Sawng" },
+    { english: "Three", local: "ສາມ", sound: "Saam" },
+    { english: "Yes", local: "ເຈົ້າ", sound: "Jao" },
+    { english: "No", local: "ບໍ່", sound: "Baw",
+      note: "baw-**ao** = I don’t want" },
+    { english: "Help!", local: "ຊ່ວຍແດ່", sound: "**Soo**-ay day" },
+    { english: "Water", local: "ນ້ຳດື່ມ", sound: "Naam-**dum**" },
+    { english: "Sorry", local: "ຂໍໂທດ", sound: "Caw-**tote**" },
+    { english: "How much?", local: "ເທົ່າໃດ", sound: "Tao-**dai**" },
+    { english: "Where is the toilet?", local: "ຫ້ອງນ້ຳຢູ່ໃສ", sound: "Hawng-**naam** yoo **sai**" },
+    { english: "I am Irish", local: "ຂ້ອຍເປັນຄົນໄອແລນ", sound: "Coy pen con ay-**lane**" },
+    { english: "My name is Regan", local: "ຂ້ອຍຊື່ ຣີແກນ", sound: "Coy-**sue** ree-**gan**" }
   ],
 
   // The bonus phrase: NO English is shown in the app, only these two lines.
@@ -214,15 +218,15 @@ REGAN_DATA["laos"] = {
   //   "My hair is black", "Where can I buy a banana", "I love Liverpool",
   //   "I promise I am not racist", "It’s my birthday today",
   //   "Is that your real name?", "I’m confused"
-  // Note it here so you remember which one you picked: TODO
-  bonusPhrase: { local: "TODO", sound: "TODO" },
+  // Note it here so you remember which one you picked: Where can I buy a banana
+  bonusPhrase: { local: "ຊື້ກ້ວຍໄດ້ຢູ່ໃສ", sound: "**Sue** goo-ay dai you **sai**" },
 
   // Extra notes, shown in a "Good to know" box under the phrases.
   // Add as many as you like: [ "First note", "Second note" ]
   // To hide the box, delete all the notes so only [] is left.
   phraseNotes: [
-    "TODO: A handy language note",
-    "TODO: Another one"
+    "Add Jao to end of sentence to be polite",
+    "Locals may say Lee-gan as no strong ‘r’ sound"
   ],
 
   /* 6. I LOVE RAIN (weather) ---------------------------------------- */

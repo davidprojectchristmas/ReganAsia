@@ -194,23 +194,25 @@ REGAN_DATA["thailand"] = {
 
   /* 5. BEFRIENDING THE LOCALS (phrases) ------------------------------ */
   // english = what it means, local = in the local script, sound = how to say it
+  // note = a small extra line (optional), **two stars** = the part to stress
   phrases: [
-    { english: "Hi", local: "TODO", sound: "TODO" },
-    { english: "Bye", local: "TODO", sound: "TODO" },
-    { english: "Thank you", local: "TODO", sound: "TODO" },
-    { english: "Please", local: "TODO", sound: "TODO" },
-    { english: "One", local: "TODO", sound: "TODO" },
-    { english: "Two", local: "TODO", sound: "TODO" },
-    { english: "Three", local: "TODO", sound: "TODO" },
-    { english: "No", local: "TODO", sound: "TODO" },
-    { english: "Yes", local: "TODO", sound: "TODO" },
-    { english: "Help!", local: "TODO", sound: "TODO" },
-    { english: "I am Irish", local: "TODO", sound: "TODO" },
-    { english: "My name is Regan", local: "TODO", sound: "TODO" },
-    { english: "Water", local: "TODO", sound: "TODO" },
-    { english: "Sorry", local: "TODO", sound: "TODO" },
-    { english: "How much?", local: "TODO", sound: "TODO" },
-    { english: "Where is the toilet?", local: "TODO", sound: "TODO" }
+    { english: "Hi", local: "สวัสดีค่ะ", sound: "Sawot-**dee** kha" },
+    { english: "Bye", local: "ลาก่อนค่ะ", sound: "Laa-**gon** kha",
+      note: "often say Sawot-**dee** kha again" },
+    { english: "Thank you", local: "ขอบคุณค่ะ", sound: "Cawp-**kun** kha" },
+    { english: "One", local: "หนึ่ง", sound: "Nung" },
+    { english: "Two", local: "สอง", sound: "Sawng" },
+    { english: "Three", local: "สาม", sound: "Saam" },
+    { english: "Yes", local: "ใช่ค่ะ", sound: "**Chai** kha" },
+    { english: "No", local: "ไม่ใช่ค่ะ", sound: "Mai-**chai** kha",
+      note: "That’s not right\nI don’t want = Mai-**ao** kha" },
+    { english: "Help!", local: "ช่วยด้วย", sound: "**Shoo**-i **Doo**-i" },
+    { english: "Water", local: "น้ำเปล่า", sound: "Nam-**plao**" },
+    { english: "Sorry", local: "ขอโทษค่ะ", sound: "Caw-**toe** kha" },
+    { english: "How much?", local: "เท่าไหร่คะ", sound: "Tao-**rye** kha?" },
+    { english: "Where is the toilet?", local: "ห้องน้ำอยู่ที่ไหนคะ", sound: "How-**nam** you-tin-**eye** kha?" },
+    { english: "I am Irish", local: "ฉันเป็นคนไอร์แลนด์ค่ะ", sound: "Chan-pen khun eye-**lan** kha" },
+    { english: "My name is Regan", local: "ฉันชื่อรีแกนค่ะ", sound: "Chan-choo ree-**gan** kha" }
   ],
 
   // The bonus phrase: NO English is shown in the app, only these two lines.
@@ -218,14 +220,14 @@ REGAN_DATA["thailand"] = {
   //   "My hair is black", "Where can I buy a banana", "I love Liverpool",
   //   "I promise I am not racist", "It’s my birthday today",
   //   "Is that your real name?", "I’m confused"
-  // Note it here so you remember which one you picked: TODO
-  bonusPhrase: { local: "TODO", sound: "TODO" },
+  // Note it here so you remember which one you picked: It’s my birthday today
+  bonusPhrase: { local: "วันนี้เป็นวันเกิดของฉันค่ะ", sound: "Wan-**nee** pen wan-**gert** kawn-**chan** kha" },
 
   // Extra notes, shown in a "Good to know" box under the phrases.
   // Add as many as you like: [ "First note", "Second note" ]
   // To hide the box, delete all the notes so only [] is left.
   phraseNotes: [
-    "Women say “kha” at the end of sentences to be polite."
+    "In Thai, women finish sentences with “kha” to be polite"
   ],
 
   /* 6. I LOVE RAIN (weather) ---------------------------------------- */
