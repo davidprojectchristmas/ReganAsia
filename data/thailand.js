@@ -231,17 +231,41 @@ REGAN_DATA["thailand"] = {
   ],
 
   /* 6. I LOVE RAIN (weather) ---------------------------------------- */
+  // months: the note also picks the sky (words like "rain", "storm" or "snow").
+  // areas: one line per area. "temps" is the average for Feb, Mar, Apr, May
+  // and Jun, and "map" is that area's name in js/weather-shapes.js.
+  // disasters: words like "flood" or "earthquake" pick the drawing.
   weather: {
-    summary: "TODO: What the weather is like from February to June, in a sentence or two",
     months: [
-      { month: "February", temp: "TODO: e.g. 22–32°C", note: "TODO: e.g. Dry and sunny" },
-      { month: "March",    temp: "TODO", note: "TODO" },
-      { month: "April",    temp: "TODO", note: "TODO" },
-      { month: "May",      temp: "TODO", note: "TODO" },
-      { month: "June",     temp: "TODO", note: "TODO" }
+      { month: "February", note: "Hot and dry" },
+      { month: "March", note: "Hot and dry" },
+      { month: "April", note: "Hottest month, thunderstorms" },
+      { month: "May", note: "Hot, rainy season starts" },
+      { month: "June", note: "Hot, humid, rain" }
+    ],
+    areas: [
+      { name: "North", map: "north", temps: [26, 28, 30, 30, 29],
+        places: "Chiang Mai, Chiang Rai, Pai" },
+      { name: "Northeast", map: "northeast", temps: [26, 29, 30, 30, 29],
+        places: "Udon Thani, Khon Kaen" },
+      { name: "Central", map: "central", temps: [28, 30, 31, 31, 30],
+        places: "Ayutthaya, Kanchanaburi" },
+      { name: "Bangkok", map: "bangkok", temps: [29, 30, 31, 31, 30],
+        places: "" },
+      { name: "East", map: "east", temps: [28, 29, 30, 30, 29],
+        places: "Pattaya, Koh Chang" },
+      { name: "South, west coast", map: "southwest", temps: [29, 29, 29, 29, 28],
+        places: "Phuket, Krabi" },
+      { name: "South, east coast", map: "southeast", temps: [27, 28, 29, 29, 29],
+        places: "Koh Samui, Koh Phangan, Koh Tao" }
     ],
     disasters: [
-      "TODO: Natural disaster to watch out for (and when)"
+      "Extreme heat",
+      "Toxic smoke from forest fires",
+      "Summer storms",
+      "Floods and landslides",
+      "Earthquakes",
+      "Tsunamis"
     ]
   },
 

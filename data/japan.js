@@ -205,17 +205,21 @@ REGAN_DATA["japan"] = {
   phraseNotes: [],
 
   /* 6. I LOVE RAIN (weather) ---------------------------------------- */
+  // months: the note also picks the sky (words like "rain", "storm" or "snow").
+  // areas: one line per area. "temps" is the average for Feb, Mar, Apr, May
+  // and Jun, and "map" is that area's name in js/weather-shapes.js.
+  // disasters: words like "flood" or "earthquake" pick the drawing.
   weather: {
-    summary: "TODO: What the weather is like from February to June, in a sentence or two",
     months: [
-      { month: "February", temp: "TODO: e.g. 22–32°C", note: "TODO: e.g. Dry and sunny" },
-      { month: "March",    temp: "TODO", note: "TODO" },
-      { month: "April",    temp: "TODO", note: "TODO" },
-      { month: "May",      temp: "TODO", note: "TODO" },
-      { month: "June",     temp: "TODO", note: "TODO" }
+      { month: "February", note: "TODO: e.g. Hot and dry" },
+      { month: "March", note: "TODO" },
+      { month: "April", note: "TODO" },
+      { month: "May", note: "TODO" },
+      { month: "June", note: "TODO" }
     ],
+    areas: [],
     disasters: [
-      "TODO: Natural disaster to watch out for (and when)"
+      "TODO: Natural disaster to watch out for"
     ]
   },
 
