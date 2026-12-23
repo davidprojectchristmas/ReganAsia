@@ -237,7 +237,7 @@ REGAN_DATA["laos"] = {
   // disasters: words like "flood" or "earthquake" pick the drawing.
   weather: {
     months: [
-      { month: "February", note: "Hot and dry" },
+      { month: "February", note: "Hot days, cold nights, dry" },
       { month: "March", note: "Hot and dry" },
       { month: "April", note: "Hottest month, thunderstorms" },
       { month: "May", note: "Hot, rainy season starts" },
