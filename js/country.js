@@ -84,62 +84,20 @@
     {
       key: "wildlife",
       intro: "These are no bueno.",
-      draw: function (list) {
-        return (list || []).map(function (a, i) {
-          return (
-            '<div class="animal">' +
-              '<img src="' + attr(a.image || "images/placeholder.svg") + '" alt="">' +
-              '<div class="animal-body">' +
-                '<h4 class="animal-name"><span class="rank">' + (i + 1) + '</span>' + txt(a.name) + '</h4>' +
-                '<dl>' +
-                  '<dt>If you meet it</dt><dd>' + txt(a.whatToDo) + '</dd>' +
-                  '<dt>Its weakness</dt><dd>' + txt(a.weakness) + '</dd>' +
-                '</dl>' +
-              '</div>' +
-            '</div>'
-          );
-        }).join("");
-      }
+      // This one has its own file: js/wildlife.js
+      draw: function (list) { return drawWildlife(list); }
     },
     {
       key: "woman",
       intro: "I think the title says it all really. I want to clearly state that these are not my beliefs and I do not control the rules and norms of these Asian countries. It's just better to be prepared than not to be.",
-      draw: function (d) {
-        var w = d.wps || {};
-        var hasRank = typeof w.rank === "number";
-        var hasScore = typeof w.score === "number";
-        var rank = hasRank
-          ? '#' + w.rank + ' <small>of ' + (w.outOf || 177) + ' countries</small>'
-          : txt(w.rank);
-        var meter = hasScore
-          ? '<div class="meter"><span style="width:' + Math.max(0, Math.min(1, w.score)) * 100 + '%"></span></div>'
-          : '';
-        return (
-          '<h4>👚 Additional challenges/benefits of being a woman here</h4>' + textOrList(d.expectations) +
-          '<div class="wps">' +
-            '<p class="wps-label">Women, Peace & Security Index ' + (w.edition && !/^TODO/.test(w.edition) ? txt(w.edition) : '') + '</p>' +
-            '<div class="wps-rank">' + rank + '</div>' +
-            meter +
-            '<p class="wps-score">Score: ' + (hasScore ? w.score.toFixed(3) + ' out of 1 (higher is better)' : txt(w.score)) + '</p>' +
-          '</div>'
-        );
-      }
+      // This one has its own file: js/woman.js
+      draw: function (d) { return drawWoman(d, country); }
     },
     {
       key: "tshirt",
       intro: "You can go here or not. I thought it sounded cool. Do your own research though just in case.",
-      draw: function (d) {
-        return (
-          '<div class="tshirt" aria-hidden="true">' +
-            '<svg viewBox="0 0 200 190"><path d="M62 14 L82 8 Q100 26 118 8 L138 14 L190 46 L168 86 L148 74 L148 184 L52 184 L52 74 L32 86 L10 46 Z" fill="var(--accent)" stroke="rgba(0,0,0,.25)" stroke-width="2"/></svg>' +
-            '<div class="tshirt-print">' + txt(d.name) + '</div>' +
-          '</div>' +
-          (d.image ? '<img class="spot-img" src="' + attr(d.image) + '" alt="">' : '') +
-          '<h4>📍 Where</h4>' + textOrList(d.where) +
-          '<h4>✨ Why it’s so cool</h4>' + textOrList(d.why) +
-          '<h4>🤫 Insider tip</h4>' + textOrList(d.tip)
-        );
-      }
+      // This one has its own file: js/tshirt.js
+      draw: function (d) { return drawTshirt(d); }
     }
   ];
 

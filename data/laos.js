@@ -274,67 +274,120 @@ REGAN_DATA["laos"] = {
   },
 
   /* 7. LOOKS LIKE FRIEND, MIGHT NOT BE (wildlife) -------------------- */
-  // For each picture: put a photo (about 600px wide, .jpg or .webp) in the
-  // images/wildlife folder and write its path here,
-  // e.g. "images/wildlife/laos-cobra.jpg". It is saved for offline use
-  // automatically.
+  // Listed from most to least likely to meet. For each picture: put a photo
+  // (about 600px wide, .jpg or .webp) in the images/wildlife folder and write
+  // its path here, e.g. image: "images/wildlife/mosquito.jpg". It is saved for
+  // offline use automatically. Without a photo, the emoji is shown.
+  // credit: who took the photo, when its licence says to name them.
+  // accept: the reply if she accepts the friend request.
   wildlife: [
     {
-      name: "TODO: Animal 1",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Mosquito",
+      emoji: "🦟",
+      image: "images/wildlife/mosquito.webp",
+      where: "Everywhere, especially by the Mekong and in the rainy season.",
+      whatToDo: "Use a strong DEET repellent (up to 50%), day and night, and put it on after sun cream. Wear long sleeves and sleep under a net.",
+      weakness: "Wind. It’s a terrible flyer, so point a fan at yourself.",
+      ifItGetsYou: "Try not to scratch. If you get a fever, a bad headache or aching joints, see a doctor. Take paracetamol, **not ibuprofen or aspirin**, until they rule out dengue.",
+      accept: "It already followed you. It’s behind you now."
     },
     {
-      name: "TODO: Animal 2",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Stray dog",
+      emoji: "🐕",
+      image: "images/wildlife/stray-dog.webp",
+      where: "Villages, temples and guesthouse steps, often at night.",
+      whatToDo: "Stand still, arms by your sides, and look away. Don’t run. When it settles, back away slowly.",
+      weakness: "Boredom. If you don’t run, there’s nothing to chase.",
+      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t wait until it’s convenient.",
+      accept: "Look but don’t pet. Yes, even that one."
     },
     {
-      name: "TODO: Animal 3",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Malayan pit viper",
+      emoji: "🐍",
+      image: "images/wildlife/malayan-pit-viper.webp",
+      credit: { by: "Gerard Chartier", link: "https://commons.wikimedia.org/wiki/File:Calloselasma_rhodostoma_102037313.jpg",
+                licence: "CC BY 4.0", licenceLink: "https://creativecommons.org/licenses/by/4.0/" },
+      where: "Dead leaves on forest paths and in plantations. It’s very well hidden and doesn’t move when you get close.",
+      whatToDo: "Stop and step back the way you came. Stay on clear paths, and watch where you put your feet and hands.",
+      weakness: "Shoes and a torch. Wear closed shoes in the forest, never flip-flops.",
+      ifItGetsYou: "Call 1195, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it.",
+      accept: "You were about to stand on it, weren’t you?"
     },
     {
-      name: "TODO: Animal 4",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Giant centipede",
+      emoji: "🐛",
+      image: "images/wildlife/giant-centipede.webp",
+      where: "Damp, dark places: under logs, in bathrooms and inside shoes.",
+      whatToDo: "Don’t pick it up or flick it with your hand. Let it leave, or trap it under a bowl.",
+      weakness: "Your shoes. Shake them out every morning, before your foot finds it first.",
+      ifItGetsYou: "Wash it with soap and water. Hot (not scalding) water or an ice pack both help, and so do painkillers. See a doctor if you feel unwell or it gets worse.",
+      accept: "So many legs. All of them running at you."
     },
     {
-      name: "TODO: Animal 5",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Asian forest scorpion",
+      emoji: "🦂",
+      image: "images/wildlife/asian-forest-scorpion.webp",
+      where: "Forest floors, under rocks and in woodpiles, mostly at night.",
+      whatToDo: "Leave it alone and step away. Don’t lift rocks or logs with bare hands.",
+      weakness: "UV light. It glows bright blue-green under one, so it’s awful at hide and seek.",
+      ifItGetsYou: "It usually feels like a bad bee sting. Wash it, cool it and take a painkiller. See a doctor if you feel unwell.",
+      accept: "It gives very firm handshakes."
     }
   ],
 
   /* 8. BEING A WOMAN ------------------------------------------------- */
   woman: {
+    // How women are seen here
     views: [
-      "TODO: How women are generally seen and treated"
+      "In many Lao families the youngest daughter stays with her parents and inherits the family home.",
+      "Women run most of the markets, but far fewer hold power in villages and politics.",
+      "People are gentle and a bit shy. Loud or flirty behaviour can embarrass them."
     ],
-    expectations: [
-      "TODO: Clothing or things women are expected to do"
+    // What to wear: these hang on the washing line. Start each with an emoji.
+    wear: [
+      "👗 A sinh, the woven skirt that Lao women wear every day. You’re welcome to wear one too",
+      "👚 Shoulders and chest covered in towns and temples",
+      "🩱 A sarong to walk around in at Kuang Si waterfall",
+      "🥿 Shoes that slip off easily"
     ],
-    // Women, Peace and Security (WPS) Index. Use numbers without quotes,
-    // e.g.  rank: 52,  score: 0.712
-    wps: {
-      rank: "TODO",
-      score: "TODO",
-      outOf: 177,
-      edition: "TODO: e.g. 2023/24"
-    }
+    challenges: [
+      "Women can’t touch monks or hand them things, including at the morning alms giving.",
+      "Streets get very dark and quiet early. Get a lift home rather than walking alone.",
+      "Watch your drink in Vang Vieng and Vientiane, and avoid free or homemade spirits.",
+      "Pads are sold everywhere, but tampons can be hard to find outside the cities. Bring plenty."
+    ],
+    benefits: [
+      "Street hassle is rare, and people mostly leave you alone.",
+      "Buying a handwoven sinh supports the women who made it, and it gets you lots of smiles.",
+      "Family guesthouses are often run by a woman who will look out for you."
+    ],
+    // Women, Peace and Security (WPS) Index, from Georgetown University.
+    // Numbers without quotes.
+    wps: { rank: 83, score: 0.698, outOf: 181, edition: "2025/26" }
   },
 
   /* 9. PUT THAT ON A TSHIRT (hidden gem) ----------------------------- */
+  // slogan: the words on the T-shirt. print: the drawing (see js/tshirt.js).
+  // image: a photo of the spot, if you add one, e.g. "images/spots/laos.jpg"
   tshirt: {
-    name: "TODO: Name of the hidden spot",
-    where: "TODO: Where it is / how to get there",
-    why: "TODO: Why it’s so cool",
-    tip: "TODO: A little insider tip",
-    image: "images/placeholder.svg"
+    name: "Laos Buffalo Dairy",
+    place: "Near Luang Prabang",
+    slogan: "Udderly brilliant",
+    print: "buffalo",
+    image: "",
+    goodFor: ["🐃 Animals", "🍦 Ice cream"],
+    why: [
+      "A small farm where you can feed, wash and walk water buffalo, and meet the calves.",
+      "It rents buffalo from local farmers, looks after their health, and gives them back in better shape. So visiting helps the village too.",
+      "They turn the milk into cheese and ice cream, in flavours like lemongrass and coconut. You know what to do."
+    ],
+    where: "On the road to Kuang Si waterfall, 23 km from Luang Prabang. Any tuk-tuk going to the falls can stop here.",
+    open: "Daytime. Message them for tour times",
+    price: "About 220,000 kip for the short tour",
+    tips: [
+      "Do it on the same day as Kuang Si. There’s a rescue centre for bears beside the waterfall, so that’s two lots of animals in one day.",
+      "Wear shoes that can get muddy, and leave room for ice cream."
+    ],
+    checked: "December 2026"
   }
 };

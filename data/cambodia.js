@@ -258,67 +258,120 @@ REGAN_DATA["cambodia"] = {
   },
 
   /* 7. LOOKS LIKE FRIEND, MIGHT NOT BE (wildlife) -------------------- */
-  // For each picture: put a photo (about 600px wide, .jpg or .webp) in the
-  // images/wildlife folder and write its path here,
-  // e.g. "images/wildlife/cambodia-cobra.jpg". It is saved for offline use
-  // automatically.
+  // Listed from most to least likely to meet. For each picture: put a photo
+  // (about 600px wide, .jpg or .webp) in the images/wildlife folder and write
+  // its path here, e.g. image: "images/wildlife/mosquito.jpg". It is saved for
+  // offline use automatically. Without a photo, the emoji is shown.
+  // credit: who took the photo, when its licence says to name them.
+  // accept: the reply if she accepts the friend request.
   wildlife: [
     {
-      name: "TODO: Animal 1",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Mosquito",
+      emoji: "🦟",
+      image: "images/wildlife/mosquito.webp",
+      where: "Everywhere, especially at Angkor around sunrise and sunset.",
+      whatToDo: "Use a strong DEET repellent (up to 50%), day and night, and put it on after sun cream. Wear long sleeves and sleep under a net.",
+      weakness: "Wind. It’s a terrible flyer, so point a fan at yourself.",
+      ifItGetsYou: "Try not to scratch. If you get a fever, a bad headache or aching joints, see a doctor. Take paracetamol, **not ibuprofen or aspirin**, until they rule out dengue.",
+      accept: "It would like to have you for dinner."
     },
     {
-      name: "TODO: Animal 2",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Stray dog",
+      emoji: "🐕",
+      image: "images/wildlife/stray-dog.webp",
+      where: "Beaches, side streets and temples.",
+      whatToDo: "Stand still, arms by your sides, and look away. Don’t run. When it settles, back away slowly.",
+      weakness: "Boredom. If you don’t run, there’s nothing to chase.",
+      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t wait until it’s convenient.",
+      accept: "Look but don’t pet. Yes, even that one."
     },
     {
-      name: "TODO: Animal 3",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Long-tailed macaque",
+      emoji: "🐒",
+      image: "images/wildlife/long-tailed-macaque.webp",
+      where: "Around the Angkor temples, waiting for a picnic.",
+      whatToDo: "Hide food, drinks and plastic bags. Don’t stare or show your teeth, because it takes that as a threat. Walk away slowly.",
+      weakness: "Being ignored. No snacks, no interest.",
+      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t wait until it’s convenient.",
+      accept: "Your sunglasses are his sunglasses now."
     },
     {
-      name: "TODO: Animal 4",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Indochinese spitting cobra",
+      emoji: "🐍",
+      image: "images/wildlife/spitting-cobra.webp",
+      credit: { by: "Tontanthailand", link: "https://commons.wikimedia.org/wiki/File:Naja-siamensis-indochinese-spitting-cobra-southwest-thailand.jpg",
+                licence: "CC BY-SA 4.0", licenceLink: "https://creativecommons.org/licenses/by-sa/4.0/" },
+      where: "Fields, long grass and villages, mostly at night.",
+      whatToDo: "Turn your face away and back off, because it can spit venom a couple of metres. Never try to move it.",
+      weakness: "Glasses. Sunglasses or ordinary ones block most of the spit.",
+      ifItGetsYou: "**In your eyes:** rinse them with lots of water straight away, keep going, and get to a hospital.\n**If it bites:** Call 119, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it.",
+      accept: "It will spit in your face. Literally."
     },
     {
-      name: "TODO: Animal 5",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "White-lipped pit viper",
+      emoji: "🐍",
+      image: "images/wildlife/white-lipped-pit-viper.webp",
+      where: "Bushes, bamboo and low branches, mostly at night. It’s bright green.",
+      whatToDo: "Step back and leave it be. Look before you put your hand on a branch or railing.",
+      weakness: "A torch. It barely moves, so it’s easy to avoid once you’ve seen it.",
+      ifItGetsYou: "Call 119, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it.",
+      accept: "Gorgeous colour. Terrible personality."
     }
   ],
 
   /* 8. BEING A WOMAN ------------------------------------------------- */
   woman: {
+    // How women are seen here
     views: [
-      "TODO: How women are generally seen and treated"
+      "Girls used to be taught the Chbab Srey, an old poem telling women to be quiet, modest and obedient. Its ideas are still around, but younger people in cities are leaving them behind.",
+      "Women run most of the market stalls and small shops, and often look after the family’s money.",
+      "People may ask if you’re married or have children. They’re being friendly, not rude."
     ],
-    expectations: [
-      "TODO: Clothing or things women are expected to do"
+    // What to wear: these hang on the washing line. Start each with an emoji.
+    wear: [
+      "🧣 Shoulders and knees covered at Angkor, or you can be turned away",
+      "👖 Light, loose trousers for the heat",
+      "👕 A T-shirt and shorts to swim where locals swim",
+      "👙 Bikinis on tourist beaches only"
     ],
-    // Women, Peace and Security (WPS) Index. Use numbers without quotes,
-    // e.g.  rank: 52,  score: 0.712
-    wps: {
-      rank: "TODO",
-      score: "TODO",
-      outOf: 177,
-      edition: "TODO: e.g. 2023/24"
-    }
+    challenges: [
+      "Women can’t touch monks or hand them things.",
+      "Phones and bags get snatched by people on motorbikes. Wear your bag across your front, away from the road.",
+      "Watch your drink in Siem Reap and Sihanoukville, and use Grab or PassApp at night.",
+      "Pads are sold everywhere, but tampons can be hard to find outside the cities. Bring plenty."
+    ],
+    benefits: [
+      "Siem Reap is full of other people travelling alone.",
+      "There are lots of cafés and craft shops run by and for Cambodian women, and they’re great.",
+      "People are very protective of guests, so ask a shop or hotel if you need help."
+    ],
+    // Women, Peace and Security (WPS) Index, from Georgetown University.
+    // Numbers without quotes.
+    wps: { rank: 104, score: 0.667, outOf: 181, edition: "2025/26" }
   },
 
   /* 9. PUT THAT ON A TSHIRT (hidden gem) ----------------------------- */
+  // slogan: the words on the T-shirt. print: the drawing (see js/tshirt.js).
+  // image: a photo of the spot, if you add one, e.g. "images/spots/cambodia.jpg"
   tshirt: {
-    name: "TODO: Name of the hidden spot",
-    where: "TODO: Where it is / how to get there",
-    why: "TODO: Why it’s so cool",
-    tip: "TODO: A little insider tip",
-    image: "images/placeholder.svg"
+    name: "The Ta Prohm Dinosaur",
+    place: "Angkor, Siem Reap",
+    slogan: "Clever girl",
+    print: "dinosaur",
+    image: "",
+    goodFor: ["🎬 Films", "🏛️ History", "🦕 Animals (sort of)"],
+    why: [
+      "Carved into an 800-year-old temple is a tiny animal that looks exactly like a stegosaurus. Nobody can fully explain it.",
+      "It’s probably a rhino or a boar in front of some leaves. But look at it.",
+      "It’s the same temple used in Tomb Raider, with giant tree roots pouring over the walls. Most people walk straight past the dinosaur."
+    ],
+    where: "Ta Prohm temple, a short tuk-tuk ride from Angkor Wat. It’s in a doorway called Gopura III, east of the middle, in a column of little round carvings.",
+    open: "Daytime. Go early, before the tour groups",
+    price: "Included in the Angkor pass: $37 for 1 day, $62 for 3 days",
+    tips: [
+      "It’s only about 30 cm wide, so save a photo of it or ask any guard for “the dinosaur”.",
+      "Buy your pass from Angkor Enterprise (the official seller), and cover your shoulders and knees."
+    ],
+    checked: "December 2026"
   }
 };

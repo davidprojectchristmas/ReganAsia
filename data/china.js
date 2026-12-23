@@ -260,67 +260,118 @@ REGAN_DATA["china"] = {
   },
 
   /* 7. LOOKS LIKE FRIEND, MIGHT NOT BE (wildlife) -------------------- */
-  // For each picture: put a photo (about 600px wide, .jpg or .webp) in the
-  // images/wildlife folder and write its path here,
-  // e.g. "images/wildlife/china-cobra.jpg". It is saved for offline use
-  // automatically.
+  // Listed from most to least likely to meet. For each picture: put a photo
+  // (about 600px wide, .jpg or .webp) in the images/wildlife folder and write
+  // its path here, e.g. image: "images/wildlife/mosquito.jpg". It is saved for
+  // offline use automatically. Without a photo, the emoji is shown.
+  // credit: who took the photo, when its licence says to name them.
+  // accept: the reply if she accepts the friend request.
   wildlife: [
     {
-      name: "TODO: Animal 1",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Mosquito",
+      emoji: "🦟",
+      image: "images/wildlife/mosquito.webp",
+      where: "Mostly the south, such as Guangdong, Yunnan and Hainan, when it’s warm and wet.",
+      whatToDo: "Use a strong DEET repellent (up to 50%), day and night, and put it on after sun cream. Wear long sleeves and sleep under a net.",
+      weakness: "Wind. It’s a terrible flyer, so point a fan at yourself.",
+      ifItGetsYou: "Try not to scratch. If you get a fever, a bad headache or aching joints, see a doctor. Take paracetamol, **not ibuprofen or aspirin**, until they rule out dengue.",
+      accept: "It came all the way from Thailand to see you."
     },
     {
-      name: "TODO: Animal 2",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Stray dog",
+      emoji: "🐕",
+      image: "images/wildlife/stray-dog.webp",
+      where: "Villages and the edges of towns.",
+      whatToDo: "Stand still, arms by your sides, and look away. Don’t run. When it settles, back away slowly.",
+      weakness: "Boredom. If you don’t run, there’s nothing to chase.",
+      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t wait until it’s convenient.",
+      accept: "Look but don’t pet. Yes, even that one."
     },
     {
-      name: "TODO: Animal 3",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Tibetan macaque",
+      emoji: "🐒",
+      image: "images/wildlife/tibetan-macaque.webp",
+      where: "Mountain steps, such as Mount Emei and Huangshan.",
+      whatToDo: "Keep your hands empty and food zipped away in your backpack. Don’t touch, feed or tease it. Keep walking.",
+      weakness: "Empty hands. If it can’t see a bag or a snack, you’re boring.",
+      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t wait until it’s convenient.",
+      accept: "He’s a big lad and he wants your crisps."
     },
     {
-      name: "TODO: Animal 4",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Asian giant hornet",
+      emoji: "🐝",
+      image: "images/wildlife/asian-giant-hornet.webp",
+      where: "Woods, parks and mountain paths, more in summer and autumn.",
+      whatToDo: "Don’t swat it. Back away calmly. If you’ve disturbed a nest, cover your head and get at least 20 metres away. Don’t crouch down.",
+      weakness: "Distance, and it’s less interested in pale clothes. It goes for dark colours, dark hair and strong perfume, so wear a hat.",
+      ifItGetsYou: "Go inside or get well away, then wash the sting and cool it down. If your face swells, you feel faint or it’s hard to breathe, **call 120**.",
+      accept: "It’s the size of your thumb. Think about that."
     },
     {
-      name: "TODO: Animal 5",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Chinese cobra",
+      emoji: "🐍",
+      image: "images/wildlife/chinese-cobra.webp",
+      where: "Fields and woods in the south, near farms and streams.",
+      whatToDo: "Stop, then back away slowly and give it a clear way out. Never try to move it.",
+      weakness: "Shyness. Stamp your feet and use a torch, and it usually leaves first.",
+      ifItGetsYou: "Call 120, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it.",
+      accept: "The hood is not a fashion choice."
     }
   ],
 
   /* 8. BEING A WOMAN ------------------------------------------------- */
   woman: {
+    // How women are seen here
     views: [
-      "TODO: How women are generally seen and treated"
+      "A famous Chinese saying is that “women hold up half the sky”, and most women work.",
+      "There’s still a lot of pressure to get married young. Unmarried women over about 27 are rudely called “leftover women”.",
+      "You may get stared at or asked for a photo, mostly outside big cities. It’s curiosity, and you can say no."
     ],
-    expectations: [
-      "TODO: Clothing or things women are expected to do"
+    // What to wear: these hang on the washing line. Start each with an emoji.
+    wear: [
+      "👖 Wear more or less what you’d wear at home",
+      "👚 Shorts and short skirts are fine, but low-cut tops get looks",
+      "🧣 Shoulders and knees covered in temples",
+      "🧻 Tissues in your pocket, because toilets often have none"
     ],
-    // Women, Peace and Security (WPS) Index. Use numbers without quotes,
-    // e.g.  rank: 52,  score: 0.712
-    wps: {
-      rank: "TODO",
-      score: "TODO",
-      outOf: 177,
-      edition: "TODO: e.g. 2023/24"
-    }
+    challenges: [
+      "Many public toilets are the squat kind, with no toilet paper.",
+      "Tampons are hard to find, so bring enough for the whole stay. Pads are everywhere.",
+      "Don’t follow a stranger to a tea house or bar. It’s a common scam, and the bill is huge."
+    ],
+    benefits: [
+      "Many solo travellers say it’s one of the places they feel safest walking at night.",
+      "Shenzhen’s metro has pink “women first” carriages at each end of the train.",
+      "On 8 March many women get half the day off work, and shops run offers for women."
+    ],
+    // Women, Peace and Security (WPS) Index, from Georgetown University.
+    // Numbers without quotes.
+    wps: { rank: 89, score: 0.685, outOf: 181, edition: "2025/26" }
   },
 
   /* 9. PUT THAT ON A TSHIRT (hidden gem) ----------------------------- */
+  // slogan: the words on the T-shirt. print: the drawing (see js/tshirt.js).
+  // image: a photo of the spot, if you add one, e.g. "images/spots/china.jpg"
   tshirt: {
-    name: "TODO: Name of the hidden spot",
-    where: "TODO: Where it is / how to get there",
-    why: "TODO: Why it’s so cool",
-    tip: "TODO: A little insider tip",
-    image: "images/placeholder.svg"
+    name: "Dafen Oil Painting Village",
+    place: "Shenzhen",
+    slogan: "I’d rather Van Gogh here",
+    print: "painting",
+    image: "",
+    goodFor: ["🎨 Art", "🎬 Films"],
+    why: [
+      "A whole neighbourhood of painters. Thousands of them work here, in tiny studios and even in the alleyways.",
+      "For years, a huge share of the world’s copies of Van Gogh and Monet were painted on these few streets.",
+      "There’s a lovely documentary about it, China’s Van Goghs, where one of the painters finally goes to see the real ones. Watch it first."
+    ],
+    where: "Shenzhen Metro Line 3 to Dafen, Exit A1, then walk for about 5 minutes.",
+    open: "Every day. Most studios are open by late morning",
+    price: "Free to walk around",
+    tips: [
+      "Some studios let you sit down and paint your own. Agree the price first.",
+      "Small paintings roll up nicely in a tube, and you’re nearly allowed to haggle. Do.",
+      "Shenzhen is right beside Hong Kong, if you’re passing through."
+    ],
+    checked: "December 2026"
   }
 };

@@ -6,7 +6,7 @@
    That's how Regan's phone knows there's something new to download.
    ===================================================================== */
 
-var VERSION = "regan-asia-v30";
+var VERSION = "regan-asia-v31";
 
 // Every file the app needs. If you add a new file (not a picture in a data
 // file, those are found automatically), add its name to this list.
@@ -31,6 +31,9 @@ var CORE_FILES = [
   "js/phrases.js",
   "js/weather-shapes.js",
   "js/weather.js",
+  "js/wildlife.js",
+  "js/woman.js",
+  "js/tshirt.js",
   "js/country.js",
   "js/request.js",
   "data/general.js",
@@ -79,6 +82,7 @@ try {
 
 function findPictures(thing) {
   if (typeof thing === "string") {
+    if (/^https?:/i.test(thing)) return;   // a link to a website, not one of our pictures
     if (/\.(jpe?g|png|webp|gif|svg|avif)$/i.test(thing) && PICTURES.indexOf(thing) === -1) PICTURES.push(thing);
   } else if (thing && typeof thing === "object") {
     Object.keys(thing).forEach(function (k) { findPictures(thing[k]); });

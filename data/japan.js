@@ -257,67 +257,118 @@ REGAN_DATA["japan"] = {
   },
 
   /* 7. LOOKS LIKE FRIEND, MIGHT NOT BE (wildlife) -------------------- */
-  // For each picture: put a photo (about 600px wide, .jpg or .webp) in the
-  // images/wildlife folder and write its path here,
-  // e.g. "images/wildlife/japan-cobra.jpg". It is saved for offline use
-  // automatically.
+  // Listed from most to least likely to meet. For each picture: put a photo
+  // (about 600px wide, .jpg or .webp) in the images/wildlife folder and write
+  // its path here, e.g. image: "images/wildlife/mosquito.jpg". It is saved for
+  // offline use automatically. Without a photo, the emoji is shown.
+  // credit: who took the photo, when its licence says to name them.
+  // accept: the reply if she accepts the friend request.
   wildlife: [
     {
-      name: "TODO: Animal 1",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Asian giant hornet",
+      emoji: "🐝",
+      image: "images/wildlife/asian-giant-hornet.webp",
+      where: "Woods, parks and hiking trails, more in summer and autumn.",
+      whatToDo: "Don’t swat it. Back away calmly. If you’ve disturbed a nest, cover your head and get at least 20 metres away. Don’t crouch down.",
+      weakness: "Distance, and it’s less interested in pale clothes. It goes for dark colours, dark hair and strong perfume, so wear a hat.",
+      ifItGetsYou: "Go inside or get well away, then wash the sting and cool it down. If your face swells, you feel faint or it’s hard to breathe, **call 119**.",
+      accept: "It’s the size of your thumb. Think about that."
     },
     {
-      name: "TODO: Animal 2",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Giant centipede",
+      emoji: "🐛",
+      image: "images/wildlife/mukade.webp",
+      where: "Damp places: old wooden houses, bathrooms and futons. It’s called a mukade.",
+      whatToDo: "Don’t grab it. Trap it under a bowl or tell the staff, who will have seen one before.",
+      weakness: "Hot water. It can’t cope with it at all.",
+      ifItGetsYou: "Wash it with soap and water. Hot (not scalding) water or an ice pack both help, and so do painkillers. See a doctor if you feel unwell or it gets worse.",
+      accept: "It just wants to share your futon."
     },
     {
-      name: "TODO: Animal 3",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Japanese macaque",
+      emoji: "🐒",
+      image: "images/wildlife/japanese-macaque.webp",
+      where: "Mountains, hot springs and monkey parks.",
+      whatToDo: "Keep about 2 metres away. Don’t stare, touch it or show any food. If it opens its mouth wide, look away and leave.",
+      weakness: "Hot baths. It’s far too relaxed to bother you.",
+      ifItGetsYou: "Wash it with soap and water for 15 minutes and see a doctor. Japan doesn’t have rabies, but a monkey bite still needs checking.",
+      accept: "Fine, he’s lovely. Still no."
     },
     {
-      name: "TODO: Animal 4",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Asian black bear",
+      emoji: "🐻",
+      image: "images/wildlife/asian-black-bear.webp",
+      where: "Mountains and forests, and sometimes the edge of towns. There have been far more sightings in the last couple of years.",
+      whatToDo: "Check local warnings and carry a bell. If you see one, stay calm and back away slowly while you watch it. **Never run.**",
+      weakness: "Surprises. It wants to avoid you, so make noise and let it hear you coming.",
+      ifItGetsYou: "If it charges and there’s nowhere to go, lie on your front and cover your head and neck with your hands. **Call 119** as soon as it’s gone.",
+      accept: "Looks the most like a friend. Is the least."
     },
     {
-      name: "TODO: Animal 5",
-      image: "images/placeholder.svg",
-      whatToDo: "TODO: What to do if you meet it",
-      weakness: "TODO: Its weakness / how to escape"
+      name: "Mamushi (pit viper)",
+      emoji: "🐍",
+      image: "images/wildlife/mamushi.webp",
+      where: "Long grass, rice fields and streams.",
+      whatToDo: "Step back and go around it. Stay on the path, and look before you sit down.",
+      weakness: "Boots. It’s small and stays near the ground.",
+      ifItGetsYou: "Call 119, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it.",
+      accept: "Small, brown and not a stick."
     }
   ],
 
   /* 8. BEING A WOMAN ------------------------------------------------- */
   woman: {
+    // How women are seen here
     views: [
-      "TODO: How women are generally seen and treated"
+      "Japan got its first female prime minister in October 2025, but women are still rare in top jobs.",
+      "Being quiet, neat and considerate is expected of everyone, and of women most of all.",
+      "Travelling and eating alone is so normal that restaurants have seats made for it."
     ],
-    expectations: [
-      "TODO: Clothing or things women are expected to do"
+    // What to wear: these hang on the washing line. Start each with an emoji.
+    wear: [
+      "👗 Neat and simple. Short skirts are fine, low-cut tops stand out",
+      "🧥 Something to cover your shoulders",
+      "♨️ Nothing at all in hot spring baths. They’re split into men and women",
+      "🧦 Clean socks without holes, because shoes come off a lot"
     ],
-    // Women, Peace and Security (WPS) Index. Use numbers without quotes,
-    // e.g.  rank: 52,  score: 0.712
-    wps: {
-      rank: "TODO",
-      score: "TODO",
-      outOf: 177,
-      edition: "TODO: e.g. 2023/24"
-    }
+    challenges: [
+      "Groping happens on packed trains. Use the women-only carriages at rush hour, marked in pink on the platform.",
+      "If it happens, shout “chikan!” (chee-kahn), and tell staff at the next station.",
+      "Women aren’t allowed to step into a professional sumo ring."
+    ],
+    benefits: [
+      "The highest safety score on your whole trip.",
+      "Many hotels and hostels have women-only floors, with better toiletries.",
+      "Pads are in every convenience store, and pharmacies usually have tampons."
+    ],
+    // Women, Peace and Security (WPS) Index, from Georgetown University.
+    // Numbers without quotes.
+    wps: { rank: 22, score: 0.866, outOf: 181, edition: "2025/26" }
   },
 
   /* 9. PUT THAT ON A TSHIRT (hidden gem) ----------------------------- */
+  // slogan: the words on the T-shirt. print: the drawing (see js/tshirt.js).
+  // image: a photo of the spot, if you add one, e.g. "images/spots/japan.jpg"
   tshirt: {
-    name: "TODO: Name of the hidden spot",
-    where: "TODO: Where it is / how to get there",
-    why: "TODO: Why it’s so cool",
-    tip: "TODO: A little insider tip",
-    image: "images/placeholder.svg"
+    name: "Otagi Nenbutsu-ji",
+    place: "Arashiyama, Kyoto",
+    slogan: "1,200 friends and counting",
+    print: "statue",
+    image: "",
+    goodFor: ["🗿 Art", "⛩️ History", "😂 Very funny"],
+    why: [
+      "A mossy temple on a hillside with 1,200 little stone statues, and every single one has a different face.",
+      "They were carved in the 1980s and 90s by ordinary people, most of whom had never carved anything before. So some are laughing, some are drinking, and some just look like your uncle.",
+      "Arashiyama’s bamboo forest is packed. This is just up the road, and far fewer people make it this far."
+    ],
+    where: "Bus 62, 72, 92 or 94 from Arashiyama to Otagi-dera-mae. It stops right outside.",
+    open: "9:00 to 16:15. Closed Wednesdays, unless it’s a public holiday",
+    price: "500 yen",
+    tips: [
+      "Get the bus up and walk back down. It’s downhill, along a beautiful old street, to the bamboo forest.",
+      "Try to find the statue that looks most like someone you know.",
+      "Bears have been seen around Arashiyama, so go in the daytime and check the signs."
+    ],
+    checked: "December 2026"
   }
 };

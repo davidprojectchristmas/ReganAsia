@@ -26,6 +26,9 @@ Once it's added to the iPhone Home Screen, it works with no internet.
 | `js/phrases.js` | Draws Befriending the Locals | Only to change the design |
 | `js/weather.js` | Draws I Love Rain | Only to change the design |
 | `js/weather-shapes.js` | The map outlines in I Love Rain | Never |
+| `js/wildlife.js` | Draws Looks Like Friend, Might Not Be | Only to change the design |
+| `js/woman.js` | Draws Being a Woman | Only to change the design |
+| `js/tshirt.js` | Draws Put That on a Tshirt | Only to change the design |
 | `css/style.css` | All the colours and styling, including each country's theme | Only to change the design |
 | `fonts/`, `images/icons/` | Fonts and the app icon | No |
 

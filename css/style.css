@@ -1364,103 +1364,112 @@ a.go-app:active { transform: scale(.92); }
   .sec-body .wx-signs li { gap: 5px; font-size: 17px; }
 }
 
-/* Wildlife cards */
-.animal {
-  margin-top: 16px;
-  border-radius: 16px;
-  overflow: hidden;
-  background: #f1ecdd;
+/* Looks Like Friend: every animal is a friend request */
+.friends { display: grid; gap: 22px; margin-top: 14px; }
+.friend { border-radius: 22px; overflow: hidden; background: #fff; box-shadow: 0 3px 14px rgba(20, 40, 30, .16); }
+.friend-photo { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.friend-emoji {
+  display: grid; place-items: center; font-size: 96px; line-height: 1;
+  background: radial-gradient(circle, rgba(255, 255, 255, .5), transparent 65%), var(--green-300);
 }
-.animal img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
-  background: #e9e2cf;
+.friend-body { padding: 14px 16px 16px; }
+.sec-body .friend-label { margin: 0; font-size: 14px; font-weight: 700; color: var(--ink-soft); }
+.sec-body .friend h4 { margin: 0 0 10px; font-size: 25px; line-height: 1.15; }
+.friend-answer { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.friend-answer button {
+  min-height: 48px; border: 0; border-radius: 12px; font: 700 17px var(--body);
+  background: #e6e9e4; color: var(--ink); cursor: pointer;
 }
-.animal-body { padding: 12px 14px 14px; }
-.animal-name {
-  font-family: var(--display);
-  font-size: 21px;
-  font-weight: 700;
-  margin: 0 0 6px;
-}
-.animal-name .rank {
-  display: inline-block;
-  min-width: 28px;
-  margin-right: 6px;
-  padding: 0 6px;
-  border-radius: 8px;
-  background: var(--accent);
-  color: var(--on-accent);
-  text-align: center;
-}
-.animal dl { margin: 0; }
-.animal dt { font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--green-500); margin-top: 8px; }
-.animal dd { margin: 2px 0 0; }
+.friend-answer button:first-child { background: var(--green-700); color: #fff; }
+.friend-answer button[aria-pressed="true"] { outline: 3px solid var(--green-950); outline-offset: 2px; }
+.sec-body .friend-reply { margin: 10px 0 0; font-family: var(--hand); font-size: 25px; line-height: 1.15; color: #a3281b; }
+.friend-reply:empty { display: none; }
+.friend dl { margin: 14px 0 0; display: grid; gap: 12px; }
+.friend dt { font-weight: 700; font-size: 16px; }
+.friend dd { margin: 2px 0 0; }
+.sec-body .friend-credit { margin: 12px 0 0; font-size: 13px; color: var(--ink-soft); }
+.friend-credit a { color: inherit; }
+.friend-weak, .friend-hurt { padding: 10px 12px; border-radius: 12px; }
+.friend-weak { background: #e3f0e4; }
+.friend-hurt { background: #fdebe4; }
 
-/* Being a Woman: the WPS score card */
-.wps {
-  margin-top: 18px;
-  padding: 16px;
-  border-radius: 16px;
-  background: var(--green-800);
-  color: var(--cream);
+/* Being a Woman: a washing line of what to wear */
+.sec-body .line {
+  list-style: none; margin: 10px 0 6px; padding: 14px 0 0; position: relative;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 26px 14px;
 }
-.wps-label { font-size: 13px; letter-spacing: 1px; text-transform: uppercase; color: var(--green-300); margin: 0; }
-.wps-rank {
-  font-family: var(--display);
-  font-size: 44px;
-  font-weight: 800;
-  line-height: 1.1;
-  margin: 4px 0;
+.sec-body .line li {
+  position: relative; margin: 0; padding: 16px 12px 14px; background: #fff; font-size: 16px; line-height: 1.35;
+  border-radius: 4px 4px 16px 16px; box-shadow: 0 4px 10px rgba(20, 40, 30, .14); transform: rotate(-1.2deg); transform-origin: top;
 }
-.wps-rank small { font-size: 18px; font-weight: 600; color: var(--green-300); }
-.wps .todo { color: var(--cream); }
-.meter {
-  height: 12px;
-  border-radius: 99px;
-  background: rgba(255,255,255,.15);
-  overflow: hidden;
-  margin: 10px 0 6px;
+.sec-body .line li:nth-child(even) { transform: rotate(1.4deg); }
+.line li::before {             /* the rope, drawn behind each pair */
+  content: ""; position: absolute; left: -12px; right: -12px; top: -3px; height: 2px; background: #a98d62;
 }
-.meter span {
-  display: block;
-  height: 100%;
-  border-radius: 99px;
-  background: linear-gradient(to right, #e5484d, #f4c542, #5cc98a);
+.line li::after {              /* the peg */
+  content: ""; position: absolute; left: 50%; top: -11px; width: 9px; height: 22px; margin-left: -4px;
+  border-radius: 3px; background: linear-gradient(90deg, #d9ae6c 45%, #b98a48 45% 55%, #d9ae6c 55%);
 }
-.wps-score { font-size: 15px; margin: 0; }
+.line li span { display: block; font-size: 34px; line-height: 1.2; margin-bottom: 4px; }
 
-/* Put That on a Tshirt: the spot name is "printed" on a T-shirt */
-.tshirt {
-  position: relative;
-  width: 240px;
-  max-width: 100%;
-  margin: 10px auto 6px;
+.notes-pair { display: grid; gap: 14px; margin-top: 10px; }
+.note-card { padding: 14px 16px; border-radius: 4px 18px 18px 18px; }
+.note-card.bad { background: #fbe6de; }
+.note-card.good { background: #e0efe1; border-radius: 18px 4px 18px 18px; }
+.note-card h5 { margin: 0; font-family: var(--hand); font-size: 28px; line-height: 1; }
+.note-card.bad h5 { color: #a3281b; }
+.note-card.good h5 { color: var(--green-700); }
+
+/* The safety score: a moon for here and a moon for home */
+.moons {
+  margin-top: 10px; padding: 18px 14px; border-radius: 20px; text-align: center; color: var(--cream);
+  background: radial-gradient(1.5px 1.5px at 12% 20%, #fff, transparent), radial-gradient(1.5px 1.5px at 88% 34%, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 50% 14%, #fff, transparent), radial-gradient(2px 2px at 48% 62%, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 7% 78%, #fff, transparent), linear-gradient(#0d1f3a, #14433a);
 }
-.tshirt svg { display: block; width: 100%; height: auto; }
-.tshirt-print {
-  position: absolute;
-  left: 26%; right: 26%;
-  top: 34%;
-  text-align: center;
-  font-family: var(--display);
-  font-weight: 800;
-  font-size: 19px;
-  line-height: 1.1;
-  color: var(--on-accent);
-  overflow-wrap: anywhere;
+.sec-body .moons p { margin: 0; }
+.sec-body .moons-title { font-weight: 700; font-size: 16px; }
+.moons-row { display: grid; grid-template-columns: 1.5fr 1fr; align-items: end; gap: 10px; margin: 14px 0; }
+.moon svg { width: 100%; max-width: 150px; }
+.moon + .moon svg { max-width: 92px; }
+.moon-dark { fill: #24364f; }
+.moon-lit { fill: #fbeebd; }
+.moon-marks { fill: rgba(170, 140, 70, .22); }
+.sec-body .moon-name { font-weight: 700; margin-top: 4px; }
+.sec-body .moon-rank { font-family: var(--display); font-weight: 800; font-size: 40px; line-height: 1.1; }
+.sec-body .moon + .moon .moon-rank { font-size: 28px; }
+.sec-body .moon-score { font-size: 15px; }
+.sec-body .moons-note { font-size: 15px; }
+
+/* Put That on a Tshirt: the spot printed on a T-shirt, on a hanger */
+.tee { position: relative; max-width: 340px; margin: 4px auto 0; }
+.tee-shape { display: block; width: 100%; filter: drop-shadow(0 6px 10px rgba(20, 40, 30, .25)); }
+.tee-cloth { fill: var(--green-800); }
+.tee-seam { fill: none; stroke: rgba(255, 255, 255, .28); stroke-width: 1.500; stroke-dasharray: 4 3; }
+.hanger { fill: none; stroke: #8f8a80; stroke-width: 5; stroke-linecap: round; }
+.sec-body .tee-words {
+  position: absolute; left: 27%; right: 27%; top: 68%; margin: 0; text-align: center;
+  font-family: var(--display); font-weight: 800; font-size: min(20px, 4.4vw); line-height: 1.1; color: var(--cream);
 }
-.tshirt-print .todo { color: var(--on-accent); background: transparent; outline-color: var(--on-accent); }
-.spot-img {
-  display: block;
-  width: 100%;
-  border-radius: 14px;
-  margin-top: 14px;
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
+.sec-body .tee-name { margin: 14px 0 0; font-size: 27px; line-height: 1.15; text-align: center; }
+.sec-body .tee-place { margin: 2px 0 0; text-align: center; color: var(--ink-soft); }
+.sec-body .tee-badges { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 10px 0 14px; padding: 0; }
+.sec-body .tee-badges li { margin: 0; padding: 5px 12px; border-radius: 99px; background: var(--green-800); color: var(--cream); font-size: 15px; font-weight: 600; }
+.tee-tag {                     /* a cardboard price tag, with a hole and string */
+  position: relative; margin: 34px 0 22px; padding: 40px 18px 16px; background: #ead9b5; transform: rotate(-1deg);
+  clip-path: polygon(16% 0, 84% 0, 100% 34px, 100% 100%, 0 100%, 0 34px);
 }
+.tee-tag::before {
+  content: ""; position: absolute; left: 50%; top: 12px; width: 16px; height: 16px; margin-left: -8px;
+  border-radius: 50%; background: var(--paper); box-shadow: 0 0 0 4px #b98a48;
+}
+.tee-tag dl { margin: 0; display: grid; gap: 10px; }
+.tee-tag dt { font-family: var(--hand); font-size: 24px; line-height: 1; color: #7a4a14; }
+.tee-tag dd { margin: 2px 0 0; font-weight: 600; }
+.tee-care { padding: 14px 16px; background: #fff; border: 2px dashed #b9c4bb; border-radius: 4px; }
+.tee-care h5 { margin: 0; font-size: 15px; letter-spacing: 2px; text-transform: uppercase; }
+.sec-body .tee-checked { margin: 10px 0 0; font-size: 14px; color: var(--ink-soft); }
+.spot-img { display: block; width: 100%; border-radius: 14px; margin-top: 14px; aspect-ratio: 3 / 2; object-fit: cover; }
 
 
 /* ---------- 7. POP-UPS AND BOTTOM BAR --------------------------------- */
