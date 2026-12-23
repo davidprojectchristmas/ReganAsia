@@ -156,10 +156,11 @@ a { color: inherit; }
   text-align: center;
 }
 .kicker {
+  width: fit-content;       /* so the tilt never sticks out past the screen */
   font-family: var(--hand);
   font-size: 30px;
   color: var(--accent);
-  margin: 0;
+  margin: 0 auto;
   transform: rotate(-4deg);
 }
 .home-title {
@@ -1040,28 +1041,33 @@ a { color: inherit; }
 #gettingAround .sec-body .go-phone li {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 14px;
   margin: 10px 0 0;
   padding: 11px 12px;
   border-radius: 18px;
   background: var(--paper);
 }
 .go-app {
-  flex: 0 0 44px;
-  height: 44px;
+  flex: 0 0 60px;
+  height: 60px;
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 11px;
+  border-radius: 14px;
+  overflow: hidden;
+  text-decoration: none;
   background: var(--accent);
   color: var(--on-accent);
   font-family: var(--display);
-  font-size: 24px;
+  font-size: 28px;
   font-weight: 800;
 }
 .go-phone li:nth-child(even) .go-app { background: var(--green-700); color: #fff; }
 .go-phone strong, .go-phone li div span { display: block; }
 .go-phone li div span { font-size: 16px; line-height: 1.35; color: var(--ink-soft); }
+.go-app img { display: block; width: 100%; height: 100%; }
+a.go-app { box-shadow: 0 2px 6px rgba(0, 0, 0, .3); }
+a.go-app:active { transform: scale(.92); }
 .go-phone + .go-alert { border-radius: 0 0 10px 10px; }
 
 .go-ticket {                 /* a ticket with a tear-off end */

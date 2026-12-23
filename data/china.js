@@ -152,7 +152,7 @@ REGAN_DATA["china"] = {
     ],
     taxiApps: [
       "DiDi",
-      ["Main app - works fully in English"]
+      ["Main app - works fully in English", "images/apps/didi.jpg", "https://apps.apple.com/app/id554499054"]
     ],
     payment: [
       "Alipay or WeChat Pay",

@@ -148,11 +148,11 @@ REGAN_DATA["vietnam"] = {
     ],
     taxiApps: [
       "Grab",
-      ["Most popular for tourists"],
+      ["Most popular for tourists", "images/apps/grab.jpg", "https://apps.apple.com/app/id647268330"],
       "Green SM",
-      ["Xanh SM when in Vietnam"],
+      ["Xanh SM when in Vietnam", "images/apps/green-sm.jpg", "https://apps.apple.com/app/id6446425595"],
       "GrabBike",
-      ["For motorbike taxi to get through traffic"]
+      ["For motorbike taxi to get through traffic", "images/apps/grab.jpg", "https://apps.apple.com/app/id647268330"]
     ],
     payment: [
       "Apps are fine unless your bank blocks the foreign payment",

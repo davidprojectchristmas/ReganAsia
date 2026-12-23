@@ -134,9 +134,9 @@ REGAN_DATA["south-korea"] = {
     ],
     taxiApps: [
       "K.Ride",
-      ["Specific tourist taxi app"],
+      ["Specific tourist taxi app", "images/apps/k-ride.jpg", "https://apps.apple.com/app/id6474654222"],
       "Uber",
-      ["Also works in Korea"]
+      ["Also works in Korea", "images/apps/uber.jpg", "https://apps.apple.com/app/id368677368"]
     ],
     payment: [
       "Korail pass",
