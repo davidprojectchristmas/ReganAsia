@@ -1328,30 +1328,41 @@ a.go-app:active { transform: scale(.92); }
 @keyframes wx-fall { to { transform: translateY(160px); } }
 @keyframes wx-fall-hard { to { transform: translateY(112px); } }
 
-/* Every area, month by month */
-.wx-area { padding: 12px 0 14px; border-bottom: 1px dashed #d8d0b8; }
-.wx-area h5 { margin: 0; font-family: var(--display); font-size: 19px; line-height: 1.25; }
-.sec-body .wx-area p { margin: 1px 0 8px; font-size: 15px; color: var(--ink-soft); }
-.sec-body .wx-from { font-size: 15px; color: var(--ink-soft); margin-bottom: 2px; }
-.wx-strip { display: grid; grid-template-columns: 26px repeat(5, 1fr); gap: 5px 7px; margin: 6px 4px 0 0; align-items: center; }
-.wx-strip small { text-align: center; font-size: 14px; font-weight: 600; color: var(--ink-soft); }
-.wx-when { font-size: 18px; line-height: 1; text-align: center; }
-.wx-cell { padding: 6px 0; border-radius: 8px; text-align: center; font-size: 19px; font-weight: 800; line-height: 1.15; }
-.wx-cell.now { box-shadow: 0 0 0 2px var(--paper), 0 0 0 4.5px var(--green-800); }
+.sec-body .wx-from { font-size: 14px; text-align: center; color: var(--ink-soft); margin: 2px 0 4px; }
 
 /* Warning signs, like the yellow ones on the road */
-.sec-body .wx-signs { list-style: none; margin: 14px 0 4px; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 18px 8px; }
-.sec-body .wx-signs li { width: calc(33.3% - 6px); min-width: 104px; margin: 0; text-align: center; font-size: 16px; font-weight: 600; line-height: 1.3; }
-.wx-sign { position: relative; display: grid; place-items: center; width: 92px; height: 92px; margin: 0 auto 8px; }
+.sec-body .wx-odds {         /* the bar on the left fades from most to least likely */
+  position: relative; margin: 12px 0 4px; padding-left: 26px;
+}
+.wx-odds::before {
+  content: ""; position: absolute; left: 0; top: 4px; bottom: 4px; width: 12px; border-radius: 99px;
+  background: linear-gradient(#a3281b, #e8873a 45%, #f7dd9a);
+}
+.sec-body .wx-odds p { margin: 0; font-family: var(--hand); font-size: 24px; line-height: 1.2; color: var(--green-700); }
+.sec-body .wx-signs { list-style: none; margin: 6px 0; padding: 0; counter-reset: danger; }
+.sec-body .wx-signs li {
+  counter-increment: danger; display: flex; align-items: center; gap: 14px;
+  margin: 0; padding: 5px 0; font-size: 19px; font-weight: 600; line-height: 1.3;
+}
+.wx-signs li::before {
+  content: counter(danger); flex: none; width: 22px; text-align: center;
+  font-family: var(--display); font-size: 26px; font-weight: 800; color: var(--green-700);
+}
+.wx-sign { position: relative; flex: none; display: grid; place-items: center; width: 78px; height: 78px; }
 .wx-sign::before {
-  content: ""; position: absolute; inset: 14px; transform: rotate(45deg);
-  border-radius: 9px; background: #f7c325; border: 3px solid #16160f;
+  content: ""; position: absolute; inset: 12px; transform: rotate(45deg);
+  border-radius: 8px; background: #f7c325; border: 3px solid #16160f;
   box-shadow: 0 0 0 4px #f7c325, 0 0 0 5px rgba(22, 22, 15, .25);
 }
-.wx-sign svg { position: relative; width: 50px; height: 54px; fill: #16160f; }
+.wx-sign svg { position: relative; width: 42px; height: 46px; fill: #16160f; }
 .wx-sign .line { fill: none; stroke: #16160f; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .wx-sign .hole { fill: #f7c325; }
 .wx-sign .holeline { fill: none; stroke: #f7c325; stroke-width: 3; stroke-linecap: round; }
+
+@media (max-width: 360px) {
+  .sec-body .wx-odds { padding-left: 20px; }
+  .sec-body .wx-signs li { gap: 5px; font-size: 17px; }
+}
 
 /* Wildlife cards */
 .animal {

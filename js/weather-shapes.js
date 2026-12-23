@@ -1,6 +1,6 @@
 /* =====================================================================
    WEATHER SHAPES: the maps in "I Love Rain", one per country, cut into
-   the same areas as the temperature table in data/<country>.js.
+   the same areas as the weather part of data/<country>.js.
    These numbers were made by a computer from Natural Earth's free
    (public domain) map data. No need to ever edit this file.
    ===================================================================== */

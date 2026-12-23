@@ -206,7 +206,8 @@ REGAN_DATA["vietnam"] = {
   // Jun, and "night" is the average lowest. They come from NOAA weather station
   // records, 2015 to 2025. (Da Lat has no station there: its numbers
   // are published averages from 1964 to 1998.) "map" is the area's name in js/weather-shapes.js.
-  // disasters: words like "flood" or "earthquake" pick the drawing.
+  // disasters: listed from most to least likely. Words like "flood" or
+  // "earthquake" pick the drawing.
   weather: {
     months: [
       { month: "February", note: "Rain north, hot south" },

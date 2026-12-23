@@ -204,7 +204,8 @@ REGAN_DATA["south-korea"] = {
   // areas: "day" is the average highest temperature for Feb, Mar, Apr, May and
   // Jun, and "night" is the average lowest. They come from NOAA weather station
   // records, 2015 to 2025. "map" is the area's name in js/weather-shapes.js.
-  // disasters: words like "flood" or "earthquake" pick the drawing.
+  // disasters: listed from most to least likely. Words like "flood" or
+  // "earthquake" pick the drawing.
   weather: {
     months: [
       { month: "February", note: "Freezing" },
