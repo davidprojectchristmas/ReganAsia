@@ -19,6 +19,7 @@
   <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/travel.js"></script>  <!-- up here so the travel animation is ready before the page shows -->
+  <script src="js/present.js"></script>  <!-- up here so she never sees the page before the present -->
 </head>
 <body class="page-home">
 
@@ -26,6 +27,8 @@
     <p class="kicker" id="kicker"></p>
     <h1 class="home-title" id="title"></h1>
     <p class="home-sub" id="subtitle"></p>
+    <!-- The live clock (drawn by js/irish-time.js) -->
+    <div class="irish-time" id="irish-time"></div>
   </header>
 
   <!-- The map of the trip (drawn by js/map.js) -->
@@ -54,6 +57,7 @@
   <script src="data/general.js"></script>
   <script src="js/common.js"></script>
   <script src="js/home.js"></script>
+  <script src="js/irish-time.js"></script>
   <script src="js/map-shapes.js"></script>
   <script src="js/map.js"></script>
 </body>
