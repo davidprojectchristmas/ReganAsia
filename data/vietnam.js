@@ -201,17 +201,55 @@ REGAN_DATA["vietnam"] = {
   ],
 
   /* 6. I LOVE RAIN (weather) ---------------------------------------- */
+  // months: the note also picks the sky (words like "rain", "storm" or "snow").
+  // areas: "day" is the average highest temperature for Feb, Mar, Apr, May and
+  // Jun, and "night" is the average lowest. They come from NOAA weather station
+  // records, 2015 to 2025. (Da Lat has no station there: its numbers
+  // are published averages from 1964 to 1998.) "map" is the area's name in js/weather-shapes.js.
+  // disasters: listed from most to least likely. Words like "flood" or
+  // "earthquake" pick the drawing.
   weather: {
-    summary: "TODO: What the weather is like from February to June, in a sentence or two",
     months: [
-      { month: "February", temp: "TODO: e.g. 22–32°C", note: "TODO: e.g. Dry and sunny" },
-      { month: "March",    temp: "TODO", note: "TODO" },
-      { month: "April",    temp: "TODO", note: "TODO" },
-      { month: "May",      temp: "TODO", note: "TODO" },
-      { month: "June",     temp: "TODO", note: "TODO" }
+      { month: "February", note: "Rain north, hot south" },
+      { month: "March", note: "Damp north, very hot south" },
+      { month: "April", note: "Warm north, hottest south" },
+      { month: "May", note: "Very hot, rainy season starts" },
+      { month: "June", note: "Very hot, rain" }
+    ],
+    areas: [
+      { name: "High northern mountains", map: "mountains",
+        day: [13, 18, 21, 22, 23], night: [9, 12, 15, 17, 19],
+        places: "Sa Pa" },
+      { name: "Northern valleys", map: "valleys",
+        day: [21, 25, 29, 32, 33], night: [15, 18, 21, 24, 25],
+        places: "Lao Cai, Cao Bang" },
+      { name: "Hanoi and Haiphong", map: "hanoi",
+        day: [21, 24, 28, 32, 34], night: [16, 19, 22, 25, 27],
+        places: "" },
+      { name: "Central coast", map: "central",
+        day: [26, 29, 32, 35, 36], night: [19, 21, 23, 25, 26],
+        places: "Hue, Da Nang" },
+      { name: "South central coast", map: "southcentral",
+        day: [27, 29, 31, 33, 33], night: [22, 24, 26, 27, 27],
+        places: "Quy Nhon, Nha Trang" },
+      { name: "Highlands", map: "highlands",
+        day: [24, 25, 25, 25, 24], night: [12, 13, 15, 16, 16],
+        places: "Da Lat" },
+      { name: "Ho Chi Minh City and Mekong Delta", map: "south",
+        day: [34, 35, 35, 35, 33], night: [24, 26, 27, 27, 26],
+        places: "" },
+      { name: "Phu Quoc island", map: "phuquoc",
+        day: [31, 32, 33, 33, 31], night: [23, 24, 25, 26, 26],
+        places: "" }
     ],
     disasters: [
-      "TODO: Natural disaster to watch out for (and when)"
+      "Extreme heat",
+      "Toxic smog",
+      "Storms",
+      "Flash floods and landslides",
+      "Typhoons",
+      "Earthquakes",
+      "Tsunamis"
     ]
   },
 

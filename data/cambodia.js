@@ -217,17 +217,43 @@ REGAN_DATA["cambodia"] = {
   ],
 
   /* 6. I LOVE RAIN (weather) ---------------------------------------- */
+  // months: the note also picks the sky (words like "rain", "storm" or "snow").
+  // areas: "day" is the average highest temperature for Feb, Mar, Apr, May and
+  // Jun, and "night" is the average lowest. They come from NOAA weather station
+  // records, 2015 to 2025. "map" is the area's name in js/weather-shapes.js.
+  // disasters: listed from most to least likely. Words like "flood" or
+  // "earthquake" pick the drawing.
   weather: {
-    summary: "TODO: What the weather is like from February to June, in a sentence or two",
     months: [
-      { month: "February", temp: "TODO: e.g. 22–32°C", note: "TODO: e.g. Dry and sunny" },
-      { month: "March",    temp: "TODO", note: "TODO" },
-      { month: "April",    temp: "TODO", note: "TODO" },
-      { month: "May",      temp: "TODO", note: "TODO" },
-      { month: "June",     temp: "TODO", note: "TODO" }
+      { month: "February", note: "Hot and dry" },
+      { month: "March", note: "Hotter and dry" },
+      { month: "April", note: "Hottest month, thunderstorms" },
+      { month: "May", note: "Hot, rainy season starts" },
+      { month: "June", note: "Hot, humid, rain" }
+    ],
+    areas: [
+      { name: "Siem Reap", map: "siemreap",
+        day: [33, 35, 36, 35, 34], night: [22, 24, 26, 26, 26],
+        places: "Angkor Wat" },
+      { name: "Phnom Penh", map: "phnompenh",
+        day: [33, 35, 36, 36, 35], night: [23, 25, 26, 26, 26],
+        places: "" },
+      { name: "Northeast", map: "northeast",
+        day: [34, 35, 36, 35, 33], night: [22, 24, 26, 25, 25],
+        places: "Stung Treng" },
+      { name: "South coast", map: "south",
+        day: [32, 32, 33, 33, 31], night: [23, 24, 25, 26, 26],
+        places: "Kampot" },
+      { name: "Southwest coast", map: "southwest",
+        day: [33, 33, 34, 33, 32], night: [23, 25, 25, 25, 24],
+        places: "Koh Kong" }
     ],
     disasters: [
-      "TODO: Natural disaster to watch out for (and when)"
+      "Extreme heat",
+      "Lightning and storms",
+      "Toxic smoke from forest fires",
+      "Floods",
+      "Earthquakes"
     ]
   },
 

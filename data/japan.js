@@ -205,17 +205,54 @@ REGAN_DATA["japan"] = {
   phraseNotes: [],
 
   /* 6. I LOVE RAIN (weather) ---------------------------------------- */
+  // months: the note also picks the sky (words like "rain", "storm" or "snow").
+  // areas: "day" is the average highest temperature for Feb, Mar, Apr, May and
+  // Jun, and "night" is the average lowest. They come from NOAA weather station
+  // records, 2015 to 2025. "map" is the area's name in js/weather-shapes.js.
+  // disasters: listed from most to least likely. Words like "flood" or
+  // "earthquake" pick the drawing.
   weather: {
-    summary: "TODO: What the weather is like from February to June, in a sentence or two",
     months: [
-      { month: "February", temp: "TODO: e.g. 22–32°C", note: "TODO: e.g. Dry and sunny" },
-      { month: "March",    temp: "TODO", note: "TODO" },
-      { month: "April",    temp: "TODO", note: "TODO" },
-      { month: "May",      temp: "TODO", note: "TODO" },
-      { month: "June",     temp: "TODO", note: "TODO" }
+      { month: "February", note: "Cold and dry" },
+      { month: "March", note: "Mild" },
+      { month: "April", note: "Mild" },
+      { month: "May", note: "Warm" },
+      { month: "June", note: "Warm and humid, rainy season starts" }
+    ],
+    areas: [
+      { name: "Hokkaido", map: "hokkaido",
+        day: [1, 6, 13, 19, 22], night: [-6, -1, 4, 10, 14],
+        places: "Sapporo" },
+      { name: "Tohoku", map: "tohoku",
+        day: [5, 10, 16, 21, 24], night: [-2, 1, 6, 11, 16],
+        places: "Sendai, Aomori" },
+      { name: "Tokyo", map: "tokyo",
+        day: [11, 15, 20, 24, 27], night: [3, 6, 11, 16, 19],
+        places: "Tokyo, Yokohama" },
+      { name: "Japanese Alps", map: "alps",
+        day: [6, 12, 18, 24, 27], night: [-4, -1, 4, 10, 15],
+        places: "Nagano, Matsumoto, Takayama" },
+      { name: "Kyoto and Osaka", map: "kyoto",
+        day: [10, 15, 21, 25, 28], night: [2, 6, 10, 15, 20],
+        places: "" },
+      { name: "Hiroshima and Shikoku", map: "hiroshima",
+        day: [11, 15, 20, 25, 27], night: [2, 6, 10, 15, 20],
+        places: "Hiroshima, Takamatsu, Matsuyama" },
+      { name: "Kyushu", map: "kyushu",
+        day: [13, 17, 21, 25, 27], night: [5, 8, 13, 16, 21],
+        places: "Fukuoka, Nagasaki, Kagoshima" },
+      { name: "Okinawa", map: "okinawa",
+        day: [20, 22, 24, 27, 30], night: [15, 17, 19, 22, 25],
+        places: "Naha" }
     ],
     disasters: [
-      "TODO: Natural disaster to watch out for (and when)"
+      "Earthquakes",
+      "Tsunamis",
+      "Heavy snow and avalanches",
+      "Floods and landslides",
+      "Volcanic eruptions",
+      "Typhoons",
+      "Extreme heat"
     ]
   },
 

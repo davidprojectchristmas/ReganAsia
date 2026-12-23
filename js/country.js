@@ -78,22 +78,8 @@
     {
       key: "weather",
       intro: "Weather from February to June.",
-      draw: function (d) {
-        var months = (d.months || []).map(function (m) {
-          return (
-            '<div class="month">' +
-              '<span class="month-name">' + txt(m.month) + '</span>' +
-              '<span class="month-temp">' + txt(m.temp) + '</span>' +
-              '<span class="month-note">' + txt(m.note) + '</span>' +
-            '</div>'
-          );
-        }).join("");
-        return (
-          '<p>' + txt(d.summary) + '</p>' +
-          '<div class="months">' + months + '</div>' +
-          '<h4>🌪️ Natural disasters to watch for</h4>' + textOrList(d.disasters)
-        );
-      }
+      // This one has its own file: js/weather.js
+      draw: function (d) { return drawWeather(d, country); }
     },
     {
       key: "wildlife",
@@ -195,6 +181,7 @@
     setUpBottomBar();
     setUpOpenAll();
     setUpPhrases(data);
+    setUpWeather(data.weather || {});
   }
 
   // The icon and title of a section, or a phone notification if it has a message

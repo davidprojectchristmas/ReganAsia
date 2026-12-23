@@ -200,17 +200,48 @@ REGAN_DATA["south-korea"] = {
   ],
 
   /* 6. I LOVE RAIN (weather) ---------------------------------------- */
+  // months: the note also picks the sky (words like "rain", "storm" or "snow").
+  // areas: "day" is the average highest temperature for Feb, Mar, Apr, May and
+  // Jun, and "night" is the average lowest. They come from NOAA weather station
+  // records, 2015 to 2025. "map" is the area's name in js/weather-shapes.js.
+  // disasters: listed from most to least likely. Words like "flood" or
+  // "earthquake" pick the drawing.
   weather: {
-    summary: "TODO: What the weather is like from February to June, in a sentence or two",
     months: [
-      { month: "February", temp: "TODO: e.g. 22–32°C", note: "TODO: e.g. Dry and sunny" },
-      { month: "March",    temp: "TODO", note: "TODO" },
-      { month: "April",    temp: "TODO", note: "TODO" },
-      { month: "May",      temp: "TODO", note: "TODO" },
-      { month: "June",     temp: "TODO", note: "TODO" }
+      { month: "February", note: "Freezing" },
+      { month: "March", note: "Chilly" },
+      { month: "April", note: "Mild" },
+      { month: "May", note: "Warm" },
+      { month: "June", note: "Hot, humid" }
+    ],
+    areas: [
+      { name: "Seoul", map: "seoul",
+        day: [5, 12, 18, 22, 27], night: [-4, 2, 8, 13, 19],
+        places: "Seoul, Incheon" },
+      { name: "Gangwon", map: "gangwon",
+        day: [6, 12, 18, 23, 27], night: [-4, 2, 7, 12, 18],
+        places: "Sokcho, Gangneung, Chuncheon" },
+      { name: "Central", map: "central",
+        day: [7, 14, 20, 25, 29], night: [-4, 2, 7, 13, 19],
+        places: "Daejeon, Cheongju" },
+      { name: "Southeast", map: "southeast",
+        day: [9, 14, 19, 24, 27], night: [-1, 4, 9, 14, 19],
+        places: "Busan, Daegu, Gyeongju" },
+      { name: "Southwest", map: "southwest",
+        day: [8, 14, 20, 24, 28], night: [-2, 3, 8, 13, 19],
+        places: "Jeonju, Gwangju" },
+      { name: "Jeju Island", map: "jeju",
+        day: [11, 14, 19, 22, 25], night: [4, 8, 12, 16, 20],
+        places: "Jeju City, Seogwipo" }
     ],
     disasters: [
-      "TODO: Natural disaster to watch out for (and when)"
+      "Toxic smog",
+      "Freezing temperatures",
+      "Wildfires",
+      "Floods and landslides",
+      "Earthquakes",
+      "Typhoons",
+      "Tsunamis"
     ]
   },
 

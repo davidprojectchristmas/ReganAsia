@@ -230,17 +230,46 @@ REGAN_DATA["laos"] = {
   ],
 
   /* 6. I LOVE RAIN (weather) ---------------------------------------- */
+  // months: the note also picks the sky (words like "rain", "storm" or "snow").
+  // areas: "day" is the average highest temperature for Feb, Mar, Apr, May and
+  // Jun, and "night" is the average lowest. They come from NOAA weather station
+  // records, 2015 to 2025. "map" is the area's name in js/weather-shapes.js.
+  // disasters: listed from most to least likely. Words like "flood" or
+  // "earthquake" pick the drawing.
   weather: {
-    summary: "TODO: What the weather is like from February to June, in a sentence or two",
     months: [
-      { month: "February", temp: "TODO: e.g. 22–32°C", note: "TODO: e.g. Dry and sunny" },
-      { month: "March",    temp: "TODO", note: "TODO" },
-      { month: "April",    temp: "TODO", note: "TODO" },
-      { month: "May",      temp: "TODO", note: "TODO" },
-      { month: "June",     temp: "TODO", note: "TODO" }
+      { month: "February", note: "Hot days, cold nights, dry" },
+      { month: "March", note: "Hot and dry" },
+      { month: "April", note: "Hottest month, thunderstorms" },
+      { month: "May", note: "Hot, rainy season starts" },
+      { month: "June", note: "Hot, humid, rain" }
+    ],
+    areas: [
+      { name: "Northwest", map: "northwest",
+        day: [30, 33, 34, 33, 32], night: [13, 16, 19, 21, 23],
+        places: "Luang Namtha, Muang Xay, Huay Xai" },
+      { name: "Luang Prabang", map: "luangprabang",
+        day: [32, 35, 36, 36, 34], night: [16, 19, 22, 24, 25],
+        places: "" },
+      { name: "Northeast mountains", map: "northeast",
+        day: [24, 27, 29, 29, 29], night: [11, 15, 17, 20, 21],
+        places: "Phonsavan, Xam Neua" },
+      { name: "Vientiane", map: "vientiane",
+        day: [31, 34, 36, 35, 34], night: [18, 22, 24, 25, 25],
+        places: "" },
+      { name: "Central", map: "central",
+        day: [32, 34, 36, 35, 33], night: [19, 22, 25, 25, 26],
+        places: "Thakhek, Savannakhet" },
+      { name: "South", map: "south",
+        day: [34, 36, 37, 35, 33], night: [20, 24, 26, 26, 25],
+        places: "Pakse, Salavan, Attapeu" }
     ],
     disasters: [
-      "TODO: Natural disaster to watch out for (and when)"
+      "Extreme heat",
+      "Toxic smoke from forest fires",
+      "Summer storms",
+      "Floods and landslides",
+      "Earthquakes"
     ]
   },
 

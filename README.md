@@ -24,6 +24,8 @@ Once it's added to the iPhone Home Screen, it works with no internet.
 | `js/wow.js` | Draws Wow. | Only to change the design |
 | `js/getting-around.js` | Draws Getting Around | Only to change the design |
 | `js/phrases.js` | Draws Befriending the Locals | Only to change the design |
+| `js/weather.js` | Draws I Love Rain | Only to change the design |
+| `js/weather-shapes.js` | The map outlines in I Love Rain | Never |
 | `css/style.css` | All the colours and styling, including each country's theme | Only to change the design |
 | `fonts/`, `images/icons/` | Fonts and the app icon | No |
 
