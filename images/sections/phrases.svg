@@ -12,6 +12,8 @@
   <!-- curls in front -->
   <g fill="#2b1a14"><circle cx="50" cy="24" r="4.5"/><circle cx="44" cy="25" r="5"/><circle cx="56" cy="25" r="5"/><circle cx="38" cy="29" r="5.5"/><circle cx="62" cy="29" r="5.5"/><circle cx="33.5" cy="33" r="5.5"/><circle cx="66.5" cy="33" r="5.5"/><circle cx="32" cy="41" r="5"/><circle cx="68" cy="41" r="5"/><circle cx="31.5" cy="49" r="5"/><circle cx="68.5" cy="49" r="5"/><circle cx="31" cy="58" r="5.5"/><circle cx="69" cy="58" r="5.5"/><circle cx="30" cy="67" r="5.5"/><circle cx="70" cy="67" r="5.5"/></g>
   <path d="M24.4 36a3.6 3.6 0 1 1 5.4 3M75.6 36a3.6 3.6 0 1 0 -5.4 3M19.9 45a3.6 3.6 0 1 1 5.4 3M80.1 45a3.6 3.6 0 1 0 -5.4 3M20.4 56a3.6 3.6 0 1 1 5.4 3M79.6 56a3.6 3.6 0 1 0 -5.4 3M19.4 67a3.6 3.6 0 1 1 5.4 3M80.6 67a3.6 3.6 0 1 0 -5.4 3M35.4 26a3.6 3.6 0 1 1 5.4 3M64.6 26a3.6 3.6 0 1 0 -5.4 3M28.4 62a3.6 3.6 0 1 1 5.4 3M71.6 62a3.6 3.6 0 1 0 -5.4 3" fill="none" stroke="#4d3125" stroke-width="1.7" stroke-linecap="round"/>
+  <!-- earrings: mini speech bubbles -->
+  <g transform="translate(33 51)"><path d="M-3 0H3Q5 0 5 2V5Q5 7 3 7H1L-1.500 10V7H-3Q-5 7 -5 5V2Q-5 0 -3 0Z" fill="#ff7fa5"/></g><g transform="translate(67 51)"><path d="M-3 0H3Q5 0 5 2V5Q5 7 3 7H1L-1.500 10V7H-3Q-5 7 -5 5V2Q-5 0 -3 0Z" fill="#ff7fa5"/></g>
   <path d="M40.5 36.5Q43.5 34 46.5 36M53.5 38L59.5 36.5" fill="none" stroke="#2b1a14" stroke-width="1.8" stroke-linecap="round"/>
   <circle cx="43.5" cy="43" r="2" fill="#2b1a14"/><circle cx="56.5" cy="43" r="2" fill="#2b1a14"/>
   <ellipse cx="50" cy="52.5" rx="3" ry="3.6" fill="#8c2f39"/>
