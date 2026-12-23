@@ -12,14 +12,14 @@
    ===================================================================== */
 
 var SECTION_NAMES = {
-  essentials:    { icon: "🧭", title: "The Essentials" },
+  essentials:    { image: "images/sections/essentials.svg", title: "The Essentials" },
   jail:          { image: "images/sections/jail.svg", title: "Stay Out of Jail" },
   wow:           { image: "images/sections/regan.jpg", title: "Wow.",
                    message: { from: "Regan", app: "WhatsApp", text: "Wow" } },
-  gettingAround: { icon: "🛺", title: "Getting Around" },
-  phrases:       { icon: "💬", title: "Befriending the Locals" },
-  weather:       { icon: "🌧️", title: "I Love Rain" },
+  gettingAround: { image: "images/sections/getting-around.svg", title: "Getting Around" },
+  phrases:       { image: "images/sections/phrases.svg", title: "Befriending the Locals" },
+  weather:       { image: "images/sections/weather.svg", title: "I Love Rain" },
   wildlife:      { icon: "🕷️", title: "Looks Like Friend, Might Not Be" },
-  woman:         { icon: "👩", title: "Being a Woman" },
-  tshirt:        { icon: "👕", title: "Put That on a Tshirt" }
+  woman:         { image: "images/sections/woman.svg", title: "Being a Woman" },
+  tshirt:        { image: "images/sections/tshirt.svg", title: "Put That on a Tshirt" }
 };

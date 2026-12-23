@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Peering out of a tuk-tuk -->
+  <rect width="100" height="100" fill="#f6c987"/>
+  <!-- tuk-tuk: inside, then her, then the front -->
+  <rect x="17" y="22" width="66" height="48" fill="#24483b"/>
+  <g transform="translate(12.5 15) scale(.75)">
+  <rect x="7" y="50" width="86" height="60" rx="15" fill="#12999a"/>
+  <!-- long curly hair, behind -->
+  <g fill="#2b1a14"><rect x="28" y="22" width="44" height="46" rx="14"/><circle cx="50" cy="23" r="7"/><circle cx="42" cy="24" r="7"/><circle cx="58" cy="24" r="7"/><circle cx="34.5" cy="28" r="7.5"/><circle cx="65.5" cy="28" r="7.5"/><circle cx="28.5" cy="35" r="8"/><circle cx="71.5" cy="35" r="8"/><circle cx="24" cy="43" r="9"/><circle cx="76" cy="43" r="9"/><circle cx="23" cy="53" r="9"/><circle cx="77" cy="53" r="9"/><circle cx="22" cy="63" r="9"/><circle cx="78" cy="63" r="9"/><circle cx="24" cy="72" r="8"/><circle cx="76" cy="72" r="8"/><circle cx="33" cy="50" r="8"/><circle cx="67" cy="50" r="8"/><circle cx="33" cy="62" r="8"/><circle cx="67" cy="62" r="8"/></g>
+  <path d="M18 110V84Q19 69 38 66L50 70L62 66Q81 69 82 84V110Z" fill="#20242c"/>
+  <path d="M34 67V110M66 67V110" stroke="#12999a" stroke-width="7"/>
+  <path d="M43 54H57V67Q50 74 43 67Z" fill="#eebf9f"/>
+  <ellipse cx="50" cy="42" rx="16" ry="18" fill="#fad7bf"/>
+  <!-- curls in front -->
+  <g fill="#2b1a14"><circle cx="50" cy="24" r="4.5"/><circle cx="44" cy="25" r="5"/><circle cx="56" cy="25" r="5"/><circle cx="38" cy="29" r="5.5"/><circle cx="62" cy="29" r="5.5"/><circle cx="33.5" cy="33" r="5.5"/><circle cx="66.5" cy="33" r="5.5"/><circle cx="32" cy="41" r="5"/><circle cx="68" cy="41" r="5"/><circle cx="31.5" cy="49" r="5"/><circle cx="68.5" cy="49" r="5"/><circle cx="31" cy="58" r="5.5"/><circle cx="69" cy="58" r="5.5"/><circle cx="30" cy="67" r="5.5"/><circle cx="70" cy="67" r="5.5"/></g>
+  <path d="M24.4 36a3.6 3.6 0 1 1 5.4 3M75.6 36a3.6 3.6 0 1 0 -5.4 3M19.9 45a3.6 3.6 0 1 1 5.4 3M80.1 45a3.6 3.6 0 1 0 -5.4 3M20.4 56a3.6 3.6 0 1 1 5.4 3M79.6 56a3.6 3.6 0 1 0 -5.4 3M19.4 67a3.6 3.6 0 1 1 5.4 3M80.6 67a3.6 3.6 0 1 0 -5.4 3M35.4 26a3.6 3.6 0 1 1 5.4 3M64.6 26a3.6 3.6 0 1 0 -5.4 3M28.4 62a3.6 3.6 0 1 1 5.4 3M71.6 62a3.6 3.6 0 1 0 -5.4 3" fill="none" stroke="#4d3125" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M40.5 37.5Q43.5 35.5 46.5 37.5M53.5 37.5Q56.5 35.5 59.5 37.5" fill="none" stroke="#2b1a14" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="43.5" cy="43" r="2" fill="#2b1a14"/><circle cx="56.5" cy="43" r="2" fill="#2b1a14"/>
+  <path d="M43 49.5H57Q55.5 57 50 57T43 49.5Z" fill="#8c2f39"/><path d="M44.5 49.8H55.5L55 52H45Z" fill="#fff"/>
+  </g>
+  <path d="M9 24Q11 8 28 8H72Q89 8 91 24Z" fill="#f2b81f"/><rect x="7" y="22" width="86" height="6" rx="3" fill="#c98f10"/>
+  <path d="M19 27V66M81 27V66" stroke="#f2b81f" stroke-width="5"/>
+  <rect y="86" width="100" height="14" fill="#8d7a68"/>
+  <path d="M12 72Q12 62 22 62H78Q88 62 88 72V89H12Z" fill="#1f8a5b"/><rect x="12" y="73" width="76" height="4" fill="#f2b81f"/>
+  <circle cx="50" cy="78" r="8" fill="#fff6cf" stroke="#1c2421" stroke-width="2.5"/>
+  <circle cx="23" cy="83" r="3.5" fill="#ff9d3b"/><circle cx="77" cy="83" r="3.5" fill="#ff9d3b"/>
+  <rect x="44" y="87" width="12" height="13" rx="4" fill="#1c2421"/>
+</svg>
