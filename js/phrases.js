@@ -53,7 +53,7 @@ function drawPhrases(data, country) {
   // No English for this one, on purpose
   function bonus(b) {
     if (!b) return "";
-    return '<div class="bonus"><p class="bonus-label">Bonus round. Good luck figuring this one out!</p>' +
+    return '<div class="bonus"><p class="bonus-label">Extra phrase:</p>' +
       '<button class="phrase" type="button" data-phrase="bonus">' + words(b) + '</button></div>';
   }
 
