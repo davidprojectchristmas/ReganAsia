@@ -101,7 +101,7 @@
     },
     {
       key: "media",
-      intro: "What everyone here was listening to in 2026.",
+      intro: "I think definitely among all these, one can be our song. Some incredible hits.",
       // This one has its own file: js/media.js
       draw: function (d) { return drawMedia(d, country); }
     }
