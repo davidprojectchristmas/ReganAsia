@@ -30,7 +30,7 @@ function drawJail(d, country) {
           return '<p>' + txt(g.text) + notes(g) + '</p>';
         }).join("") + '</dd></div>' +
       '</dl>' +
-      '<p class="entry-checked">Checked ' + txt(e.checked) + '. Check again before you travel, rules change.</p>' +
+      '<p class="entry-checked">Checked ' + txt(e.checked) + '. Check again before you leave just in case they update anything.</p>' +
       '<p class="entry-code" aria-hidden="true">' + txt(code) + '</p>' +
     '</div>';
   }
