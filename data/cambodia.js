@@ -298,9 +298,9 @@ REGAN_DATA["cambodia"] = {
       credit: { by: "Tontanthailand", link: "https://commons.wikimedia.org/wiki/File:Naja-siamensis-indochinese-spitting-cobra-southwest-thailand.jpg",
                 licence: "CC BY-SA 4.0", licenceLink: "https://creativecommons.org/licenses/by-sa/4.0/" },
       where: "Fields, long grass and villages, mostly at night.",
-      whatToDo: "Turn your face away and back off, because it can spit venom a couple of metres. Never try to move it.",
-      weakness: "Glasses. Sunglasses or ordinary ones block most of the spit.",
-      ifItGetsYou: "**In your eyes:** rinse them with lots of water straight away, keep going, and get to a hospital.\n**If it bites:** Call 119, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it."
+      whatToDo: "Turn your face away and back off, because it can spit venom a couple of metres. And yes. Remember the difference between venomous and poisonous. Of course, never try to move it.",
+      weakness: "Glasses. Sunglasses or ordinary ones block most of the spit. I heard apparently a fringe helps. Or just giving your boyfriend a picture of you with a fringe.",
+      ifItGetsYou: "**In your eyes:** rinse them with lots of water straight away, keep going, and get to a hospital.\n**If it bites:** Call 119, or get to a hospital straight away. Keep the bitten arm or leg still and take off your rings. Don’t cut it, suck it or tie anything tight around it."
     },
     {
       name: "White-lipped pit viper",
@@ -308,8 +308,8 @@ REGAN_DATA["cambodia"] = {
       image: "images/wildlife/white-lipped-pit-viper.webp",
       where: "Bushes, bamboo and low branches, mostly at night. It’s bright green.",
       whatToDo: "Step back and leave it be. Look before you put your hand on a branch or railing.",
-      weakness: "A torch. It barely moves, so it’s easy to avoid once you’ve seen it.",
-      ifItGetsYou: "Call 119, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it."
+      weakness: "A torch. It barely moves, so it’s easy to avoid once you’ve seen it. If you see it.",
+      ifItGetsYou: "Call 119, or get to a hospital straight away. Keep the bitten arm or leg still and take off your rings. Don’t cut it, suck it or tie anything tight around it."
     }
   ],
 
@@ -317,18 +317,18 @@ REGAN_DATA["cambodia"] = {
   woman: {
     // How women are seen here
     views: [
-      "Girls used to be taught the Chbab Srey, an old poem telling women to be quiet, modest and obedient. Its ideas are still around, but younger people in cities are leaving them behind.",
-      "Women run most of the market stalls and small shops, and often look after the family’s money.",
-      "People may ask if you’re married or have children. They’re being friendly, not rude."
+      "Girls used to be taught the Chbab Srey, an old poem telling women to be quiet, modest and obedient. Its ideas are still around, but younger people in cities are leaving them behind. I for one am glad this isn't an Irish mentality. The poem itself. Not the leaving it behind.",
+      "Women run most of the market stalls and small shops, and often look after the family’s money. In case you were wondering.",
+      "People may ask if you’re married or have children. They’re being friendly, not rude. If you pretend to anyone that we have a child called Hoggie, I will take this whole website down and remind you that your hair is black every day for a full year."
     ],
     challenges: [
-      "Women can’t touch monks or hand them things.",
-      "Phones and bags get snatched by people on motorbikes. Wear your bag across your front, away from the road.",
+      "Women can’t touch monks or hand them things. Ditto.",
+      "Phones and bags get snatched by people on motorbikes. Wear your bag across your front, away from the road. With your bag, I think they'd have to take you as well considering its size.",
       "Watch your drink in Siem Reap and Sihanoukville, and use Grab or PassApp at night."
     ],
     benefits: [
-      "Siem Reap is full of other people travelling alone.",
-      "There are lots of cafés and craft shops run by and for Cambodian women, and they’re great.",
+      "Siem Reap is full of other people travelling alone. I don't know how this can be true but don't doubt the research.",
+      "There are lots of cafés and craft shops run by and for Cambodian women, and they’re great. Allegedly.",
       "People are very protective of guests, so ask a shop or hotel if you need help."
     ],
     // Women, Peace and Security (WPS) Index, from Georgetown University.
@@ -347,9 +347,9 @@ REGAN_DATA["cambodia"] = {
     image: "",
     goodFor: ["🎬 Films", "🏛️ History", "🦕 Animals (sort of)"],
     why: [
-      "Carved into an 800-year-old temple is a tiny animal that looks exactly like a stegosaurus. Nobody can fully explain it.",
-      "It’s probably a rhino or a boar in front of some leaves. But look at it.",
-      "It’s the same temple used in Tomb Raider, with giant tree roots pouring over the walls. Most people walk straight past the dinosaur."
+      "Carved into an 800-year-old temple is a tiny animal that looks exactly like a stegosaurus. Nobody can fully explain it. I can. It's a tiny animal that looks exactly like a stegosaurus.",
+      "It’s also thought to be a rhino or a boar in front of some leaves. If that's a rhino, then someone else out there has your artistic skills. That's all I will say",
+      "It’s the same temple used in Tomb Raider, with giant tree roots pouring over the walls. Most people walk straight past the dinosaur but I think that's the coolest bit. I never saw Tomb Raider shockingly."
     ],
     where: "Angkor, Siem Reap",
     mapLink: "https://www.google.com/maps/search/?api=1&query=Ta%20Prohm%20Temple%20Siem%20Reap",
