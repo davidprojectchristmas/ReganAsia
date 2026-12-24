@@ -42,8 +42,8 @@ REGAN_DATA.general = {
   irishTime: {
     asleepFrom: "1:00",
     asleepUntil: "8:30",
-    asleep: "David is asleep 💤",
-    awake: "David is awake"
+    asleep: "David is probably asleep 💤",
+    awake: "David is probably awake"
   },
 
   // The name of the request form. Change it here and it changes everywhere.
