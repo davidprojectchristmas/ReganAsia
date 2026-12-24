@@ -343,7 +343,7 @@ REGAN_DATA["vietnam"] = {
     why: [
       "The building looks like a set of giant pots spinning on a potter’s wheel. It’s like a massive supervillain house.",
       "People in this village have made pottery for hundreds of years, and nearly every house is still a workshop. I don't want to even think about the economics of the pottery market in that town.",
-      "You can make your own bowl on a wheel. I'm sure you will make a great one. "
+      "You can make your own bowl on a wheel. I'm sure you will make a great one."
     ],
     where: "Bat Trang, near Hanoi",
     mapLink: "https://www.google.com/maps/search/?api=1&query=Bat%20Trang%20Pottery%20Museum%20Hanoi",

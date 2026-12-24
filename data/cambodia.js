@@ -348,7 +348,7 @@ REGAN_DATA["cambodia"] = {
     goodFor: ["🎬 Films", "🏛️ History", "🦕 Animals (sort of)"],
     why: [
       "Carved into an 800-year-old temple is a tiny animal that looks exactly like a stegosaurus. Nobody can fully explain it. I can. It's a tiny animal that looks exactly like a stegosaurus.",
-      "It’s also thought to be a rhino or a boar in front of some leaves. If that's a rhino, then someone else out there has your artistic skills. That's all I will say",
+      "It’s also thought to be a rhino or a boar in front of some leaves. If that's a rhino, then someone else out there has your artistic skills. That's all I will say.",
       "It’s the same temple used in Tomb Raider, with giant tree roots pouring over the walls. Most people walk straight past the dinosaur but I think that's the coolest bit. I never saw Tomb Raider shockingly."
     ],
     where: "Angkor, Siem Reap",

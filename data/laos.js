@@ -323,7 +323,7 @@ REGAN_DATA["laos"] = {
       emoji: "🦂",
       image: "images/wildlife/asian-forest-scorpion.webp",
       where: "Forest floors, under rocks and in woodpiles, mostly at night.",
-      whatToDo: "Leave it alone and step away. Again this feels stupid to say but I have to. I don't want there to be any confusion. Becasue of my miscommunication obviously, not due to any fault on your part. Also don’t lift rocks or logs with bare hands.",
+      whatToDo: "Leave it alone and step away. Again this feels stupid to say but I have to. I don't want there to be any confusion. Because of my miscommunication obviously, not due to any fault on your part. Also don’t lift rocks or logs with bare hands.",
       weakness: "UV light. It glows bright blue-green under one, so even I couldn't miss it. Just use your nearest UV light source because why not.",
       ifItGetsYou: "It usually feels like a bad bee sting, only it is far less likely you will be allergic. Wash it, cool it and take a painkiller. See a doctor if you feel unwell."
     }
@@ -363,9 +363,9 @@ REGAN_DATA["laos"] = {
     image: "",
     goodFor: ["🐃 Animals", "🍦 Ice cream"],
     why: [
-      "A small farm where you can feed, wash and walk water buffalo, and meet the calves. They rent the buffalos from locals which could be considered dairy prosititution. Allegedly this is ethical.",
+      "A small farm where you can feed, wash and walk water buffalo, and meet the calves. They rent the buffalos from locals which could be considered dairy prostitution. Allegedly this is ethical.",
       "They do also look after their health and give them back in better shape.",
-      "They turn the milk into cheese and ice cream, in flavours like lemongrass and coconut. How just fantastic and tasty and wonderful. Lemongrass. "
+      "They turn the milk into cheese and ice cream, in flavours like lemongrass and coconut. How just fantastic and tasty and wonderful. Lemongrass."
     ],
     where: "Near Luang Prabang",
     mapLink: "https://www.google.com/maps/search/?api=1&query=Laos%20Buffalo%20Dairy%20Luang%20Prabang",
