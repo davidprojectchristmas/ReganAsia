@@ -289,28 +289,28 @@ REGAN_DATA["thailand"] = {
       name: "Mosquito",
       emoji: "🦟",
       image: "images/wildlife/mosquito.webp",
-      where: "Everywhere, especially near still water and around sunrise and sunset.",
-      whatToDo: "Use a strong DEET repellent (up to 50%), day and night, and put it on after sun cream. Wear long sleeves and sleep under a net.",
-      weakness: "Wind. It’s a terrible flyer, so point a fan at yourself.",
-      ifItGetsYou: "Try not to scratch. If you get a fever, a bad headache or aching joints, see a doctor. Take paracetamol, **not ibuprofen or aspirin**, until they rule out dengue."
+      where: "All over the place, especially near still water and around sunrise and sunset. Creepy little bastards.",
+      whatToDo: "Use a strong DEET repellent (up to 50%), day and night. Put it on after sun cream. Wear long sleeves and sleep under a net. Unfortunately 4 pillows will not do anything to help you.",
+      weakness: "Wind. It’s a terrible flyer so point a fan at yourself. Wouldn't recommend blowing air at it though.",
+      ifItGetsYou: "Don't scratch yourself. It can get infect and you also would look flea-ridden. If you get a fever, a bad headache or aching joints, see a doctor as soon as you can. Take paracetamol, **not ibuprofen or aspirin**, until they rule out dengue fever (horrible)."
     },
     {
       name: "Stray dog",
       emoji: "🐕",
       image: "images/wildlife/stray-dog.webp",
       where: "Beaches, temples and quiet side streets. Most of them are asleep.",
-      whatToDo: "Stand still, arms by your sides, and look away. Don’t run. When it settles, back away slowly.",
+      whatToDo: "Stand still, arms by your sides, and look away. I don't care if it has a foot missing or anything - don't give it attention. Don’t run. When it calms down a bit, back away slowly.",
       weakness: "Boredom. If you don’t run, there’s nothing to chase.",
-      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t wait until it’s convenient."
+      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don't just wait until it’s convenient."
     },
     {
       name: "Long-tailed macaque",
       emoji: "🐒",
       image: "images/wildlife/long-tailed-macaque.webp",
-      where: "Temples, viewpoints and islands. It works in a gang.",
-      whatToDo: "Hide food, drinks, sunglasses and plastic bags. Don’t stare or show your teeth, because it takes that as a threat. Walk away slowly.",
-      weakness: "Being ignored. No snacks, no interest.",
-      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t wait until it’s convenient."
+      where: "Temples, viewpoints and islands. It works in a gang - not Albanian.",
+      whatToDo: "Hide food, drinks, sunglasses and plastic bags. Don’t stare or show your teeth, because it takes that as a threat. So curb your intensely friendly instinct to smile at everything and everyone. Walk away slowly.",
+      weakness: "Being ignored. No snacks, no interest. I can relate to this a lot. Not about you, but about general life.",
+      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t just wait until it’s convenient."
     },
     {
       name: "Box jellyfish",
@@ -318,19 +318,19 @@ REGAN_DATA["thailand"] = {
       image: "images/wildlife/box-jellyfish.webp",
       credit: { by: "Totti", link: "https://commons.wikimedia.org/wiki/File:Chironex_yamaguchii_Enosui_2.jpg",
                 licence: "CC BY-SA 4.0", licenceLink: "https://creativecommons.org/licenses/by-sa/4.0/" },
-      where: "The sea, mostly around Gulf islands such as Koh Samui and Koh Phangan. It’s almost see-through.",
-      whatToDo: "Swim where there are nets, and ask locals if any have been seen. A rash vest or leggings helps a lot.",
-      weakness: "Vinegar. Many beaches keep a bottle on a post.",
-      ifItGetsYou: "Get out of the water and pour vinegar on it for at least 30 seconds. Don’t rub it or use fresh water. **Call 1669** if the pain is bad or it’s hard to breathe."
+      where: "The sea, mostly around Gulf islands such as Koh Samui and Koh Phangan. It’s almost see-through. I don't know why you would be in the sea tbh but if you are, watch out for these.",
+      whatToDo: "Swim where there are nets, and ask locals if any have been seen. A rash vest or leggings helps a lot, which I'm sure you will have packed.",
+      weakness: "Vinegar. Many beaches keep a bottle on a post because obviously.",
+      ifItGetsYou: "Get out of the water and pour vinegar on it for at least 30 seconds. Don’t rub it or use fresh water. **Call 1669** if the pain is bad or it’s hard to breathe. Ignore the temptation to drink the vinegar."
     },
     {
       name: "Monocled cobra",
       emoji: "🐍",
       image: "images/wildlife/monocled-cobra.webp",
       where: "Long grass, fields and sometimes gardens, mostly in the evening.",
-      whatToDo: "Stop, then back away slowly and give it a clear way out. Never try to move it.",
-      weakness: "Shyness. It would much rather leave, so stamp your feet and use a torch at night.",
-      ifItGetsYou: "Call 1669, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it."
+      whatToDo: "Stop, then back away slowly and give it a clear way out. Ignore any instincts telling you to try to move it or touch it.",
+      weakness: "Shyness. It would much rather leave, so stamp your feet and use a torch at night. You are fairly intimidating as it is so extra stamping should clear any of them away within a 1km range.",
+      ifItGetsYou: "Call 1669, or get to a hospital straight away. Keep the bitten arm or leg still and take off your rings. Don’t cut it, suck it or tie anything tight around it."
     }
   ],
 
@@ -339,18 +339,17 @@ REGAN_DATA["thailand"] = {
     // How women are seen here
     views: [
       "Women run a lot of the shops, markets and businesses, and the country has had two female prime ministers.",
-      "Being polite, calm and modest is still expected, especially by older people.",
-      "Foreign women are treated with respect, and solo travellers are completely normal here."
+      "Being polite, calm and modest is still expected, especially by older people. You will have to almost change your entire personality but remember - when in Rome, etc.",
+      "Foreign women are treated with respect, and solo travellers are completely normal here. Woohoo."
     ],
     challenges: [
-      "Women can’t touch monks or hand them things. Put it down in front of them instead.",
-      "A few temples in Chiang Mai don’t let women into the holiest building, such as the Silver Temple’s main hall. There’ll be a sign.",
-      "Drink spiking happens in party areas and at full moon parties. Watch it being poured and keep hold of it."
+      "Women can’t touch monks or hand them things. Put it down in front of them instead. Please don't try to touch them to prove feminism. This is a very bad idea.",
+      "A few temples in Chiang Mai don’t let women into the holiest building, such as the Silver Temple’s main hall. There’ll be a sign indicating some sort of "no women" sentiment.",
+      "Drink spiking happens in party areas and at full moon parties. So when you are out at these events, keep an eye on your tankard."
     ],
     benefits: [
-      "It’s one of the easiest places in the world to travel alone, so you’ll always find someone to team up with.",
-      "Grab lets you share your trip with a friend.",
-      "Hostels nearly always have female-only dorms."
+      "It’s one of the easiest places in the world to travel alone unless you are a revolutionary attempting to overthrow their monarchy.",
+      "Hostels nearly always have female-only dorms so hopefully no repeat of a guy absolutely destroying the communal bathroom."
     ],
     // Women, Peace and Security (WPS) Index, from Georgetown University.
     // Numbers without quotes.
@@ -368,9 +367,9 @@ REGAN_DATA["thailand"] = {
     image: "",
     goodFor: ["🎨 Art", "🎭 Puppets", "🏠 History"],
     why: [
-      "A wooden house over 100 years old, hanging over a quiet canal and full of paintings, masks and statues.",
+      "It's an ancient art-workshop café - not an internet café but its surely even better.It's beside a quiet canal and has loads of paintings, masks and statues.",
       "It’s the home of a small Thai puppet theatre. It takes three people to move each puppet, and they like to tease the audience.",
-      "Have a coffee with your feet over the water and watch the boats go by."
+      "You can drink coffee while watching incredible art and puppets. I'm only a little bit worried you might decide to stay here forever. They have a KPMG in Thailand so it could work but flights would be tricky."
     ],
     where: "Bangkok",
     mapLink: "https://www.google.com/maps/search/?api=1&query=The%20Artist%27s%20House%20Baan%20Silapin%20Khlong%20Bang%20Luang%20Bangkok",
@@ -378,8 +377,8 @@ REGAN_DATA["thailand"] = {
     open: "About 10:00 to 18:00",
     price: "Free. Leave something for the puppeteers",
     tips: [
-      "Puppet show times have changed over the years: some guides say 14:00 every day but Wednesday, others say weekends only. Ask your hostel to ring first.",
-      "Go at the weekend, when more of the little shops along the canal are open."
+      "Puppet show times have changed over the years: some sources say 14:00 every day but Wednesday, others say weekends only. You can ask your hostel to ring first.",
+      "If you go at the weekend, more of the little shops along the canal will be open."
     ],
     checked: "December 2026"
   },
