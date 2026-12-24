@@ -304,17 +304,17 @@ REGAN_DATA["laos"] = {
       image: "images/wildlife/malayan-pit-viper.webp",
       credit: { by: "Gerard Chartier", link: "https://commons.wikimedia.org/wiki/File:Calloselasma_rhodostoma_102037313.jpg",
                 licence: "CC BY 4.0", licenceLink: "https://creativecommons.org/licenses/by/4.0/" },
-      where: "Dead leaves on forest paths and in plantations. It’s very well hidden and doesn’t move when you get close.",
+      where: "Dead leaves on forest paths and in plantations. It’s very well hidden and doesn’t move when you get close. I know this is me saying something is difficult to spot but trust that this is an objective perspective.",
       whatToDo: "Stop and step back the way you came. Stay on clear paths, and watch where you put your feet and hands.",
-      weakness: "Shoes and a torch. Wear closed shoes in the forest, never flip-flops.",
-      ifItGetsYou: "Call 1195, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it."
+      weakness: "Shoes and a torch. Wear closed shoes in the forest, never flip-flops. I know you love your flip flops.",
+      ifItGetsYou: "Call 1195, or get to a hospital straight away. Keep the bitten arm or leg still and take off your rings. Don’t cut it, suck it or tie anything tight around it."
     },
     {
       name: "Giant centipede",
       emoji: "🐛",
       image: "images/wildlife/giant-centipede.webp",
-      where: "Damp, dark places: under logs, in bathrooms and inside shoes.",
-      whatToDo: "Don’t pick it up or flick it with your hand. Let it leave, or trap it under a bowl.",
+      where: "Damp, dark places: under logs, in bathrooms and inside shoes. Your shoes.",
+      whatToDo: "Don’t pick it up or flick it with your hand. Let it leave, or trap it under a bowl to dissect and eat later.",
       weakness: "Your shoes. Shake them out every morning, before your foot finds it first.",
       ifItGetsYou: "Wash it with soap and water. Hot (not scalding) water or an ice pack both help, and so do painkillers. See a doctor if you feel unwell or it gets worse."
     },
@@ -323,9 +323,9 @@ REGAN_DATA["laos"] = {
       emoji: "🦂",
       image: "images/wildlife/asian-forest-scorpion.webp",
       where: "Forest floors, under rocks and in woodpiles, mostly at night.",
-      whatToDo: "Leave it alone and step away. Don’t lift rocks or logs with bare hands.",
-      weakness: "UV light. It glows bright blue-green under one, so it’s awful at hide and seek.",
-      ifItGetsYou: "It usually feels like a bad bee sting. Wash it, cool it and take a painkiller. See a doctor if you feel unwell."
+      whatToDo: "Leave it alone and step away. Again this feels stupid to say but I have to. I don't want there to be any confusion. Becasue of my miscommunication obviously, not due to any fault on your part. Also don’t lift rocks or logs with bare hands.",
+      weakness: "UV light. It glows bright blue-green under one, so even I couldn't miss it. Just use your nearest UV light source because why not.",
+      ifItGetsYou: "It usually feels like a bad bee sting, only it is far less likely you will be allergic. Wash it, cool it and take a painkiller. See a doctor if you feel unwell."
     }
   ],
 
@@ -335,17 +335,17 @@ REGAN_DATA["laos"] = {
     views: [
       "In many Lao families the youngest daughter stays with her parents and inherits the family home.",
       "Women run most of the markets, but far fewer hold power in villages and politics.",
-      "People are gentle and a bit shy. Loud or flirty behaviour can embarrass them."
+      "People are gentle and a bit shy. Loud behaviour can embarrass them. I know how outward and vocal you can be with regard to swearing in front of customers, but don't try this here."
     ],
     challenges: [
-      "Women can’t touch monks or hand them things, including at the morning alms giving.",
+      "Women can’t touch monks or hand them things, including at the morning alms giving. Again, don't try break this ancient tradition.",
       "Streets get very dark and quiet early. Take a tuk-tuk after dark rather than walking alone.",
       "Watch your drink in Vang Vieng and Vientiane, and avoid free or homemade spirits."
     ],
     benefits: [
       "Street hassle is rare, and people mostly leave you alone.",
-      "Buying a handwoven sinh supports the women who made it, and it gets you lots of smiles.",
-      "Family guesthouses are often run by a woman who will look out for you."
+      "Buying a handwoven sinh supports the women who made it, and it gets you lots of smiles. Excellent.",
+      "Family guesthouses are often run by a woman who will look out for you. Do not depend on this."
     ],
     // Women, Peace and Security (WPS) Index, from Georgetown University.
     // Numbers without quotes.
@@ -363,9 +363,9 @@ REGAN_DATA["laos"] = {
     image: "",
     goodFor: ["🐃 Animals", "🍦 Ice cream"],
     why: [
-      "A small farm where you can feed, wash and walk water buffalo, and meet the calves.",
-      "It rents buffalo from local farmers, looks after their health, and gives them back in better shape. So visiting helps the village too.",
-      "They turn the milk into cheese and ice cream, in flavours like lemongrass and coconut. You know what to do."
+      "A small farm where you can feed, wash and walk water buffalo, and meet the calves. They rent the buffalos from locals which could be considered dairy prosititution. Allegedly this is ethical.",
+      "They do also look after their health and give them back in better shape.",
+      "They turn the milk into cheese and ice cream, in flavours like lemongrass and coconut. How just fantastic and tasty and wonderful. Lemongrass. "
     ],
     where: "Near Luang Prabang",
     mapLink: "https://www.google.com/maps/search/?api=1&query=Laos%20Buffalo%20Dairy%20Luang%20Prabang",
@@ -373,8 +373,8 @@ REGAN_DATA["laos"] = {
     open: "Daytime. Message them for tour times",
     price: "About 220,000 kip for the short tour",
     tips: [
-      "Do it on the same day as Kuang Si. There’s a rescue centre for bears beside the waterfall, so that’s two lots of animals in one day.",
-      "Wear shoes that can get muddy, and leave room for ice cream."
+      "Do it on the same day as Kuang Si. There’s a rescue centre for bears beside the waterfall, so you can kill two animals with one stone. Maybe one of my rare, less suitable metaphors.",
+      "Wear shoes that can get muddy, and leave room for ice cream. I can't remember if you told me you like ice cream, but I'm assuming. If you don't, then don't."
     ],
     checked: "December 2026"
   },
