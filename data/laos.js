@@ -226,7 +226,7 @@ REGAN_DATA["laos"] = {
   // To hide the box, delete all the notes so only [] is left.
   phraseNotes: [
     "Add Jao to end of sentence to be polite",
-    "Locals may say Lee-gan as no strong ‘r’ sound"
+    "Locals may say Lee-gan as no strong ‘r’ sound. This isn't racist, it's just factual"
   ],
 
   /* 6. I LOVE RAIN (weather) ---------------------------------------- */
