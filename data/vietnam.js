@@ -282,27 +282,27 @@ REGAN_DATA["vietnam"] = {
       name: "Rove beetle",
       emoji: "🪲",
       image: "images/wildlife/rove-beetle.webp",
-      where: "Bedrooms at night, near bright lights, mostly in the rainy season. It’s tiny, with orange and black stripes.",
-      whatToDo: "**Don’t squash it.** The irritating stuff is inside it. Blow it off, or let it walk onto a piece of paper.",
-      weakness: "Darkness. It comes for the light, so close the windows and curtains, and check your sheets and towel.",
-      ifItGetsYou: "Wash gently with soap and water straight away, and don’t scratch. It can turn into a burning, blistered line. See a pharmacist or doctor if it does."
+      where: "Bedrooms at night, near bright lights, mostly in the rainy season. It’s tiny, with orange and black stripes. Like rotting carrots.",
+      whatToDo: "**Don’t squash it.** The irritating stuff is inside its body. Blow it away, or let it walk onto a piece of paper.",
+      weakness: "Darkness. It comes for the light (bit creepy), so close windows and curtains, and check your sheets and towel.",
+      ifItGetsYou: "Wash gently with soap and water straight away, and don’t scratch it. It can turn into a burning, blistered line. See a pharmacist or doctor if it does."
     },
     {
       name: "Many-banded krait",
       emoji: "🐍",
       image: "images/wildlife/many-banded-krait.webp",
-      where: "Near water and rice fields, and only out at night. It has black and white stripes.",
-      whatToDo: "Back away and leave it alone, even if it looks sleepy.",
-      weakness: "Mosquito nets. Tuck yours in, don’t sleep on the floor, and use a torch at night.",
-      ifItGetsYou: "**Go to hospital even if it doesn’t hurt**, because this one often doesn’t. Call 115, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it."
+      where: "Near water and rice fields, and only out at night. It has black and white stripes so like a zebra.",
+      whatToDo: "Back away and leave it alone, even if it looks sleepy. Because obviously if it was really sleepy you would approach it.",
+      weakness: "Mosquito nets. Tuck yours in, don’t sleep on the floor, and use a torch at night. Regan you really need to bring mosquito nets or get some.",
+      ifItGetsYou: "**Go to hospital even if it doesn’t hurt**, because this one often doesn’t. It probably won't hurt because you're so tough, yes, but trust me here. Call 115, or get to a hospital straight away. Keep the bitten arm or leg still and take off your rings. Don’t cut it, suck it or tie anything tight around it."
     },
     {
       name: "Long-spined sea urchin",
       emoji: "🌊",
       image: "images/wildlife/sea-urchin.webp",
-      where: "Rocks and coral, anywhere you might put your foot down while snorkelling.",
+      where: "Rocks and coral, anywhere you might put your foot down while snorkelling. Vaguely resembles that spiky ball you put in a tumble dryer.",
       whatToDo: "Float, don’t stand. Look before you put your feet down and wear water shoes.",
-      weakness: "It can’t chase you. It can barely walk.",
+      weakness: "It can’t chase you. It can barely walk. It is actually quite insane to think that it walks.",
       ifItGetsYou: "Soak it in hot (not scalding) water for at least 30 minutes. Pull out any spines you can reach with tweezers, and see a doctor about deep ones."
     }
   ],
@@ -311,19 +311,19 @@ REGAN_DATA["vietnam"] = {
   woman: {
     // How women are seen here
     views: [
-      "Vietnam has two women’s days: 8 March and 20 October. Both mean flowers everywhere.",
-      "Two of the country’s biggest heroes are the Trung sisters, who led an army nearly 2,000 years ago.",
-      "Most women work, but they’re usually expected to do most of the housework too."
+      "Vietnam has two women’s days: 8 March and 20 October. Both mean flowers everywhere. It is part of a wide conspiracy to kill people like me with pollen allergies.",
+      "Two of the country’s biggest heroes are the Trung sisters, who led an army nearly 2,000 years ago. And before you say, no. Trung is not an acceptable girl name.",
+      "Most women work, but they’re usually expected to do most of the housework too. Apparently they don't mop unless someone plays their mopping song. Very understandable."
     ],
     challenges: [
-      "Phones and bags get snatched by people on motorbikes, mostly in Ho Chi Minh City. Keep them away from the road.",
+      "Phones and bags get snatched by people on motorbikes, mostly in Ho Chi Minh City. Keep them away from the road. So essentially keep yourself away from the road.",
       "Only use Grab or a proper taxi at night. Assaults have been linked to unlicensed drivers.",
-      "Expect very direct questions about your age, weight and love life."
+      "Expect very direct questions about your age, weight and love life. I wish I could see the look on your face when this happens."
     ],
     benefits: [
       "Grab has a share trip button, and it shows the driver’s name and number plate.",
-      "If you’re there on 8 March, you’ll probably be given a flower.",
-      "Older women will treat you like a granddaughter. Accept the food."
+      "If you’re there on 8 March, you’ll probably be given a flower. Woohoo.",
+      "Older women will treat you like a granddaughter. Accept the food. This is not a drill."
     ],
     // Women, Peace and Security (WPS) Index, from Georgetown University.
     // Numbers without quotes.
@@ -341,9 +341,9 @@ REGAN_DATA["vietnam"] = {
     image: "",
     goodFor: ["🎨 Art", "🏺 History", "👐 Make your own"],
     why: [
-      "The building looks like a set of giant pots spinning on a potter’s wheel. It’s wonderfully strange.",
-      "People in this village have made pottery for hundreds of years, and nearly every house is still a workshop.",
-      "You can make your own bowl on a wheel. It’ll be terrible and you’ll love it."
+      "The building looks like a set of giant pots spinning on a potter’s wheel. It’s like a massive supervillain house.",
+      "People in this village have made pottery for hundreds of years, and nearly every house is still a workshop. I don't want to even think about the economics of the pottery market in that town.",
+      "You can make your own bowl on a wheel. I'm sure you will make a great one. "
     ],
     where: "Bat Trang, near Hanoi",
     mapLink: "https://www.google.com/maps/search/?api=1&query=Bat%20Trang%20Pottery%20Museum%20Hanoi",
@@ -352,7 +352,7 @@ REGAN_DATA["vietnam"] = {
     price: "About 60,000 dong, and a bit more to make a pot",
     tips: [
       "Wander around the pottery market too. It’s cheaper than Hanoi’s Old Quarter.",
-      "Clay needs time to dry and bake, so ask if they can have yours ready, or post it."
+      "Clay needs time to dry and bake, so ask if they can have yours ready, or post it. If you have any Vietnamese friends, maybe you can get them to send it to their parents' house."
     ],
     checked: "December 2026"
   },
