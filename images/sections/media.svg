@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Lost in the music -->
+  <rect width="100" height="100" fill="#6d4a80"/>
+  <g transform="translate(9 21) scale(.82)">
+  <rect x="7" y="50" width="86" height="60" rx="15" fill="#12999a"/>
+  <!-- long curly hair, behind -->
+  <g fill="#2b1a14"><rect x="28" y="22" width="44" height="46" rx="14"/><circle cx="50" cy="23" r="7"/><circle cx="42" cy="24" r="7"/><circle cx="58" cy="24" r="7"/><circle cx="34.5" cy="28" r="7.5"/><circle cx="65.5" cy="28" r="7.5"/><circle cx="28.5" cy="35" r="8"/><circle cx="71.5" cy="35" r="8"/><circle cx="24" cy="43" r="9"/><circle cx="76" cy="43" r="9"/><circle cx="23" cy="53" r="9"/><circle cx="77" cy="53" r="9"/><circle cx="22" cy="63" r="9"/><circle cx="78" cy="63" r="9"/><circle cx="24" cy="72" r="8"/><circle cx="76" cy="72" r="8"/><circle cx="33" cy="50" r="8"/><circle cx="67" cy="50" r="8"/><circle cx="33" cy="62" r="8"/><circle cx="67" cy="62" r="8"/></g>
+  <path d="M18 110V84Q19 69 38 66L50 70L62 66Q81 69 82 84V110Z" fill="#20242c"/>
+  <path d="M34 67V110M66 67V110" stroke="#12999a" stroke-width="7"/>
+  <path d="M43 54H57V67Q50 74 43 67Z" fill="#eebf9f"/>
+  <ellipse cx="50" cy="42" rx="16" ry="18" fill="#fad7bf"/>
+  <!-- curls in front -->
+  <g fill="#2b1a14"><circle cx="50" cy="24" r="4.5"/><circle cx="44" cy="25" r="5"/><circle cx="56" cy="25" r="5"/><circle cx="38" cy="29" r="5.5"/><circle cx="62" cy="29" r="5.5"/><circle cx="33.5" cy="33" r="5.5"/><circle cx="66.5" cy="33" r="5.5"/><circle cx="32" cy="41" r="5"/><circle cx="68" cy="41" r="5"/><circle cx="31.5" cy="49" r="5"/><circle cx="68.5" cy="49" r="5"/><circle cx="31" cy="58" r="5.5"/><circle cx="69" cy="58" r="5.5"/><circle cx="30" cy="67" r="5.5"/><circle cx="70" cy="67" r="5.5"/></g>
+  <path d="M24.4 36a3.6 3.6 0 1 1 5.4 3M75.6 36a3.6 3.6 0 1 0 -5.4 3M19.9 45a3.6 3.6 0 1 1 5.4 3M80.1 45a3.6 3.6 0 1 0 -5.4 3M20.4 56a3.6 3.6 0 1 1 5.4 3M79.6 56a3.6 3.6 0 1 0 -5.4 3M19.4 67a3.6 3.6 0 1 1 5.4 3M80.6 67a3.6 3.6 0 1 0 -5.4 3M35.4 26a3.6 3.6 0 1 1 5.4 3M64.6 26a3.6 3.6 0 1 0 -5.4 3M28.4 62a3.6 3.6 0 1 1 5.4 3M71.6 62a3.6 3.6 0 1 0 -5.4 3" fill="none" stroke="#4d3125" stroke-width="1.7" stroke-linecap="round"/>
+  <!-- earrings: gold music notes -->
+  <g transform="translate(32.5 57)"><path d="M0 -4V1" stroke="#f6c03a" stroke-width="1.1" stroke-linecap="round"/><path d="M-2.6 9.6V1.6L4 .2V8.200" fill="none" stroke="#f6c03a" stroke-width="1.6" stroke-linejoin="round"/><ellipse cx="-4.200" cy="9.800" rx="2.500" ry="1.900" fill="#f6c03a"/><ellipse cx="2.400" cy="8.400" rx="2.500" ry="1.900" fill="#f6c03a"/></g><g transform="translate(67.5 57)"><path d="M0 -4V1" stroke="#f6c03a" stroke-width="1.1" stroke-linecap="round"/><path d="M-2.6 9.6V1.6L4 .2V8.200" fill="none" stroke="#f6c03a" stroke-width="1.6" stroke-linejoin="round"/><ellipse cx="-4.200" cy="9.800" rx="2.500" ry="1.900" fill="#f6c03a"/><ellipse cx="2.400" cy="8.400" rx="2.500" ry="1.900" fill="#f6c03a"/></g>
+  <path d="M40.5 37Q43.5 34.5 46.5 36.5M53.5 36.5Q56.5 34.5 59.5 37" fill="none" stroke="#2b1a14" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M40.500 42.500Q43.500 45.800 46.500 42.500M53.500 42.500Q56.500 45.800 59.500 42.500" fill="none" stroke="#2b1a14" stroke-width="2.200" stroke-linecap="round"/>
+  <path d="M44.500 51Q50 56 55.500 51" fill="none" stroke="#8c2f39" stroke-width="2.200" stroke-linecap="round"/>
+  <!-- headphones -->
+  <path d="M27 42Q25 13 50 13T73 42" fill="none" stroke="#f6f1e4" stroke-width="5.500" stroke-linecap="round"/>
+  <rect x="21.500" y="35" width="12" height="19" rx="5.500" fill="#e2574c"/><rect x="66.500" y="35" width="12" height="19" rx="5.500" fill="#e2574c"/>
+  </g>
+  <!-- notes in the air -->
+  <g fill="#f6d77a" stroke="#f6d77a"><path d="M12 31V17L22 14V28" fill="none" stroke-width="2.600" stroke-linejoin="round"/><ellipse cx="9.500" cy="31" rx="3.600" ry="2.700"/><ellipse cx="19.500" cy="28" rx="3.600" ry="2.700"/>
+  <path d="M85 30V13Q86 18 92 20" fill="none" stroke-width="2.600" stroke-linecap="round"/><ellipse cx="82.200" cy="30" rx="3.800" ry="2.800"/></g>
+</svg>

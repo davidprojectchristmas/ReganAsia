@@ -355,5 +355,26 @@ REGAN_DATA["vietnam"] = {
       "Clay needs time to dry and bake, so ask if they can have yours ready, or post it."
     ],
     checked: "December 2026"
+  },
+
+  /* 10. FOREIGN MEDIA ------------------------------------------------ */
+  // The top 5 songs, from number 1 down. link: the album on Spotify.
+  // meaning: an English (or easier to read) name for the song, if it needs one.
+  // chart: where the top 5 comes from. note: an extra line underneath, or "".
+  media: {
+    chart: "Most played on Spotify in Vietnam in 2026",
+    note: "",
+    songs: [
+      { title: "Không Buông", meaning: "Not Letting Go", artist: "Hngle, Ari",
+        link: "https://open.spotify.com/album/6XkJNJGMV0VxaaxlfB3ss3" },
+      { title: "Exit Sign", artist: "HIEUTHUHAI, marzuz",
+        link: "https://open.spotify.com/album/3Im5W6U3uL6A5fzahEG05u" },
+      { title: "In Love", artist: "Low G, JustaTee",
+        link: "https://open.spotify.com/album/1x5AiQ50WfsWCryL3zvdLx" },
+      { title: "SWIM", artist: "BTS",
+        link: "https://open.spotify.com/album/3ukkRHDHbN8tNRPKsGZR1h" },
+      { title: "Tìm Em", meaning: "Finding You", artist: "Hngle, Bảo Anh",
+        link: "https://open.spotify.com/album/4qCaDixeJX4LXWMZs6rVyl" }
+    ]
   }
 };

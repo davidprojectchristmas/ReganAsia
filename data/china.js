@@ -361,5 +361,26 @@ REGAN_DATA["china"] = {
       "Shenzhen is right beside Hong Kong, if you’re passing through."
     ],
     checked: "December 2026"
+  },
+
+  /* 10. FOREIGN MEDIA ------------------------------------------------ */
+  // The top 5 songs, from number 1 down. link: the album on Spotify.
+  // meaning: an English (or easier to read) name for the song, if it needs one.
+  // chart: where the top 5 comes from. note: an extra line underneath, or "".
+  media: {
+    chart: "Most played on Apple Music in China in 2026, counted by Recotop",
+    note: "Spotify is blocked in China, so download these before you go.",
+    songs: [
+      { title: "晴天", meaning: "Sunny Day", artist: "Jay Chou",
+        link: "https://open.spotify.com/album/41FqSrFn288xsdvADjJGxH" },
+      { title: "搁浅", meaning: "Stranded", artist: "Jay Chou",
+        link: "https://open.spotify.com/album/27I7fCoQRSdL9PT1nFWEPC" },
+      { title: "我怀念的", meaning: "What I Miss", artist: "Stefanie Sun",
+        link: "https://open.spotify.com/album/6mBrt99J1sFWMQ9LzPHLGw" },
+      { title: "花海", meaning: "Floral Sea", artist: "Jay Chou",
+        link: "https://open.spotify.com/album/0fkMjJ6DC98IHFWZWBC3c4" },
+      { title: "爱错", meaning: "Love Gone Wrong", artist: "Leehom Wang",
+        link: "https://open.spotify.com/album/5ZIVHMr3z5QzB2AB2zeSTm" }
+    ]
   }
 };

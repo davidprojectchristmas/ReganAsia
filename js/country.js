@@ -4,7 +4,7 @@
    Change something here and it changes for every country at once.
    The words themselves live in data/<country>.js.
 
-   The 9 sections are listed in SECTIONS below, in the order they appear.
+   The 10 sections are listed in SECTIONS below, in the order they appear.
    Each has a little handwritten intro line, and a "draw" function that
    turns the data into what you see on screen. Their names and icons are
    in js/sections.js.
@@ -43,7 +43,7 @@
   document.body.appendChild(script);
 
 
-  /* ---------- The 9 sections (same order for every country) ---------- */
+  /* ---------- The 10 sections (same order for every country) --------- */
   var SECTIONS = [
     {
       key: "essentials",
@@ -98,6 +98,12 @@
       intro: "You can go here or not. I thought it sounded cool. Do your own research though just in case.",
       // This one has its own file: js/tshirt.js
       draw: function (d) { return drawTshirt(d, country); }
+    },
+    {
+      key: "media",
+      intro: "What everyone here was listening to in 2026.",
+      // This one has its own file: js/media.js
+      draw: function (d) { return drawMedia(d, country); }
     }
   ];
 
@@ -111,7 +117,7 @@
       '<p class="hero-local" lang="' + country.lang + '">' + txt(country.localName) + '</p>' +
       '<p class="hero-tag">' + txt(country.tagline) + '</p>';
 
-    // The 9 fold-out sections
+    // The 10 fold-out sections
     document.getElementById("sections").innerHTML = SECTIONS.map(function (s, i) {
       var name = SECTION_NAMES[s.key];
       var part = data[s.key] || {};

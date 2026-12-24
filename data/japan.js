@@ -358,5 +358,26 @@ REGAN_DATA["japan"] = {
       "Bears have been seen around Arashiyama, so go in the daytime and check the signs."
     ],
     checked: "December 2026"
+  },
+
+  /* 10. FOREIGN MEDIA ------------------------------------------------ */
+  // The top 5 songs, from number 1 down. link: the album on Spotify.
+  // meaning: an English (or easier to read) name for the song, if it needs one.
+  // chart: where the top 5 comes from. note: an extra line underneath, or "".
+  media: {
+    chart: "Billboard Japan Hot 100, the whole of 2026",
+    note: "",
+    songs: [
+      { title: "IRIS OUT", artist: "Kenshi Yonezu",
+        link: "https://open.spotify.com/album/06re45NBDCPah74jnVOISQ" },
+      { title: "好きすぎて滅！", meaning: "Sukisugite Metsu!", artist: "M!LK",
+        link: "https://open.spotify.com/album/5NoQKWfn3PFMc8Xk365bv4" },
+      { title: "爆裂愛してる", meaning: "Bakuretsu Aishiteru", artist: "M!LK",
+        link: "https://open.spotify.com/album/5NoQKWfn3PFMc8Xk365bv4" },
+      { title: "lulu.", artist: "Mrs. GREEN APPLE",
+        link: "https://open.spotify.com/album/2bgYqKlmGJkD5ugrOyK4bI" },
+      { title: "AIZO", artist: "King Gnu",
+        link: "https://open.spotify.com/album/7BAFUXup2XFZpcnCmLjXmM" }
+    ]
   }
 };

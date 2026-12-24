@@ -20,7 +20,7 @@ Once it's added to the iPhone Home Screen, it works with no internet.
 | `js/travel.js` | The plane animation between pages | Only to change its speed |
 | `country.html` + `js/country.js` | The one shared template for all 7 country pages | Only to change the design |
 | `js/essentials.js` | Draws The Essentials as a scrapbook | Only to change the design |
-| `js/sections.js` | The names and icons of the 9 sections (pictures are in `images/sections/`) | Only to rename a section or change its icon |
+| `js/sections.js` | The names and icons of the 10 sections (pictures are in `images/sections/`) | Only to rename a section or change its icon |
 | `request.html` + `js/request.js` | The request form Regan uses to ask for changes | Only to change its questions |
 | `js/jail.js` | Draws Stay Out of Jail | Only to change the design |
 | `js/wow.js` | Draws Wow. | Only to change the design |
@@ -31,6 +31,7 @@ Once it's added to the iPhone Home Screen, it works with no internet.
 | `js/wildlife.js` | Draws Looks Like Friend, Might Not Be | Only to change the design |
 | `js/woman.js` | Draws Being a Woman | Only to change the design |
 | `js/tshirt.js` | Draws Put That on a Tshirt | Only to change the design |
+| `js/media.js` | Draws Foreign Media | Only to change the design |
 | `css/style.css` | All the colours and styling, including each country's theme | Only to change the design |
 | `fonts/`, `images/icons/` | Fonts and the app icon | No |
 

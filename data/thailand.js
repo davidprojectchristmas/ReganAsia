@@ -292,7 +292,7 @@ REGAN_DATA["thailand"] = {
       where: "All over the place, especially near still water and around sunrise and sunset. Creepy little bastards.",
       whatToDo: "Use a strong DEET repellent (up to 50%), day and night. Put it on after sun cream. Wear long sleeves and sleep under a net. Unfortunately 4 pillows will not do anything to help you.",
       weakness: "Wind. It’s a terrible flyer so point a fan at yourself. Wouldn't recommend blowing air at it though.",
-      ifItGetsYou: "Don't scratch yourself. It can get infect and you also would look flea-ridden. If you get a fever, a bad headache or aching joints, see a doctor as soon as you can. Take paracetamol, **not ibuprofen or aspirin**, until they rule out dengue fever (horrible)."
+      ifItGetsYou: "Don't scratch yourself. It can get infected and you also would look flea-ridden. If you get a fever, a bad headache or aching joints, see a doctor as soon as you can. Take paracetamol, **not ibuprofen or aspirin**, until they rule out dengue fever (horrible)."
     },
     {
       name: "Stray dog",
@@ -344,7 +344,7 @@ REGAN_DATA["thailand"] = {
     ],
     challenges: [
       "Women can’t touch monks or hand them things. Put it down in front of them instead. Please don't try to touch them to prove feminism. This is a very bad idea.",
-      "A few temples in Chiang Mai don’t let women into the holiest building, such as the Silver Temple’s main hall. There’ll be a sign indicating some sort of "no women" sentiment.",
+      "A few temples in Chiang Mai don’t let women into the holiest building, such as the Silver Temple’s main hall. There’ll be a sign indicating some sort of “no women” sentiment.",
       "Drink spiking happens in party areas and at full moon parties. So when you are out at these events, keep an eye on your tankard."
     ],
     benefits: [
@@ -367,7 +367,7 @@ REGAN_DATA["thailand"] = {
     image: "",
     goodFor: ["🎨 Art", "🎭 Puppets", "🏠 History"],
     why: [
-      "It's an ancient art-workshop café - not an internet café but its surely even better.It's beside a quiet canal and has loads of paintings, masks and statues.",
+      "It's an ancient art-workshop café - not an internet café but it's surely even better. It's beside a quiet canal and has loads of paintings, masks and statues.",
       "It’s the home of a small Thai puppet theatre. It takes three people to move each puppet, and they like to tease the audience.",
       "You can drink coffee while watching incredible art and puppets. I'm only a little bit worried you might decide to stay here forever. They have a KPMG in Thailand so it could work but flights would be tricky."
     ],
@@ -381,5 +381,26 @@ REGAN_DATA["thailand"] = {
       "If you go at the weekend, more of the little shops along the canal will be open."
     ],
     checked: "December 2026"
+  },
+
+  /* 10. FOREIGN MEDIA ------------------------------------------------ */
+  // The top 5 songs, from number 1 down. link: the album on Spotify.
+  // meaning: an English (or easier to read) name for the song, if it needs one.
+  // chart: where the top 5 comes from. note: an extra line underneath, or "".
+  media: {
+    chart: "Most played on Spotify in Thailand in 2026",
+    note: "",
+    songs: [
+      { title: "กลัวว่าฉันจะไม่เสียใจ", meaning: "Fear", artist: "PURPEECH",
+        link: "https://open.spotify.com/album/1Uwz9ZHd0kCz4cqxNCUs7K" },
+      { title: "ดาวตก", meaning: "Wish", artist: "WANYAi, Z9",
+        link: "https://open.spotify.com/album/1n6smSBWNrb9p3L0vFAilq" },
+      { title: "Beat It Up", artist: "NCT DREAM",
+        link: "https://open.spotify.com/album/7jd5hUsxFPUsM0dqfpRjmp" },
+      { title: "Living Death", artist: "PUN",
+        link: "https://open.spotify.com/album/13Lok3WGq1u7Kby0x9hF5Y" },
+      { title: "ฝากให้เขารัก", meaning: "Fak Hai Khao Rak", artist: "Yes’sir Days",
+        link: "https://open.spotify.com/album/1jnegCzaepXCGuPhyqNtdd" }
+    ]
   }
 };
