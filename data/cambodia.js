@@ -268,28 +268,28 @@ REGAN_DATA["cambodia"] = {
       name: "Mosquito",
       emoji: "🦟",
       image: "images/wildlife/mosquito.webp",
-      where: "Everywhere, especially at Angkor around sunrise and sunset.",
-      whatToDo: "Use a strong DEET repellent (up to 50%), day and night, and put it on after sun cream. Wear long sleeves and sleep under a net.",
-      weakness: "Wind. It’s a terrible flyer, so point a fan at yourself.",
-      ifItGetsYou: "Try not to scratch. If you get a fever, a bad headache or aching joints, see a doctor. Take paracetamol, **not ibuprofen or aspirin**, until they rule out dengue."
+      where: "All over the place, especially at Angkor around sunrise and sunset. Creepy little bastards.",
+      whatToDo: "Use a strong DEET repellent (up to 50%), day and night. Put it on after sun cream. Wear long sleeves and sleep under a net. Unfortunately 4 pillows will not do anything to help you.",
+      weakness: "Wind. It’s a terrible flyer so point a fan at yourself. Wouldn't recommend blowing air at it though.",
+      ifItGetsYou: "Don't scratch yourself. It can get infected and you also would look flea-ridden. If you get a fever, a bad headache or aching joints, see a doctor as soon as you can. Take paracetamol, **not ibuprofen or aspirin**, until they rule out dengue fever (horrible)."
     },
     {
       name: "Stray dog",
       emoji: "🐕",
       image: "images/wildlife/stray-dog.webp",
       where: "Beaches, side streets and temples.",
-      whatToDo: "Stand still, arms by your sides, and look away. Don’t run. When it settles, back away slowly.",
+      whatToDo: "Stand still, arms by your sides, and look away. I don't care if it has a foot missing or anything - don't give it attention. Don’t run. When it calms down a bit, back away slowly.",
       weakness: "Boredom. If you don’t run, there’s nothing to chase.",
-      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t wait until it’s convenient."
+      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don't just wait until it’s convenient."
     },
     {
       name: "Long-tailed macaque",
       emoji: "🐒",
       image: "images/wildlife/long-tailed-macaque.webp",
-      where: "Around the Angkor temples, waiting for a picnic.",
-      whatToDo: "Hide food, drinks and plastic bags. Don’t stare or show your teeth, because it takes that as a threat. Walk away slowly.",
-      weakness: "Being ignored. No snacks, no interest.",
-      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t wait until it’s convenient."
+      where: "Around the Angkor temples, waiting for a picnic. It works in a gang - not Albanian.",
+      whatToDo: "Hide food, drinks, sunglasses and plastic bags. Don’t stare or show your teeth, because it takes that as a threat. So curb your intensely friendly instinct to smile at everything and everyone. Walk away slowly.",
+      weakness: "Being ignored. No snacks, no interest. I can relate to this a lot. Not about you, but about general life.",
+      ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t just wait until it’s convenient."
     },
     {
       name: "Indochinese spitting cobra",
