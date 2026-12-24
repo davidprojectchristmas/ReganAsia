@@ -377,5 +377,26 @@ REGAN_DATA["laos"] = {
       "Wear shoes that can get muddy, and leave room for ice cream."
     ],
     checked: "December 2026"
+  },
+
+  /* 10. FOREIGN MEDIA ------------------------------------------------ */
+  // The top 5 songs, from number 1 down. link: the album on Spotify.
+  // meaning: an English (or easier to read) name for the song, if it needs one.
+  // chart: where the top 5 comes from. note: an extra line underneath, or "".
+  media: {
+    chart: "There’s no official yearly chart for Laos, so these are the 2026 songs on Spotify with the most YouTube plays there (up to October)",
+    note: "",
+    songs: [
+      { title: "ຕາຍຍ້ອນກຽດ", meaning: "Tai Nyon Kiat", artist: "Tee Oudalay",
+        link: "https://open.spotify.com/album/3NHovZbAPRenjVieTAMdSi" },
+      { title: "เพราะพี่รักจริง", meaning: "Because I Really Love You", lang: "th", artist: "Nueng BK Band",
+        link: "https://open.spotify.com/album/5h5pvxWR5Qo0EMc2kfXjwC" },
+      { title: "ເປັນໄປບໍ່ໄດ້", meaning: "Impossible", artist: "Youd Salavan",
+        link: "https://open.spotify.com/album/6oEiBW6Qs3L5ohDLpwttgY" },
+      { title: "ทิ้งกันไม่ได้หรอก", meaning: "You Can’t Leave Me", lang: "th", artist: "JSPKK",
+        link: "https://open.spotify.com/album/1gJ9DBHslRmnIMBSm218o6" },
+      { title: "นาฬิกาทราย", meaning: "Hourglass", lang: "th", artist: "BOWKYLION, Joey Phuwasit",
+        link: "https://open.spotify.com/album/0uOFuflrHAMrKt3CXmtOsW" }
+    ]
   }
 };

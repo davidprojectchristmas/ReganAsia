@@ -382,5 +382,26 @@ REGAN_DATA["thailand"] = {
       "Go at the weekend, when more of the little shops along the canal are open."
     ],
     checked: "December 2026"
+  },
+
+  /* 10. FOREIGN MEDIA ------------------------------------------------ */
+  // The top 5 songs, from number 1 down. link: the album on Spotify.
+  // meaning: an English (or easier to read) name for the song, if it needs one.
+  // chart: where the top 5 comes from. note: an extra line underneath, or "".
+  media: {
+    chart: "Most played on Spotify in Thailand in 2026",
+    note: "",
+    songs: [
+      { title: "กลัวว่าฉันจะไม่เสียใจ", meaning: "Fear", artist: "PURPEECH",
+        link: "https://open.spotify.com/album/1Uwz9ZHd0kCz4cqxNCUs7K" },
+      { title: "ดาวตก", meaning: "Wish", artist: "WANYAi, Z9",
+        link: "https://open.spotify.com/album/1n6smSBWNrb9p3L0vFAilq" },
+      { title: "Beat It Up", artist: "NCT DREAM",
+        link: "https://open.spotify.com/album/7jd5hUsxFPUsM0dqfpRjmp" },
+      { title: "Living Death", artist: "PUN",
+        link: "https://open.spotify.com/album/13Lok3WGq1u7Kby0x9hF5Y" },
+      { title: "ฝากให้เขารัก", meaning: "Fak Hai Khao Rak", artist: "Yes’sir Days",
+        link: "https://open.spotify.com/album/1jnegCzaepXCGuPhyqNtdd" }
+    ]
   }
 };

@@ -352,5 +352,26 @@ REGAN_DATA["south-korea"] = {
       "Buam-dong is full of nice cafés, so stay for one."
     ],
     checked: "December 2026"
+  },
+
+  /* 10. FOREIGN MEDIA ------------------------------------------------ */
+  // The top 5 songs, from number 1 down. link: the album on Spotify.
+  // meaning: an English (or easier to read) name for the song, if it needs one.
+  // chart: where the top 5 comes from. note: an extra line underneath, or "".
+  media: {
+    chart: "Most played on Spotify in South Korea in 2026",
+    note: "",
+    songs: [
+      { title: "Who", artist: "Jimin",
+        link: "https://open.spotify.com/album/15XcLhiVMlSOipUddTNDnr" },
+      { title: "Don’t Say You Love Me", artist: "Jin",
+        link: "https://open.spotify.com/album/3DmDoHxAeEiDFNWrHSKAdQ" },
+      { title: "REDRED", artist: "CORTIS",
+        link: "https://open.spotify.com/album/2zEdi42kfgLEySoikGJMFT" },
+      { title: "Seven", artist: "Jung Kook, Latto",
+        link: "https://open.spotify.com/album/5pSk3c3wVwnb2arb6ohCPU" },
+      { title: "0+0", artist: "HANRORO",
+        link: "https://open.spotify.com/album/2DV7iVJ7L5DRQijgjyqLyQ" }
+    ]
   }
 };

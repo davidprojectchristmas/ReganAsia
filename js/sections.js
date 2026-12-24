@@ -1,5 +1,5 @@
 /* =====================================================================
-   SECTION NAMES: the 9 sections, in the order they appear.
+   SECTION NAMES: the 10 sections, in the order they appear.
 
    Used by the country pages and by the request form, so changing a name
    here changes it in both places. (The handwritten line under each title
@@ -21,5 +21,6 @@ var SECTION_NAMES = {
   weather:       { image: "images/sections/weather.svg", title: "I Love Rain" },
   wildlife:      { icon: "🕷️", title: "Looks Like Friend, Might Not Be" },
   woman:         { image: "images/sections/woman.svg", title: "Being a Woman" },
-  tshirt:        { image: "images/sections/tshirt.svg", title: "Put That on a Tshirt" }
+  tshirt:        { image: "images/sections/tshirt.svg", title: "Put That on a Tshirt" },
+  media:         { image: "images/sections/media.svg", title: "Foreign Media" }
 };

@@ -361,5 +361,26 @@ REGAN_DATA["cambodia"] = {
       "Buy your pass from Angkor Enterprise (the official seller), and cover your shoulders and knees."
     ],
     checked: "December 2026"
+  },
+
+  /* 10. FOREIGN MEDIA ------------------------------------------------ */
+  // The top 5 songs, from number 1 down. link: the album on Spotify.
+  // meaning: an English (or easier to read) name for the song, if it needs one.
+  // chart: where the top 5 comes from. note: an extra line underneath, or "".
+  media: {
+    chart: "There’s no official yearly chart for Cambodia, so these are the 2026 songs on Spotify with the most YouTube plays there (up to October)",
+    note: "",
+    songs: [
+      { title: "មេតំបន់", meaning: "Me Tambon", artist: "Tep Piseth",
+        link: "https://open.spotify.com/album/0XJ4nBLq0RZMlVf43WFIIm" },
+      { title: "WAY YOU ARE", artist: "Jady, Jenna Norodom",
+        link: "https://open.spotify.com/album/1yyOAKgM3XIqNgjs4Fm79U" },
+      { title: "នារី High Show V2", meaning: "Neary High Show V2", artist: "Thanz",
+        link: "https://open.spotify.com/album/4FPUvwlPiq1OKNgxhWj2Su" },
+      { title: "BLUE STORY", artist: "VannDa",
+        link: "https://open.spotify.com/album/1JKvdDu4kB4TLT49R065rv" },
+      { title: "ជនទី៣", meaning: "The Third Person", artist: "Pich Solikah",
+        link: "https://open.spotify.com/album/58ywfJQcWDvTxJvl7ziu8S" }
+    ]
   }
 };
