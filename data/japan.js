@@ -267,9 +267,9 @@ REGAN_DATA["japan"] = {
       name: "Asian giant hornet",
       emoji: "🐝",
       image: "images/wildlife/asian-giant-hornet.webp",
-      where: "Woods, parks and hiking trails, more in summer and autumn.",
-      whatToDo: "Don’t swat it. Back away calmly. If you’ve disturbed a nest, cover your head and get at least 20 metres away. Don’t crouch down.",
-      weakness: "Distance, and it’s less interested in pale clothes. It goes for dark colours, dark hair and strong perfume, so wear a hat.",
+      where: "Woods, parks and hiking trails, more in summer and autumn. But you could be unlucky enough to find one when you are there.",
+      whatToDo: "Don’t swat it. Back away calmly. This is your fear of wasps on steroids. If you’ve disturbed a nest, cover your head and get at least 20 metres away. Don’t crouch down.",
+      weakness: "Distance, and it’s less interested in pale clothes. It goes for dark colours, dark hair (**especially black**) and strong perfume, so wear a hat and don't smell as nice as you usually do.",
       ifItGetsYou: "Go inside or get well away, then wash the sting and cool it down. If your face swells, you feel faint or it’s hard to breathe, **call 119**."
     },
     {
@@ -277,7 +277,7 @@ REGAN_DATA["japan"] = {
       emoji: "🐛",
       image: "images/wildlife/mukade.webp",
       where: "Damp places: old wooden houses, bathrooms and futons. It’s called a mukade.",
-      whatToDo: "Don’t grab it. Trap it under a bowl or tell the staff, who will have seen one before.",
+      whatToDo: "Don’t grab it. Trap it under a bowl to dissect and eat later, or tell the staff, who will have seen one before.",
       weakness: "Hot water. It can’t cope with it at all.",
       ifItGetsYou: "Wash it with soap and water. Hot (not scalding) water or an ice pack both help, and so do painkillers. See a doctor if you feel unwell or it gets worse."
     },
