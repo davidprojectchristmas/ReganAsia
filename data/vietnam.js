@@ -284,7 +284,7 @@ REGAN_DATA["vietnam"] = {
       image: "images/wildlife/rove-beetle.webp",
       where: "Bedrooms at night, near bright lights, mostly in the rainy season. It’s tiny, with orange and black stripes. Like rotting carrots.",
       whatToDo: "**Don’t squash it.** The irritating stuff is inside its body. Blow it away, or let it walk onto a piece of paper.",
-      weakness: "Darkness. It comes for the light (bit creepy), so close windows and curtains, and check your sheets and towel.",
+      weakness: "Darkness. It comes for the light (just like guys with solar fetishes), so close windows and curtains, and check your sheets and towel.",
       ifItGetsYou: "Wash gently with soap and water straight away, and don’t scratch it. It can turn into a burning, blistered line. See a pharmacist or doctor if it does."
     },
     {
