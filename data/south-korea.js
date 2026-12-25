@@ -257,7 +257,7 @@ REGAN_DATA["south-korea"] = {
       emoji: "🕷️",
       image: "images/wildlife/longhorned-tick.webp",
       where: "Long grass and bushes, from April to November.",
-      whatToDo: "Wear long sleeves, long trousers and long socks on hikes. Don’t sit straight on the grass. Have a shower and check your skin afterwards.",
+      whatToDo: "Wear long sleeves, long trousers and long socks on the many hikes you will go on. Don’t sit straight on the grass. Have a shower and check your lovely pale skin afterwards.",
       weakness: "Long socks. Tuck your trousers in and it can’t get to you.",
       ifItGetsYou: "Use tweezers close to the skin and pull straight out, or let a clinic do it. **See a doctor if you get a fever or a bad stomach within two weeks**, and tell them about the tick."
     },
@@ -287,8 +287,8 @@ REGAN_DATA["south-korea"] = {
                 licence: "CC BY 4.0", licenceLink: "https://creativecommons.org/licenses/by/4.0/" },
       where: "Grass, rocks and streams on hiking trails.",
       whatToDo: "Step back and go around it. Stay on the path, and look before you sit on a rock.",
-      weakness: "Hiking boots. It’s small and stays near the ground.",
-      ifItGetsYou: "Call 119, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it."
+      weakness: "Hiking boots (which I assume you won't have). It’s small and stays near the ground.",
+      ifItGetsYou: "Call 119, or get to a hospital straight away. Keep the bitten arm or leg still and take off your rings. Don’t cut it, suck it or tie anything tight around it."
     },
     {
       name: "Nomura’s jellyfish",
@@ -296,7 +296,7 @@ REGAN_DATA["south-korea"] = {
       image: "images/wildlife/nomuras-jellyfish.webp",
       credit: { by: "Janne Hellsten", link: "https://commons.wikimedia.org/wiki/File:Nomura_jellyfish_2009_Korea_b.jpg",
                 licence: "CC BY 2.0", licenceLink: "https://creativecommons.org/licenses/by/2.0/" },
-      where: "The sea, usually from early summer. It can be wider than you are tall.",
+      where: "The sea, usually from early summer. It can be wider than you are tall. Even wider than your backpack",
       whatToDo: "Get out of the water. Don’t touch one on the beach, because it can still sting.",
       weakness: "It’s enormous, so you can see it coming. It also just drifts.",
       ifItGetsYou: "Rinse it with **sea water**, not fresh water or vinegar. Don’t rub it. Call 119 if you feel unwell."
@@ -307,18 +307,18 @@ REGAN_DATA["south-korea"] = {
   woman: {
     // How women are seen here
     views: [
-      "Korea is modern, but there’s a big gap between men’s and women’s pay, and equality is a heated topic.",
+      "Korea is modern, but there’s a big gap between men’s and women’s pay, and equality is a heated topic. Absolutely get stuck in to the debate over there.",
       "Looks matter a lot here. You’ll see mirrors, beauty shops and skincare on every corner.",
-      "Strangers might comment on your appearance. It’s usually meant as a compliment."
+      "Strangers might comment on your appearance. It’s usually meant as a compliment unless they say something negative. Then it's not."
     ],
     challenges: [
-      "Hidden cameras are a known problem in some toilets, changing rooms and cheap motels. Look for odd holes, and cover them with tissue.",
+      "Hidden cameras are a known problem in some toilets, changing rooms and cheap motels. Look for odd holes, and cover them with tissue. Genuinely some people are just disgusting.",
       "The pink seats on the subway are for pregnant women. Leave them empty."
     ],
     benefits: [
       "It’s one of the safest countries in the world for walking around at night.",
       "Hostels and bathhouses often have women-only floors.",
-      "Skincare heaven. Budget for it.",
+      "Skincare heaven. Budget for it I'd say. Even better value than that Chemist Warehouse.",
       "1330 is a tourist helpline that speaks English."
     ],
     // Women, Peace and Security (WPS) Index, from Georgetown University.
@@ -339,7 +339,7 @@ REGAN_DATA["south-korea"] = {
     why: [
       "A royal holiday villa from the 1800s, hidden behind an art museum. You go up through the museum and walk out into a secret garden.",
       "There’s an old pavilion by a stream, a giant pine tree that’s hundreds of years old, and a view of the mountains.",
-      "The palaces get the crowds. Far fewer people know about this."
+      "The palaces get the crowds. Far fewer people know about this. And now you are one of them."
     ],
     where: "Buam-dong, Seoul",
     mapLink: "https://www.google.com/maps/search/?api=1&query=Seokpajeong%20Seoul%20Museum%20Buam-dong%20Seoul",
@@ -349,7 +349,7 @@ REGAN_DATA["south-korea"] = {
     tips: [
       "Do the garden first. The last entry to it is at 16:00.",
       "Use Naver Map or KakaoMap for the bus. Google Maps isn’t much help in Korea.",
-      "Buam-dong is full of nice cafés, so stay for one."
+      "Buam-dong is full of nice cafés, so stay for a coffee or two or three."
     ],
     checked: "December 2026"
   },
