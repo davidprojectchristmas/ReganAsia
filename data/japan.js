@@ -287,8 +287,8 @@ REGAN_DATA["japan"] = {
       image: "images/wildlife/japanese-macaque.webp",
       where: "Mountains, hot springs and monkey parks.",
       whatToDo: "Keep about 2 metres away. Don’t stare, touch it or show any food. If it opens its mouth wide, look away and leave.",
-      weakness: "Hot baths. It’s far too relaxed to bother you.",
-      ifItGetsYou: "Wash it with soap and water for 15 minutes and see a doctor. Japan doesn’t have rabies, but a monkey bite still needs checking."
+      weakness: "Hot baths. You do not have to bathe the monkey. Just if it happens to be in one, it’s far too relaxed to bother you.",
+      ifItGetsYou: "Wash it with soap and water for 15 minutes and see a doctor (not the monkey - the bite). Japan doesn’t have rabies, but a monkey bite still needs checking."
     },
     {
       name: "Asian black bear",
@@ -296,7 +296,7 @@ REGAN_DATA["japan"] = {
       image: "images/wildlife/asian-black-bear.webp",
       where: "Mountains and forests, and sometimes the edge of towns. There have been far more sightings in the last couple of years.",
       whatToDo: "Check local warnings and carry a bell. If you see one, stay calm and back away slowly while you watch it. **Never run.**",
-      weakness: "Surprises. It wants to avoid you, so make noise and let it hear you coming.",
+      weakness: "Surprises. It wants to avoid you, so make noise and let it hear you coming. If it's black, fight back (not racist, valid bear advice).",
       ifItGetsYou: "If it charges and there’s nowhere to go, lie on your front and cover your head and neck with your hands. **Call 119** as soon as it’s gone."
     },
     {
@@ -305,8 +305,8 @@ REGAN_DATA["japan"] = {
       image: "images/wildlife/mamushi.webp",
       where: "Long grass, rice fields and streams.",
       whatToDo: "Step back and go around it. Stay on the path, and look before you sit down.",
-      weakness: "Boots. It’s small and stays near the ground.",
-      ifItGetsYou: "Call 119, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it."
+      weakness: "Boots. Great shop. It’s small and stays near the ground.",
+      ifItGetsYou: "Call 119, or get to a hospital straight away. Keep the bitten arm or leg still and take off your rings. Don’t cut it, suck it or tie anything tight around it."
     }
   ],
 
@@ -316,12 +316,12 @@ REGAN_DATA["japan"] = {
     views: [
       "Japan got its first female prime minister in October 2025, but women are still rare in top jobs.",
       "Being quiet, neat and considerate is expected of everyone, and of women most of all.",
-      "Travelling and eating alone is so normal that restaurants have seats made for it."
+      "Travelling and eating alone is so normal that restaurants have seats made for it. This genuinely sounds brilliant."
     ],
     challenges: [
       "Groping happens on packed trains. Use the women-only carriages at rush hour, marked in pink on the platform.",
-      "If it happens, shout “chikan!” (chee-kahn), and tell staff at the next station.",
-      "Women aren’t allowed to step into a professional sumo ring."
+      "If it happens, shout “chikan!” (chee-kahn), and tell staff at the next station. Or fucking break their fingers.",
+      "Women aren’t allowed to step into a professional sumo ring. I am devastated on your behalf."
     ],
     benefits: [
       "The highest safety score on your whole trip.",
@@ -343,8 +343,8 @@ REGAN_DATA["japan"] = {
     image: "",
     goodFor: ["🗿 Art", "⛩️ History", "😂 Very funny"],
     why: [
-      "A mossy temple on a hillside with 1,200 little stone statues, and every single one has a different face.",
-      "They were carved in the 1980s and 90s by ordinary people, most of whom had never carved anything before. So some are laughing, some are drinking, and some just look like your uncle.",
+      "A mossy Buddhist temple on a hillside with 1,200 little stone statues, and every single one has a different face. Some of them looki fairly creepy.",
+      "They were carved in the 1980s and 90s by ordinary people, most of whom had never carved anything before. So some are laughing, drinking, etc. Some people were never meant to carve rock.",
       "Arashiyama’s bamboo forest is packed. This is just up the road, and far fewer people make it this far."
     ],
     where: "Arashiyama, Kyoto",
@@ -354,7 +354,6 @@ REGAN_DATA["japan"] = {
     price: "500 yen",
     tips: [
       "Get the bus up and walk back down. It’s downhill, along a beautiful old street, to the bamboo forest.",
-      "Try to find the statue that looks most like someone you know.",
       "Bears have been seen around Arashiyama, so go in the daytime and check the signs."
     ],
     checked: "December 2026"
