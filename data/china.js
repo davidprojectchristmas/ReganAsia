@@ -289,17 +289,17 @@ REGAN_DATA["china"] = {
       emoji: "🐒",
       image: "images/wildlife/tibetan-macaque.webp",
       where: "Mountain steps, such as Mount Emei and Huangshan.",
-      whatToDo: "Keep your hands empty and food zipped away in your backpack. Don’t touch, feed or tease it. Keep walking.",
-      weakness: "Empty hands. If it can’t see a bag or a snack, you’re boring.",
+      whatToDo: "Keep your hands empty and food zipped away in your backpack. Don’t touch, feed or tease it unless you really really want to. Keep walking.",
+      weakness: "Empty hands. If it can’t see a bag or a snack, you’re boring. Of course I think you're the best and I'm not saying you're boring. The monkey is.",
       ifItGetsYou: "Wash it with soap and water for 15 minutes, then go straight to a hospital for rabies injections, **even for a scratch**. Don’t wait until it’s convenient."
     },
     {
       name: "Asian giant hornet",
       emoji: "🐝",
       image: "images/wildlife/asian-giant-hornet.webp",
-      where: "Woods, parks and mountain paths, more in summer and autumn.",
-      whatToDo: "Don’t swat it. Back away calmly. If you’ve disturbed a nest, cover your head and get at least 20 metres away. Don’t crouch down.",
-      weakness: "Distance, and it’s less interested in pale clothes. It goes for dark colours, dark hair and strong perfume, so wear a hat.",
+      where: "Woods, parks and mountain paths, more in summer and autumn. But you could be unlucky enough to find one when you are there.",
+      whatToDo: "Don’t swat it. Back away calmly. This is your fear of wasps on steroids. If you’ve disturbed a nest, cover your head and get at least 20 metres away. Don’t crouch down.",
+      weakness: "Distance, and it’s less interested in pale clothes. It goes for dark colours, dark hair (**especially black**) and strong perfume, so wear a hat and don't smell as nice as you usually do.",
       ifItGetsYou: "Go inside or get well away, then wash the sting and cool it down. If your face swells, you feel faint or it’s hard to breathe, **call 120**."
     },
     {
@@ -309,7 +309,7 @@ REGAN_DATA["china"] = {
       where: "Fields and woods in the south, near farms and streams.",
       whatToDo: "Stop, then back away slowly and give it a clear way out. Never try to move it.",
       weakness: "Shyness. Stamp your feet and use a torch, and it usually leaves first.",
-      ifItGetsYou: "Call 120, or get to a hospital straight away. Keep the bitten arm or leg still and take off any rings. Don’t cut it, suck it or tie anything tight around it."
+      ifItGetsYou: "Call 120, or get to a hospital straight away. Keep the bitten arm or leg still and take off your rings. Don’t cut it, suck it or tie anything tight around it."
     }
   ],
 
@@ -318,17 +318,17 @@ REGAN_DATA["china"] = {
     // How women are seen here
     views: [
       "A famous Chinese saying is that “women hold up half the sky”, and most women work.",
-      "There’s still a lot of pressure to get married young. Unmarried women over about 27 are rudely called “leftover women”.",
-      "You may get stared at or asked for a photo, mostly outside big cities. It’s curiosity, and you can say no."
+      "There’s still a lot of pressure to get married young. Unmarried women over about 27 are rudely called “leftover women”. What a culture.",
+      "You may get stared at or asked for a photo, mostly outside big cities. It’s curiosity, and you can say no. But I know how much you love photos so go mental."
     ],
     challenges: [
-      "Many public toilets are the squat kind, with no toilet paper.",
+      "Many public toilets are the squat kind, with no toilet paper. You may need to bring a roll around.",
       "Check the prices before you order in tea houses. Huge surprise bills are a common tourist scam."
     ],
     benefits: [
       "Many solo travellers say it’s one of the places they feel safest walking at night.",
       "Shenzhen’s metro has pink “women first” carriages at each end of the train.",
-      "On 8 March many women get half the day off work, and shops run offers for women."
+      "On 8 March many women get half the day off work, and shops run offers for women. Awful to see such rampant sexism."
     ],
     // Women, Peace and Security (WPS) Index, from Georgetown University.
     // Numbers without quotes.
@@ -346,9 +346,9 @@ REGAN_DATA["china"] = {
     image: "",
     goodFor: ["🎨 Art", "🎬 Films"],
     why: [
-      "A whole neighbourhood of painters. Thousands of them work here, in tiny studios and even in the alleyways.",
-      "For years, a huge share of the world’s copies of Van Gogh and Monet were painted on these few streets.",
-      "There’s a lovely documentary about it, China’s Van Goghs, where one of the painters finally goes to see the real ones. Watch it first."
+      "It's just a massive neighbourhood of painters. Thousands of them work here, in tiny studios and in alleyways.",
+      "For years, a huge share of the world’s copies of Van Gogh and Monet were painted on these few streets. Van Gogh and Monet are famous painters Regan.",
+      "There’s a documentary about it, China’s Van Goghs, where one of the painters finally goes to see the real ones. Watch it first if you want to prepare."
     ],
     where: "Shenzhen",
     mapLink: "https://maps.apple.com/?q=%E5%A4%A7%E8%8A%AC%E6%B2%B9%E7%94%BB%E6%9D%91%20%E6%B7%B1%E5%9C%B3",
@@ -369,7 +369,7 @@ REGAN_DATA["china"] = {
   // chart: where the top 5 comes from. note: an extra line underneath, or "".
   media: {
     chart: "Most played on Apple Music in China in 2026, counted by Recotop",
-    note: "Spotify is blocked in China, so download these before you go.",
+    note: "Spotify is blocked in China, so download these fantastic songs before you go.",
     songs: [
       { title: "晴天", meaning: "Sunny Day", artist: "Jay Chou",
         link: "https://open.spotify.com/album/41FqSrFn288xsdvADjJGxH" },
