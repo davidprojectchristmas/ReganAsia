@@ -18,7 +18,7 @@ REGAN_DATA.general = {
   kicker: "for Regan",
 
   // Short line under the title
-  subtitle: "7 countries, 4 months, 1 pocket guide",
+  subtitle: "7 countries, 4 months, 1 pocket guide. App may crash.",
 
   // A little personal note shown on the home page (handwritten style).
   // \n starts a new line here too.
